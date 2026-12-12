@@ -1,0 +1,10 @@
+[Unit]
+Description=NEN slang incremental import
+[Service]
+Type=oneshot
+User=nen-slang
+WorkingDirectory=/opt/nen-slang
+EnvironmentFile=/opt/nen-slang/.env
+ExecStart=/usr/bin/node scripts/sync.mjs
+NoNewPrivileges=true
+PrivateTmp=true

@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "sources": [
     {
       "id": "glossary",
@@ -72,6 +72,162 @@
       "url": "https://n-e-n.ru/pravda-li-mozg-gniet-ot-brainrot-kontenta-otvechaut-uchenye/",
       "title": "Правда ли мозг гниет от брейнрот-контента? Отвечают ученые",
       "checkedAt": "2026-12-11"
+    },
+    {
+      "id": "nen-yazyk",
+      "url": "https://n-e-n.ru/yazyk-podrostkov/",
+      "title": "Чиназес, тильт, сигма, альтушка: на каком языке говорят подростки?",
+      "checkedAt": "2026-12-12"
+    },
+    {
+      "id": "tj-old",
+      "url": "https://t-j.ru/short/boomer-slang/",
+      "title": "Словарь олдскульного интернет-сленга, который зумерам уже не понять",
+      "checkedAt": "2026-12-12"
+    },
+    {
+      "id": "food-past",
+      "url": "https://food.ru/articles/17432-kak-razgovarivali-shkolniki-1980-h-i-2020-h",
+      "title": "Как разговаривали школьники 1980-х и 2020-х",
+      "checkedAt": "2026-12-12"
+    },
+    {
+      "id": "tj-love",
+      "url": "https://t-j.ru/short/zoomer-love-dictionary/",
+      "title": "Словарь зумерского сленга: 21 термин, которым в интернете описывают отношения",
+      "checkedAt": "2026-12-12"
+    },
+    {
+      "id": "tj-emoji",
+      "url": "https://t-j.ru/short/zoomer-emoji/",
+      "title": "Клоун, череп и ноготочки: что значат эмодзи, популярные у зумеров",
+      "checkedAt": "2026-12-12"
+    },
+    {
+      "id": "tj-basic",
+      "url": "https://t-j.ru/short/zoomer-dictionary/",
+      "title": "25 сленговых терминов, чтобы понимать зумеров в интернете",
+      "checkedAt": "2026-12-12"
+    },
+    {
+      "id": "rbc-basic",
+      "url": "https://trends.rbc.ru/trends/amp/news/67113b3b9a7947546876f7f7",
+      "title": "Молодежный сленг: список слов с объяснением",
+      "checkedAt": "2026-12-12"
+    },
+    {
+      "id": "tj-aesthetic",
+      "url": "https://t-j.ru/aesthetics/",
+      "title": "Интернет-эстетики: что это такое и как выбрать свою",
+      "checkedAt": "2026-12-12"
+    },
+    {
+      "id": "tj-words2025",
+      "url": "https://t-j.ru/short/slova-goda-2025/",
+      "title": "Рейджбейт, вайбкодинг, кланкер: 13 главных слов 2025 года из интернет-культуры",
+      "checkedAt": "2026-12-12"
+    },
+    {
+      "id": "nen-brain-characters",
+      "url": "https://n-e-n.ru/brainrot-trend-personazhi-kto-eto-i-chto-oni-delaut-s-mozgami-nashih-detey/",
+      "title": "Тунг Тунг Тунг Сахур, Тралалело-Тралала, Балерина Капучина: кто это такие и что они делают с мозгами наших детей",
+      "checkedAt": "2026-12-12"
+    },
+    {
+      "id": "nen-sidequests",
+      "url": "https://n-e-n.ru/glavnyy-kvest-vyzhit-pobochnye-pozhit-novyy-trend-zumerov/",
+      "title": "Главный квест — выжить, побочные — пожить: новый тренд зумеров",
+      "checkedAt": "2026-12-12"
+    },
+    {
+      "id": "nen-poetcore",
+      "url": "https://n-e-n.ru/sredi-zumerov-nabiraet-popularnost-noviy-trend-v-odezhde-poetkor/",
+      "title": "Среди зумеров набирает популярность новый тренд в одежде — поэткор",
+      "checkedAt": "2026-12-12"
+    },
+    {
+      "id": "nen-romo",
+      "url": "https://n-e-n.ru/romo-murphy-pochemu-zumery-vybiraut-skuchnuu-zhizn/",
+      "title": "ROMO, Киллиан Мерфи и почему зумеры выбирают «скучную жизнь»",
+      "checkedAt": "2026-12-12"
+    },
+    {
+      "id": "nen-friendfluence",
+      "url": "https://n-e-n.ru/friendfluence-trend-v-znakomstvah/",
+      "title": "Friendfluence: тренд в знакомствах для тех, кто не хочет листать приложение в одиночку",
+      "checkedAt": "2026-12-12"
+    },
+    {
+      "id": "nen-camping",
+      "url": "https://n-e-n.ru/tualetniy-kemping-zabota-o-sebe-po-zumerski/",
+      "title": "«Гниение в постели» и «туалетный кэмпинг»: забота о себе по-зумерски",
+      "checkedAt": "2026-12-12"
+    },
+    {
+      "id": "nen-cleantok",
+      "url": "https://n-e-n.ru/zumery-stydatsa-bardaka-no-vse-ravno-ne-ubirautsa/",
+      "title": "Поколение Z и уборка: молодежь стыдится бардака, но все равно не убирает",
+      "checkedAt": "2026-12-12"
+    },
+    {
+      "id": "nen-choppel",
+      "url": "https://n-e-n.ru/choppelganger-zumery-izobreli-novoe-slovo/",
+      "title": "Чоппелгангер. Зумеры изобрели отдельное слово для людей, которые являются «уродливой копией» другого человека",
+      "checkedAt": "2026-12-12"
+    },
+    {
+      "id": "nen-analog-tech",
+      "url": "https://n-e-n.ru/zumery-otkazyvautsa-ot-sovremennoy-tehniki/",
+      "title": "Новый тренд: зумеры отказываются от современной техники",
+      "checkedAt": "2026-12-12"
+    },
+    {
+      "id": "nen-generation-culture",
+      "url": "https://n-e-n.ru/millenialy-protiv-zumerov-borba-memov-i-cennostey/",
+      "title": "Миллениалы — новые бумеры, или война поколений Z и Y",
+      "checkedAt": "2026-12-12"
+    },
+    {
+      "id": "tj-fanfic",
+      "url": "https://t-j.ru/fanfiki-kruto/",
+      "title": "Как читать фанфики и все понимать",
+      "checkedAt": "2026-12-12"
+    },
+    {
+      "id": "tj-kpop",
+      "url": "https://t-j.ru/short/kpop-slovarik/",
+      "title": "Лайтстик, макнэ и биас: словарь сленга кей-поп-фаната",
+      "checkedAt": "2026-12-12"
+    },
+    {
+      "id": "urgpu",
+      "url": "https://mp.uspu.ru/wp-content/uploads/2020/11/Den-slovarya.pdf",
+      "title": "Лойс-словарь — методический материал для 7–11-х классов (УрГПУ)",
+      "checkedAt": "2026-12-12"
+    },
+    {
+      "id": "nen-brick",
+      "url": "https://n-e-n.ru/pochemu-molodye-ludi-prevrashaut-telefony-v-kirpich/",
+      "title": "Восстания машин не было, но мы стали рабами добровольно: почему молодые люди превращают телефоны в «кирпич»",
+      "checkedAt": "2026-12-12"
+    },
+    {
+      "id": "tj-language",
+      "url": "https://t-j.ru/new-language/",
+      "title": "«Кринж — не вполне то же самое, что стыд»: филолог — о том, как меняется русский язык",
+      "checkedAt": "2026-12-12"
+    },
+    {
+      "id": "mel-school2017",
+      "url": "https://mel.fm/blog/svetlana-zagorodnikova/20167-dratuti-izi-fayno-kak-rasshifrovat-chto-govorit-podrostok",
+      "title": "«Дратути, изи, файно»: как расшифровать, что говорит подросток",
+      "checkedAt": "2026-12-12"
+    },
+    {
+      "id": "nen-backburner",
+      "url": "https://n-e-n.ru/plan-b-na-sluchay-rasstavania-zachem-ludam-zapasnoy-partner/",
+      "title": "План Б на случай расставания: зачем людям запасной партнер",
+      "checkedAt": "2026-12-12"
     }
   ],
   "concepts": [
@@ -756,7 +912,7 @@
         "brainrot",
         "брейнрот-контент"
       ],
-      "definition": "Слово о бессмысленном интернет-контенте и ощущении опустошения после его просмотра. Буквальный перевод — «гниение мозга».",
+      "definition": "Брейнрот (от английского brain rot — «гниение мозга») — абсурдные мемы, бессмысленные ролики и другой контент, от которого будто превращаешься в кашу. Тем же словом иронично называют состояние после долгого залипания в ленте.",
       "categories": [
         "memes",
         "slang"
@@ -784,7 +940,8 @@
       "warning": "Это разговорное выражение, а не медицинский диагноз.",
       "related": [
         "cheremsha"
-      ]
+      ],
+      "quizEligible": false
     },
     {
       "id": "nen-imba",
@@ -1374,6 +1531,5230 @@
       "keywords": [
         "деньги друзья дорогая дружба"
       ]
+    },
+    {
+      "id": "nen-sigma-face",
+      "slug": "sigma-face",
+      "title": "Сигма-фейс",
+      "aliases": [
+        "sigma face"
+      ],
+      "definition": "Мемная гримаса с нахмуренными бровями и надутыми губами. Ее повторяют за героем фильма «Американский психопат», изображая невозмутимое одобрение.",
+      "categories": [
+        "memes",
+        "gestures"
+      ],
+      "topics": [
+        "aura"
+      ],
+      "sources": [
+        "nen-yazyk"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [
+        "auramaxxing",
+        "six-seven",
+        "aura",
+        "aura-farming"
+      ],
+      "evidence": [
+        {
+          "source": "nen-yazyk",
+          "locator": "Сигма-фейс",
+          "checkedAt": "2026-12-12",
+          "method": "Открыт полный материал; самостоятельное краткое изложение определения."
+        }
+      ],
+      "quizEligible": false
+    },
+    {
+      "id": "nen-skuf",
+      "slug": "skuf",
+      "title": "Скуф",
+      "aliases": [
+        "скуфидон",
+        "скуфить",
+        "оскуфиться"
+      ],
+      "definition": "Обидное прозвище мужчины, который, по мнению говорящего, запустил себя и ворчит на все новое. Это карикатурный интернет-типаж, а не характеристика возраста.",
+      "categories": [
+        "people",
+        "slang"
+      ],
+      "topics": [],
+      "sources": [
+        "nen-yazyk"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [],
+      "evidence": [
+        {
+          "source": "nen-yazyk",
+          "locator": "Скуф",
+          "checkedAt": "2026-12-12",
+          "method": "Открыт полный материал; самостоятельное краткое изложение определения."
+        }
+      ],
+      "quizEligible": false
+    },
+    {
+      "id": "nen-altushka",
+      "slug": "altushka",
+      "title": "Альтушка",
+      "aliases": [
+        "альт",
+        "alt girl"
+      ],
+      "definition": "Девушка с подчеркнуто неформальным стилем: необычным макияжем, яркими волосами, свободной или темной одеждой. Слово бывает и самоописанием, и насмешкой.",
+      "categories": [
+        "people",
+        "aesthetics"
+      ],
+      "topics": [
+        "style"
+      ],
+      "sources": [
+        "nen-yazyk"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [
+        "era",
+        "looksmaxxing",
+        "softmaxxing",
+        "hardmaxxing"
+      ],
+      "evidence": [
+        {
+          "source": "nen-yazyk",
+          "locator": "Альтушка",
+          "checkedAt": "2026-12-12",
+          "method": "Открыт полный материал; самостоятельное краткое изложение определения."
+        }
+      ],
+      "quizEligible": true
+    },
+    {
+      "id": "nen-tilt",
+      "slug": "tilt",
+      "title": "Тильт",
+      "aliases": [
+        "тильтануть",
+        "тильтовать",
+        "tilt"
+      ],
+      "definition": "Состояние, когда злость или разочарование мешают думать спокойно. В игре можно тильтануть после проигрыша, в жизни — после череды неприятностей.",
+      "categories": [
+        "slang"
+      ],
+      "topics": [
+        "gaming",
+        "school"
+      ],
+      "sources": [
+        "nen-yazyk"
+      ],
+      "generations": [],
+      "keywords": [
+        "разозлился из-за проигрыша все бесит"
+      ],
+      "related": [
+        "lor",
+        "glubokiy-lor",
+        "dropnut-lor",
+        "investitsiya-v-lor"
+      ],
+      "evidence": [
+        {
+          "source": "nen-yazyk",
+          "locator": "Тильт",
+          "checkedAt": "2026-12-12",
+          "method": "Открыт полный материал; самостоятельное краткое изложение определения."
+        }
+      ],
+      "quizEligible": true
+    },
+    {
+      "id": "nen-chinazes",
+      "slug": "chinazes",
+      "title": "Чиназес",
+      "aliases": [],
+      "definition": "Возглас довольства: все отлично, можно расслабиться. Обычно звучит нарочито неторопливо, словно человек уже устроился в шезлонге.",
+      "categories": [
+        "slang",
+        "memes"
+      ],
+      "topics": [],
+      "sources": [
+        "nen-yazyk"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [],
+      "evidence": [
+        {
+          "source": "nen-yazyk",
+          "locator": "Чиназес",
+          "checkedAt": "2026-12-12",
+          "method": "Открыт полный материал; самостоятельное краткое изложение определения."
+        }
+      ],
+      "quizEligible": true
+    },
+    {
+      "id": "nen-delulu",
+      "slug": "delulu",
+      "title": "Делулу",
+      "aliases": [
+        "delulu"
+      ],
+      "definition": "Шутливое название человека, который слишком увлекся своими фантазиями и принимает желаемое за действительное. Особенно часто речь идет о романтических ожиданиях.",
+      "categories": [
+        "slang"
+      ],
+      "topics": [
+        "relationships"
+      ],
+      "sources": [
+        "nen-yazyk"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [
+        "shipperit",
+        "solo-maxxing",
+        "friendflation",
+        "gosting"
+      ],
+      "evidence": [
+        {
+          "source": "nen-yazyk",
+          "locator": "Делулу",
+          "checkedAt": "2026-12-12",
+          "method": "Открыт полный материал; самостоятельное краткое изложение определения."
+        }
+      ],
+      "quizEligible": false
+    },
+    {
+      "id": "nen-upyachka",
+      "slug": "upyachka",
+      "title": "Упячка",
+      "aliases": [],
+      "definition": "Интернет-субкультура с абсурдными картинками, исковерканными словами и собственной мемной мифологией. Один из узнаваемых уголков старого Рунета.",
+      "categories": [
+        "past",
+        "memes"
+      ],
+      "topics": [],
+      "sources": [
+        "tj-old"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [],
+      "evidence": [
+        {
+          "source": "tj-old",
+          "locator": "Упячка",
+          "checkedAt": "2026-12-12",
+          "method": "Открыт полный материал; самостоятельное краткое изложение определения."
+        }
+      ],
+      "quizEligible": true
+    },
+    {
+      "id": "nen-batthert",
+      "slug": "batthert",
+      "title": "Баттхерт",
+      "aliases": [
+        "butthurt"
+      ],
+      "definition": "Насмешливое название бурной обиды или злости из-за чужой шутки, критики либо неприятного события.",
+      "categories": [
+        "past",
+        "slang"
+      ],
+      "topics": [],
+      "sources": [
+        "tj-old"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [],
+      "evidence": [
+        {
+          "source": "tj-old",
+          "locator": "Баттхерт",
+          "checkedAt": "2026-12-12",
+          "method": "Открыт полный материал; самостоятельное краткое изложение определения."
+        }
+      ],
+      "quizEligible": true
+    },
+    {
+      "id": "nen-olbanskiy",
+      "slug": "olbanskiy",
+      "title": "Олбанский язык",
+      "aliases": [
+        "язык падонков",
+        "олбанский"
+      ],
+      "definition": "Манера намеренно писать слова с ошибками, сохраняя звучание. В старом Рунете так шутили и пародировали обычную речь.",
+      "categories": [
+        "past",
+        "memes"
+      ],
+      "topics": [],
+      "sources": [
+        "tj-old"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [],
+      "evidence": [
+        {
+          "source": "tj-old",
+          "locator": "Олбанский язык",
+          "checkedAt": "2026-12-12",
+          "method": "Открыт полный материал; самостоятельное краткое изложение определения."
+        }
+      ],
+      "quizEligible": true
+    },
+    {
+      "id": "nen-bamp",
+      "slug": "bamp",
+      "title": "Бамп",
+      "aliases": [
+        "bump"
+      ],
+      "definition": "Сообщение, которое поднимает форумную тему наверх списка, чтобы ее снова заметили.",
+      "categories": [
+        "past",
+        "slang"
+      ],
+      "topics": [],
+      "sources": [
+        "tj-old"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [],
+      "evidence": [
+        {
+          "source": "tj-old",
+          "locator": "Бамп",
+          "checkedAt": "2026-12-12",
+          "method": "Открыт полный материал; самостоятельное краткое изложение определения."
+        }
+      ],
+      "quizEligible": true
+    },
+    {
+      "id": "nen-sabzh",
+      "slug": "sabzh",
+      "title": "Сабж",
+      "aliases": [
+        "subj"
+      ],
+      "definition": "Тема разговора или предмет обсуждения. Форумное сокращение от английского subject.",
+      "categories": [
+        "past",
+        "slang"
+      ],
+      "topics": [],
+      "sources": [
+        "tj-old"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [],
+      "evidence": [
+        {
+          "source": "tj-old",
+          "locator": "Сабж",
+          "checkedAt": "2026-12-12",
+          "method": "Открыт полный материал; самостоятельное краткое изложение определения."
+        }
+      ],
+      "quizEligible": true
+    },
+    {
+      "id": "nen-topikstarter",
+      "slug": "topikstarter",
+      "title": "Топикстартер",
+      "aliases": [
+        "тс",
+        "topic starter"
+      ],
+      "definition": "Человек, который создал тему на форуме и начал обсуждение.",
+      "categories": [
+        "past",
+        "slang"
+      ],
+      "topics": [],
+      "sources": [
+        "tj-old"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [],
+      "evidence": [
+        {
+          "source": "tj-old",
+          "locator": "Топикстартер",
+          "checkedAt": "2026-12-12",
+          "method": "Открыт полный материал; самостоятельное краткое изложение определения."
+        }
+      ],
+      "quizEligible": true
+    },
+    {
+      "id": "nen-shestiznak",
+      "slug": "shestiznak",
+      "title": "Шестизнак",
+      "aliases": [],
+      "definition": "Шестизначный номер в мессенджере ICQ. Короткий номер считался приметой раннего пользователя и предметом гордости.",
+      "categories": [
+        "past"
+      ],
+      "topics": [],
+      "sources": [
+        "tj-old"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [],
+      "evidence": [
+        {
+          "source": "tj-old",
+          "locator": "Шестизнак",
+          "checkedAt": "2026-12-12",
+          "method": "Открыт полный материал; самостоятельное краткое изложение определения."
+        }
+      ],
+      "quizEligible": true
+    },
+    {
+      "id": "nen-lytdybr",
+      "slug": "lytdybr",
+      "title": "Лытдыбр",
+      "aliases": [],
+      "definition": "Личная дневниковая запись в ЖЖ. Название получилось из слова «дневник», набранного в английской раскладке.",
+      "categories": [
+        "past",
+        "slang"
+      ],
+      "topics": [],
+      "sources": [
+        "tj-old"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [],
+      "evidence": [
+        {
+          "source": "tj-old",
+          "locator": "Лытдыбр",
+          "checkedAt": "2026-12-12",
+          "method": "Открыт полный материал; самостоятельное краткое изложение определения."
+        }
+      ],
+      "quizEligible": true
+    },
+    {
+      "id": "nen-dialup",
+      "slug": "dialup",
+      "title": "Диалап",
+      "aliases": [
+        "dial-up",
+        "дай лапу"
+      ],
+      "definition": "Старый способ подключения к интернету через телефонную линию и модем. Пока пользователь был онлайн, домашний телефон оказывался занят.",
+      "categories": [
+        "past"
+      ],
+      "topics": [],
+      "sources": [
+        "tj-old"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [],
+      "evidence": [
+        {
+          "source": "tj-old",
+          "locator": "Диалап",
+          "checkedAt": "2026-12-12",
+          "method": "Открыт полный материал; самостоятельное краткое изложение определения."
+        }
+      ],
+      "quizEligible": true
+    },
+    {
+      "id": "nen-imho",
+      "slug": "imho",
+      "title": "Имхо",
+      "aliases": [
+        "imho"
+      ],
+      "definition": "Пометка «по моему скромному мнению»: автор подчеркивает, что высказывает собственную точку зрения.",
+      "categories": [
+        "past",
+        "slang"
+      ],
+      "topics": [],
+      "sources": [
+        "tj-old"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [],
+      "evidence": [
+        {
+          "source": "tj-old",
+          "locator": "Имхо",
+          "checkedAt": "2026-12-12",
+          "method": "Открыт полный материал; самостоятельное краткое изложение определения."
+        }
+      ],
+      "quizEligible": true
+    },
+    {
+      "id": "nen-askat",
+      "slug": "askat",
+      "title": "Аскать",
+      "aliases": [],
+      "definition": "В молодежном жаргоне прошлого — просить денег у незнакомых людей на улице.",
+      "categories": [
+        "past",
+        "slang"
+      ],
+      "topics": [
+        "money"
+      ],
+      "sources": [
+        "food-past"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [
+        "vozdukhan",
+        "aerogrilniy",
+        "friendflation",
+        "kapusta"
+      ],
+      "evidence": [
+        {
+          "source": "food-past",
+          "locator": "Аскать",
+          "checkedAt": "2026-12-12",
+          "method": "Открыт полный материал; самостоятельное краткое изложение определения."
+        }
+      ],
+      "quizEligible": true
+    },
+    {
+      "id": "nen-vpisat",
+      "slug": "vpisat",
+      "title": "Вписать",
+      "aliases": [],
+      "definition": "В старом молодежном сленге — пустить человека переночевать. Не путать с сегодняшней «впиской», которой могут назвать вечеринку.",
+      "categories": [
+        "past",
+        "slang"
+      ],
+      "topics": [],
+      "sources": [
+        "food-past"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [],
+      "evidence": [
+        {
+          "source": "food-past",
+          "locator": "Вписать",
+          "checkedAt": "2026-12-12",
+          "method": "Открыт полный материал; самостоятельное краткое изложение определения."
+        }
+      ],
+      "quizEligible": true
+    },
+    {
+      "id": "nen-grabli",
+      "slug": "grabli",
+      "title": "Грабли",
+      "aliases": [
+        "клешни"
+      ],
+      "definition": "Шутливое обозначение рук. Особенно уместное, когда этими руками что-нибудь уронили или сломали.",
+      "categories": [
+        "past",
+        "slang"
+      ],
+      "topics": [],
+      "sources": [
+        "food-past"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [],
+      "evidence": [
+        {
+          "source": "food-past",
+          "locator": "Грабли",
+          "checkedAt": "2026-12-12",
+          "method": "Открыт полный материал; самостоятельное краткое изложение определения."
+        }
+      ],
+      "quizEligible": true
+    },
+    {
+      "id": "nen-ezdit-po-usham",
+      "slug": "ezdit-po-usham",
+      "title": "Ездить по ушам",
+      "aliases": [],
+      "definition": "Утомлять собеседника долгими, надоедливыми разговорами.",
+      "categories": [
+        "past",
+        "slang"
+      ],
+      "topics": [],
+      "sources": [
+        "food-past"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [],
+      "evidence": [
+        {
+          "source": "food-past",
+          "locator": "Ездить по ушам",
+          "checkedAt": "2026-12-12",
+          "method": "Открыт полный материал; самостоятельное краткое изложение определения."
+        }
+      ],
+      "quizEligible": true
+    },
+    {
+      "id": "nen-kapusta",
+      "slug": "kapusta",
+      "title": "Капуста",
+      "aliases": [
+        "бабки",
+        "лавэ"
+      ],
+      "definition": "Деньги на разговорном языке. Когда-то это был молодежный жаргон, но слово понятно и за его пределами.",
+      "categories": [
+        "past",
+        "slang"
+      ],
+      "topics": [
+        "money"
+      ],
+      "sources": [
+        "food-past"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [
+        "vozdukhan",
+        "aerogrilniy",
+        "friendflation",
+        "askat"
+      ],
+      "evidence": [
+        {
+          "source": "food-past",
+          "locator": "Капуста",
+          "checkedAt": "2026-12-12",
+          "method": "Открыт полный материал; самостоятельное краткое изложение определения."
+        }
+      ],
+      "quizEligible": true
+    },
+    {
+      "id": "nen-mahach",
+      "slug": "mahach",
+      "title": "Махач",
+      "aliases": [],
+      "definition": "Драка. Разговорное слово, которым могут описать и реальную потасовку, и шуточную перепалку.",
+      "categories": [
+        "past",
+        "slang"
+      ],
+      "topics": [],
+      "sources": [
+        "food-past"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [],
+      "evidence": [
+        {
+          "source": "food-past",
+          "locator": "Махач",
+          "checkedAt": "2026-12-12",
+          "method": "Открыт полный материал; самостоятельное краткое изложение определения."
+        }
+      ],
+      "quizEligible": true
+    },
+    {
+      "id": "nen-seyshn",
+      "slug": "seyshn",
+      "title": "Сейшн",
+      "aliases": [
+        "сейшен",
+        "session"
+      ],
+      "definition": "В старом молодежном жаргоне — концерт или музыкальная встреча.",
+      "categories": [
+        "past",
+        "slang"
+      ],
+      "topics": [],
+      "sources": [
+        "food-past"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [],
+      "evidence": [
+        {
+          "source": "food-past",
+          "locator": "Сейшн",
+          "checkedAt": "2026-12-12",
+          "method": "Открыт полный материал; самостоятельное краткое изложение определения."
+        }
+      ],
+      "quizEligible": true
+    },
+    {
+      "id": "nen-hare",
+      "slug": "hare",
+      "title": "Харэ",
+      "aliases": [],
+      "definition": "Разговорное «хватит», «прекращай». Звучит фамильярно, поэтому подходит не для любого разговора.",
+      "categories": [
+        "past",
+        "slang"
+      ],
+      "topics": [],
+      "sources": [
+        "food-past"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [],
+      "evidence": [
+        {
+          "source": "food-past",
+          "locator": "Харэ",
+          "checkedAt": "2026-12-12",
+          "method": "Открыт полный материал; самостоятельное краткое изложение определения."
+        }
+      ],
+      "quizEligible": true
+    },
+    {
+      "id": "nen-cherepa",
+      "slug": "cherepa",
+      "title": "Черепа",
+      "aliases": [],
+      "definition": "В молодежном жаргоне прошлого так называли родителей. С современным эмодзи черепа это значение не связано.",
+      "categories": [
+        "past",
+        "slang"
+      ],
+      "topics": [],
+      "sources": [
+        "food-past"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [
+        "emoji-skull",
+        "kamchatka"
+      ],
+      "evidence": [
+        {
+          "source": "food-past",
+          "locator": "Черепа",
+          "checkedAt": "2026-12-12",
+          "method": "Открыт полный материал; самостоятельное краткое изложение определения."
+        }
+      ],
+      "quizEligible": true
+    },
+    {
+      "id": "nen-shuher",
+      "slug": "shuher",
+      "title": "Шухер",
+      "aliases": [
+        "шуба"
+      ],
+      "definition": "Предупреждение: приближается кто-то посторонний, пора прекращать то, чем занимались.",
+      "categories": [
+        "past",
+        "slang"
+      ],
+      "topics": [],
+      "sources": [
+        "food-past"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [],
+      "evidence": [
+        {
+          "source": "food-past",
+          "locator": "Шухер",
+          "checkedAt": "2026-12-12",
+          "method": "Открыт полный материал; самостоятельное краткое изложение определения."
+        }
+      ],
+      "quizEligible": true
+    },
+    {
+      "id": "nen-gosting",
+      "slug": "gosting",
+      "title": "Гостинг",
+      "aliases": [
+        "ghosting",
+        "гостить",
+        "загостить"
+      ],
+      "definition": "Внезапно исчезнуть из общения без объяснений: перестать отвечать, хотя до этого контакт продолжался. Бывает и в дружбе, и в романтических отношениях.",
+      "categories": [
+        "slang"
+      ],
+      "topics": [
+        "relationships"
+      ],
+      "sources": [
+        "tj-love"
+      ],
+      "generations": [],
+      "keywords": [
+        "не отвечает на сообщения исчез без объяснений игнорирует"
+      ],
+      "related": [
+        "orbiting",
+        "situationship",
+        "redflag"
+      ],
+      "evidence": [
+        {
+          "source": "tj-love",
+          "locator": "Гостинг",
+          "checkedAt": "2026-12-12",
+          "method": "Открыт полный материал; самостоятельное краткое изложение определения."
+        }
+      ],
+      "quizEligible": true
+    },
+    {
+      "id": "nen-grinflag",
+      "slug": "grinflag",
+      "title": "Гринфлаг",
+      "aliases": [
+        "green flag",
+        "грин-флаг",
+        "зеленый флаг"
+      ],
+      "definition": "Обнадеживающий признак в общении: например, человек уважает ваши границы и держит обещания.",
+      "categories": [
+        "slang"
+      ],
+      "topics": [
+        "relationships"
+      ],
+      "sources": [
+        "tj-love"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [
+        "shipperit",
+        "solo-maxxing",
+        "friendflation",
+        "delulu"
+      ],
+      "evidence": [
+        {
+          "source": "tj-love",
+          "locator": "Гринфлаг",
+          "checkedAt": "2026-12-12",
+          "method": "Открыт полный материал; самостоятельное краткое изложение определения."
+        }
+      ],
+      "quizEligible": true
+    },
+    {
+      "id": "nen-redflag",
+      "slug": "redflag",
+      "title": "Редфлаг",
+      "aliases": [
+        "red flag",
+        "ред-флаг",
+        "рэдфлаг",
+        "красный флаг"
+      ],
+      "definition": "Тревожный сигнал в поведении человека. Повод присмотреться к ситуации, а не готовый психологический диагноз.",
+      "categories": [
+        "slang"
+      ],
+      "topics": [
+        "relationships"
+      ],
+      "sources": [
+        "tj-love"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [
+        "shipperit",
+        "solo-maxxing",
+        "friendflation",
+        "delulu"
+      ],
+      "evidence": [
+        {
+          "source": "tj-love",
+          "locator": "Редфлаг",
+          "checkedAt": "2026-12-12",
+          "method": "Открыт полный материал; самостоятельное краткое изложение определения."
+        }
+      ],
+      "quizEligible": true
+    },
+    {
+      "id": "nen-gatsbing",
+      "slug": "gatsbing",
+      "title": "Гэтсбинг",
+      "aliases": [
+        "gatsbying"
+      ],
+      "definition": "Публикация поста или фотографии ради внимания одного конкретного человека, которому хочется понравиться.",
+      "categories": [
+        "slang"
+      ],
+      "topics": [
+        "relationships"
+      ],
+      "sources": [
+        "tj-love"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [
+        "shipperit",
+        "solo-maxxing",
+        "friendflation",
+        "delulu"
+      ],
+      "evidence": [
+        {
+          "source": "tj-love",
+          "locator": "Гэтсбинг",
+          "checkedAt": "2026-12-12",
+          "method": "Открыт полный материал; самостоятельное краткое изложение определения."
+        }
+      ],
+      "quizEligible": true
+    },
+    {
+      "id": "nen-orbiting",
+      "slug": "orbiting",
+      "title": "Орбитинг",
+      "aliases": [
+        "orbiting"
+      ],
+      "definition": "Человек перестал разговаривать с вами, но продолжает появляться в просмотрах сторис и ставить лайки.",
+      "categories": [
+        "slang"
+      ],
+      "topics": [
+        "relationships"
+      ],
+      "sources": [
+        "tj-love"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [
+        "gosting",
+        "gatsbing"
+      ],
+      "evidence": [
+        {
+          "source": "tj-love",
+          "locator": "Орбитинг",
+          "checkedAt": "2026-12-12",
+          "method": "Открыт полный материал; самостоятельное краткое изложение определения."
+        }
+      ],
+      "quizEligible": true
+    },
+    {
+      "id": "nen-situationship",
+      "slug": "situationship",
+      "title": "Ситуэйшеншип",
+      "aliases": [
+        "situationship",
+        "ситуэйшншип"
+      ],
+      "definition": "Близкие отношения без ясной договоренности о статусе: вы явно не просто знакомые, но назвать себя парой пока не можете.",
+      "categories": [
+        "slang"
+      ],
+      "topics": [
+        "relationships"
+      ],
+      "sources": [
+        "tj-love"
+      ],
+      "generations": [],
+      "keywords": [
+        "непонятные отношения вместе или нет все сложно"
+      ],
+      "related": [
+        "shipperit",
+        "solo-maxxing",
+        "friendflation",
+        "delulu"
+      ],
+      "evidence": [
+        {
+          "source": "tj-love",
+          "locator": "Ситуэйшеншип",
+          "checkedAt": "2026-12-12",
+          "method": "Открыт полный материал; самостоятельное краткое изложение определения."
+        }
+      ],
+      "quizEligible": true
+    },
+    {
+      "id": "nen-oversharing",
+      "slug": "oversharing",
+      "title": "Овершеринг",
+      "aliases": [
+        "oversharing"
+      ],
+      "definition": "Излишняя откровенность: человек делится личными подробностями, к которым собеседник не готов.",
+      "categories": [
+        "slang"
+      ],
+      "topics": [
+        "relationships"
+      ],
+      "sources": [
+        "tj-love"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [
+        "shipperit",
+        "solo-maxxing",
+        "friendflation",
+        "delulu"
+      ],
+      "evidence": [
+        {
+          "source": "tj-love",
+          "locator": "Овершеринг",
+          "checkedAt": "2026-12-12",
+          "method": "Открыт полный материал; самостоятельное краткое изложение определения."
+        }
+      ],
+      "quizEligible": true
+    },
+    {
+      "id": "nen-catfishing",
+      "slug": "catfishing",
+      "title": "Кэтфишинг",
+      "aliases": [
+        "catfishing"
+      ],
+      "definition": "Обман с помощью выдуманной личности в интернете: чужие фотографии и биография помогают втереться в доверие.",
+      "categories": [
+        "slang"
+      ],
+      "topics": [
+        "relationships"
+      ],
+      "sources": [
+        "tj-love"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [
+        "shipperit",
+        "solo-maxxing",
+        "friendflation",
+        "delulu"
+      ],
+      "evidence": [
+        {
+          "source": "tj-love",
+          "locator": "Кэтфишинг",
+          "checkedAt": "2026-12-12",
+          "method": "Открыт полный материал; самостоятельное краткое изложение определения."
+        }
+      ],
+      "quizEligible": true
+    },
+    {
+      "id": "nen-rizz",
+      "slug": "rizz",
+      "title": "Ризз",
+      "aliases": [
+        "rizz"
+      ],
+      "definition": "Обаяние, которое помогает понравиться и флиртовать. Когда говорят «у него ризз», обычно имеют в виду романтическую харизму.",
+      "categories": [
+        "slang"
+      ],
+      "topics": [
+        "relationships",
+        "aura"
+      ],
+      "sources": [
+        "tj-love"
+      ],
+      "generations": [],
+      "keywords": [
+        "умеет флиртовать обаятельный"
+      ],
+      "related": [
+        "auramaxxing",
+        "shipperit",
+        "six-seven",
+        "aura"
+      ],
+      "evidence": [
+        {
+          "source": "tj-love",
+          "locator": "Ризз",
+          "checkedAt": "2026-12-12",
+          "method": "Открыт полный материал; самостоятельное краткое изложение определения."
+        }
+      ],
+      "quizEligible": true
+    },
+    {
+      "id": "nen-emoji-skull",
+      "slug": "emoji-skull",
+      "title": "💀 Череп",
+      "aliases": [
+        "💀",
+        "череп"
+      ],
+      "definition": "В мемной переписке может означать «умер от смеха». Буквальный смысл тоже возможен: смотрите на соседние сообщения.",
+      "categories": [
+        "gestures"
+      ],
+      "topics": [],
+      "sources": [
+        "tj-emoji"
+      ],
+      "generations": [],
+      "keywords": [
+        "смешно умер от смеха"
+      ],
+      "related": [
+        "emoji-clown",
+        "emoji-eyes"
+      ],
+      "evidence": [
+        {
+          "source": "tj-emoji",
+          "locator": "💀 Череп",
+          "checkedAt": "2026-12-12",
+          "method": "Открыт полный материал; самостоятельное краткое изложение определения."
+        }
+      ],
+      "quizEligible": false
+    },
+    {
+      "id": "nen-emoji-clown",
+      "slug": "emoji-clown",
+      "title": "🤡 Клоун",
+      "aliases": [
+        "🤡",
+        "клоун"
+      ],
+      "definition": "Реакция на глупость или нелепый поступок. Иногда человек так смеется над собой.",
+      "categories": [
+        "gestures"
+      ],
+      "topics": [],
+      "sources": [
+        "tj-emoji"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [
+        "emoji-skull",
+        "emoji-eyes"
+      ],
+      "evidence": [
+        {
+          "source": "tj-emoji",
+          "locator": "🤡 Клоун",
+          "checkedAt": "2026-12-12",
+          "method": "Открыт полный материал; самостоятельное краткое изложение определения."
+        }
+      ],
+      "quizEligible": false
+    },
+    {
+      "id": "nen-emoji-cry",
+      "slug": "emoji-cry",
+      "title": "😭 Рыдание",
+      "aliases": [
+        "😭"
+      ],
+      "definition": "Может передавать восторг, умиление или сильный смех. По одному значку нельзя понять, действительно ли собеседник расстроен.",
+      "categories": [
+        "gestures"
+      ],
+      "topics": [],
+      "sources": [
+        "tj-emoji"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [
+        "emoji-skull",
+        "emoji-clown",
+        "emoji-eyes"
+      ],
+      "evidence": [
+        {
+          "source": "tj-emoji",
+          "locator": "😭 Рыдание",
+          "checkedAt": "2026-12-12",
+          "method": "Открыт полный материал; самостоятельное краткое изложение определения."
+        }
+      ],
+      "quizEligible": false
+    },
+    {
+      "id": "nen-emoji-eyes",
+      "slug": "emoji-eyes",
+      "title": "👀 Глаза",
+      "aliases": [
+        "👀"
+      ],
+      "definition": "Заинтересованное «рассказывай дальше». Иногда — намек, что в сообщении замечено нечто подозрительное.",
+      "categories": [
+        "gestures"
+      ],
+      "topics": [],
+      "sources": [
+        "tj-emoji"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [
+        "emoji-skull",
+        "emoji-clown"
+      ],
+      "evidence": [
+        {
+          "source": "tj-emoji",
+          "locator": "👀 Глаза",
+          "checkedAt": "2026-12-12",
+          "method": "Открыт полный материал; самостоятельное краткое изложение определения."
+        }
+      ],
+      "quizEligible": false
+    },
+    {
+      "id": "nen-emoji-upside",
+      "slug": "emoji-upside",
+      "title": "🙃 Перевернутая улыбка",
+      "aliases": [
+        "🙃"
+      ],
+      "definition": "Улыбка сквозь неприятности: ситуация ужасная или нелепая, остается отнестись к ней с иронией.",
+      "categories": [
+        "gestures"
+      ],
+      "topics": [],
+      "sources": [
+        "tj-emoji"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [
+        "emoji-skull",
+        "emoji-clown",
+        "emoji-eyes"
+      ],
+      "evidence": [
+        {
+          "source": "tj-emoji",
+          "locator": "🙃 Перевернутая улыбка",
+          "checkedAt": "2026-12-12",
+          "method": "Открыт полный материал; самостоятельное краткое изложение определения."
+        }
+      ],
+      "quizEligible": false
+    },
+    {
+      "id": "nen-emoji-nails",
+      "slug": "emoji-nails",
+      "title": "💅 Ноготочки",
+      "aliases": [
+        "💅",
+        "ноготочки"
+      ],
+      "definition": "Уверенный, дерзкий тон или поддержка собеседника. Маникюр здесь может быть совершенно ни при чем.",
+      "categories": [
+        "gestures"
+      ],
+      "topics": [],
+      "sources": [
+        "tj-emoji"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [
+        "emoji-skull",
+        "emoji-clown",
+        "emoji-eyes"
+      ],
+      "evidence": [
+        {
+          "source": "tj-emoji",
+          "locator": "💅 Ноготочки",
+          "checkedAt": "2026-12-12",
+          "method": "Открыт полный материал; самостоятельное краткое изложение определения."
+        }
+      ],
+      "quizEligible": false
+    },
+    {
+      "id": "nen-emoji-shy",
+      "slug": "emoji-shy",
+      "title": "🥺👉👈 Смущение",
+      "aliases": [
+        "🥺👉👈",
+        "👉👈"
+      ],
+      "definition": "Сочетание для робкой просьбы или демонстрации стеснения. Иногда робость намеренно преувеличивают.",
+      "categories": [
+        "gestures"
+      ],
+      "topics": [],
+      "sources": [
+        "tj-emoji"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [
+        "emoji-skull",
+        "emoji-clown",
+        "emoji-eyes"
+      ],
+      "evidence": [
+        {
+          "source": "tj-emoji",
+          "locator": "🥺👉👈 Смущение",
+          "checkedAt": "2026-12-12",
+          "method": "Открыт полный материал; самостоятельное краткое изложение определения."
+        }
+      ],
+      "quizEligible": false
+    },
+    {
+      "id": "nen-emoji-moai",
+      "slug": "emoji-moai",
+      "title": "🗿 Моаи",
+      "aliases": [
+        "🗿",
+        "моаи"
+      ],
+      "definition": "Каменное лицо в ответ на непонятное, неловкое или несмешное сообщение.",
+      "categories": [
+        "gestures"
+      ],
+      "topics": [],
+      "sources": [
+        "tj-emoji"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [
+        "emoji-skull",
+        "emoji-clown",
+        "emoji-eyes"
+      ],
+      "evidence": [
+        {
+          "source": "tj-emoji",
+          "locator": "🗿 Моаи",
+          "checkedAt": "2026-12-12",
+          "method": "Открыт полный материал; самостоятельное краткое изложение определения."
+        }
+      ],
+      "quizEligible": false
+    },
+    {
+      "id": "nen-emoji-moon",
+      "slug": "emoji-moon",
+      "title": "🌚 Темная луна",
+      "aliases": [
+        "🌚"
+      ],
+      "definition": "Лицо с намеком: неловкость, сарказм или флирт. Точный оттенок зависит от разговора.",
+      "categories": [
+        "gestures"
+      ],
+      "topics": [],
+      "sources": [
+        "tj-emoji"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [
+        "emoji-skull",
+        "emoji-clown",
+        "emoji-eyes"
+      ],
+      "evidence": [
+        {
+          "source": "tj-emoji",
+          "locator": "🌚 Темная луна",
+          "checkedAt": "2026-12-12",
+          "method": "Открыт полный материал; самостоятельное краткое изложение определения."
+        }
+      ],
+      "quizEligible": false
+    },
+    {
+      "id": "nen-emoji-surprise",
+      "slug": "emoji-surprise",
+      "title": "👁️👄👁️ Немой взгляд",
+      "aliases": [
+        "👁️👄👁️"
+      ],
+      "definition": "Растерянное удивление или молчаливое принятие происходящего. Слов словно не осталось.",
+      "categories": [
+        "gestures"
+      ],
+      "topics": [],
+      "sources": [
+        "tj-emoji"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [
+        "emoji-skull",
+        "emoji-clown",
+        "emoji-eyes"
+      ],
+      "evidence": [
+        {
+          "source": "tj-emoji",
+          "locator": "👁️👄👁️ Немой взгляд",
+          "checkedAt": "2026-12-12",
+          "method": "Открыт полный материал; самостоятельное краткое изложение определения."
+        }
+      ],
+      "quizEligible": false
+    },
+    {
+      "id": "nen-slay",
+      "slug": "slay",
+      "title": "Слэй",
+      "aliases": [
+        "slay",
+        "слей"
+      ],
+      "definition": "Восторженное одобрение: получилось великолепно, выглядишь потрясающе. Подходит и для поступка, и для образа.",
+      "categories": [
+        "slang"
+      ],
+      "topics": [],
+      "sources": [
+        "tj-basic"
+      ],
+      "generations": [],
+      "keywords": [
+        "молодец потрясающе великолепно"
+      ],
+      "related": [
+        "baza",
+        "chinazes"
+      ],
+      "evidence": [
+        {
+          "source": "tj-basic",
+          "locator": "Слэй",
+          "checkedAt": "2026-12-12",
+          "method": "Открыт полный материал; самостоятельное краткое изложение определения."
+        }
+      ],
+      "quizEligible": true
+    },
+    {
+      "id": "nen-komfortik",
+      "slug": "komfortik",
+      "title": "Комфортик",
+      "aliases": [],
+      "definition": "Человек или персонаж, рядом с которым — пусть даже на экране — спокойно и уютно.",
+      "categories": [
+        "people",
+        "slang"
+      ],
+      "topics": [
+        "relationships",
+        "fandom"
+      ],
+      "sources": [
+        "tj-basic"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [
+        "lor",
+        "glubokiy-lor",
+        "dropnut-lor",
+        "normis"
+      ],
+      "evidence": [
+        {
+          "source": "tj-basic",
+          "locator": "Комфортик",
+          "checkedAt": "2026-12-12",
+          "method": "Открыт полный материал; самостоятельное краткое изложение определения."
+        }
+      ],
+      "quizEligible": true
+    },
+    {
+      "id": "nen-mid",
+      "slug": "mid",
+      "title": "Мид",
+      "aliases": [
+        "mid"
+      ],
+      "definition": "Посредственно: не ужасно, но и восторга не вызывает. Так оценивают фильм, игру или музыку.",
+      "categories": [
+        "slang"
+      ],
+      "topics": [],
+      "sources": [
+        "tj-basic"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [],
+      "evidence": [
+        {
+          "source": "tj-basic",
+          "locator": "Мид",
+          "checkedAt": "2026-12-12",
+          "method": "Открыт полный материал; самостоятельное краткое изложение определения."
+        }
+      ],
+      "quizEligible": true
+    },
+    {
+      "id": "nen-pov",
+      "slug": "pov",
+      "title": "Пов",
+      "aliases": [
+        "POV",
+        "point of view"
+      ],
+      "definition": "Подпись, предлагающая представить себя в определенной ситуации. В мемах она задает точку зрения на происходящее.",
+      "categories": [
+        "slang",
+        "memes"
+      ],
+      "topics": [
+        "school"
+      ],
+      "sources": [
+        "tj-basic"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [
+        "smellmaxxing",
+        "ohaeshechki",
+        "six-seven",
+        "okak"
+      ],
+      "evidence": [
+        {
+          "source": "tj-basic",
+          "locator": "Пов",
+          "checkedAt": "2026-12-12",
+          "method": "Открыт полный материал; самостоятельное краткое изложение определения."
+        }
+      ],
+      "quizEligible": true
+    },
+    {
+      "id": "nen-mood",
+      "slug": "mood",
+      "title": "Муд",
+      "aliases": [
+        "mood"
+      ],
+      "definition": "Настроение, состояние. Так можно подписать картинку, которая точно передает, как вы сейчас себя чувствуете.",
+      "categories": [
+        "slang"
+      ],
+      "topics": [],
+      "sources": [
+        "tj-basic"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [],
+      "evidence": [
+        {
+          "source": "tj-basic",
+          "locator": "Муд",
+          "checkedAt": "2026-12-12",
+          "method": "Открыт полный материал; самостоятельное краткое изложение определения."
+        }
+      ],
+      "quizEligible": true
+    },
+    {
+      "id": "nen-glow-up",
+      "slug": "glow-up",
+      "title": "Глоу-ап",
+      "aliases": [
+        "glow up",
+        "глоуап"
+      ],
+      "definition": "Заметное преображение внешности к лучшему. Часто так комментируют фотографии одного человека в разные годы.",
+      "categories": [
+        "slang",
+        "aesthetics"
+      ],
+      "topics": [
+        "style"
+      ],
+      "sources": [
+        "tj-basic"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [
+        "era",
+        "looksmaxxing",
+        "softmaxxing",
+        "hardmaxxing"
+      ],
+      "evidence": [
+        {
+          "source": "tj-basic",
+          "locator": "Глоу-ап",
+          "checkedAt": "2026-12-12",
+          "method": "Открыт полный материал; самостоятельное краткое изложение определения."
+        }
+      ],
+      "quizEligible": true
+    },
+    {
+      "id": "nen-baza",
+      "slug": "baza",
+      "title": "База",
+      "aliases": [
+        "based"
+      ],
+      "definition": "Короткое выражение согласия: мысль верная, подписываюсь под ней. Иногда слово произносят иронично.",
+      "categories": [
+        "slang"
+      ],
+      "topics": [],
+      "sources": [
+        "tj-basic"
+      ],
+      "generations": [],
+      "keywords": [
+        "согласен верно правильная мысль"
+      ],
+      "related": [],
+      "evidence": [
+        {
+          "source": "tj-basic",
+          "locator": "База",
+          "checkedAt": "2026-12-12",
+          "method": "Открыт полный материал; самостоятельное краткое изложение определения."
+        }
+      ],
+      "quizEligible": true
+    },
+    {
+      "id": "nen-besti",
+      "slug": "besti",
+      "title": "Бести",
+      "aliases": [
+        "bestie",
+        "лп",
+        "лд"
+      ],
+      "definition": "Лучший друг или лучшая подруга. Ласковое обращение, которое иногда используют и в дружелюбном разговоре с незнакомцем.",
+      "categories": [
+        "slang"
+      ],
+      "topics": [
+        "relationships",
+        "school"
+      ],
+      "sources": [
+        "tj-basic"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [
+        "friendfluence",
+        "crush"
+      ],
+      "evidence": [
+        {
+          "source": "tj-basic",
+          "locator": "Бести",
+          "checkedAt": "2026-12-12",
+          "method": "Открыт полный материал; самостоятельное краткое изложение определения."
+        }
+      ],
+      "quizEligible": true
+    },
+    {
+      "id": "nen-pon",
+      "slug": "pon",
+      "title": "Пон",
+      "aliases": [],
+      "definition": "Сокращенное «понял» или «понятно» в переписке. Интонацию задают контекст и добавленные слова.",
+      "categories": [
+        "slang"
+      ],
+      "topics": [
+        "school"
+      ],
+      "sources": [
+        "tj-basic"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [
+        "mb",
+        "go"
+      ],
+      "evidence": [
+        {
+          "source": "tj-basic",
+          "locator": "Пон",
+          "checkedAt": "2026-12-12",
+          "method": "Открыт полный материал; самостоятельное краткое изложение определения."
+        }
+      ],
+      "quizEligible": true
+    },
+    {
+      "id": "nen-no-cap",
+      "slug": "no-cap",
+      "title": "Ноу кэп",
+      "aliases": [
+        "no cap"
+      ],
+      "definition": "Заверение в искренности: правда, без преувеличения. Английское cap в этом сленговом употреблении означает ложь.",
+      "categories": [
+        "slang"
+      ],
+      "topics": [],
+      "sources": [
+        "tj-basic"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [],
+      "evidence": [
+        {
+          "source": "tj-basic",
+          "locator": "Ноу кэп",
+          "checkedAt": "2026-12-12",
+          "method": "Открыт полный материал; самостоятельное краткое изложение определения."
+        }
+      ],
+      "quizEligible": true
+    },
+    {
+      "id": "nen-baitit",
+      "slug": "baitit",
+      "title": "Байтить",
+      "aliases": [
+        "bait",
+        "байт",
+        "байтинг"
+      ],
+      "definition": "Провоцировать на реакцию, заманивать. В разговорах о творчестве слово может означать копирование чужого стиля — контекст важен.",
+      "categories": [
+        "slang"
+      ],
+      "topics": [
+        "gaming"
+      ],
+      "sources": [
+        "rbc-basic"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [
+        "lor",
+        "glubokiy-lor",
+        "dropnut-lor",
+        "investitsiya-v-lor"
+      ],
+      "evidence": [
+        {
+          "source": "rbc-basic",
+          "locator": "Байтить",
+          "checkedAt": "2026-12-12",
+          "method": "Открыт полный материал; самостоятельное краткое изложение определения."
+        }
+      ],
+      "quizEligible": false
+    },
+    {
+      "id": "nen-vibe",
+      "slug": "vibe",
+      "title": "Вайб",
+      "aliases": [
+        "vibe",
+        "вайбовый"
+      ],
+      "definition": "Атмосфера или ощущение от человека, места, музыки. «Поймать вайб» — почувствовать общее настроение.",
+      "categories": [
+        "slang"
+      ],
+      "topics": [],
+      "sources": [
+        "rbc-basic"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [
+        "mood",
+        "slay"
+      ],
+      "evidence": [
+        {
+          "source": "rbc-basic",
+          "locator": "Вайб",
+          "checkedAt": "2026-12-12",
+          "method": "Открыт полный материал; самостоятельное краткое изложение определения."
+        }
+      ],
+      "quizEligible": true
+    },
+    {
+      "id": "nen-geek",
+      "slug": "geek",
+      "title": "Гик",
+      "aliases": [
+        "geek"
+      ],
+      "definition": "Человек, глубоко увлеченный какой-либо темой: например, технологиями, фантастикой или играми.",
+      "categories": [
+        "people",
+        "slang"
+      ],
+      "topics": [
+        "gaming",
+        "fandom"
+      ],
+      "sources": [
+        "rbc-basic"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [
+        "lor",
+        "glubokiy-lor",
+        "dropnut-lor",
+        "investitsiya-v-lor"
+      ],
+      "evidence": [
+        {
+          "source": "rbc-basic",
+          "locator": "Гик",
+          "checkedAt": "2026-12-12",
+          "method": "Открыт полный материал; самостоятельное краткое изложение определения."
+        }
+      ],
+      "quizEligible": true
+    },
+    {
+      "id": "nen-zalutat",
+      "slug": "zalutat",
+      "title": "Залутать",
+      "aliases": [
+        "лут",
+        "loot",
+        "лутать"
+      ],
+      "definition": "Получить или найти что-то ценное. В играх — добычу, за их пределами — удачную покупку, подарок или другую находку.",
+      "categories": [
+        "slang"
+      ],
+      "topics": [
+        "gaming",
+        "money"
+      ],
+      "sources": [
+        "rbc-basic"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [
+        "lor",
+        "glubokiy-lor",
+        "dropnut-lor",
+        "investitsiya-v-lor"
+      ],
+      "evidence": [
+        {
+          "source": "rbc-basic",
+          "locator": "Залутать",
+          "checkedAt": "2026-12-12",
+          "method": "Открыт полный материал; самостоятельное краткое изложение определения."
+        }
+      ],
+      "quizEligible": true
+    },
+    {
+      "id": "nen-crush",
+      "slug": "crush",
+      "title": "Краш",
+      "aliases": [
+        "crush"
+      ],
+      "definition": "Человек, в которого влюблены или который очень нравится. Это может быть знакомый, артист или вымышленный герой.",
+      "categories": [
+        "slang"
+      ],
+      "topics": [
+        "relationships",
+        "fandom"
+      ],
+      "sources": [
+        "rbc-basic"
+      ],
+      "generations": [],
+      "keywords": [
+        "влюбился нравится человек симпатия"
+      ],
+      "related": [
+        "rizz",
+        "situationship",
+        "besti"
+      ],
+      "evidence": [
+        {
+          "source": "rbc-basic",
+          "locator": "Краш",
+          "checkedAt": "2026-12-12",
+          "method": "Открыт полный материал; самостоятельное краткое изложение определения."
+        }
+      ],
+      "quizEligible": true
+    },
+    {
+      "id": "nen-pickme",
+      "slug": "pickme",
+      "title": "Пикми",
+      "aliases": [
+        "pick me",
+        "пик ми",
+        "пикми герл"
+      ],
+      "definition": "Насмешливое название девушки, которая добивается одобрения парней, подчеркивая свое отличие от других девушек. Ярлык может быть несправедливым и обидным.",
+      "categories": [
+        "people",
+        "slang"
+      ],
+      "topics": [
+        "relationships"
+      ],
+      "sources": [
+        "rbc-basic"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [
+        "shipperit",
+        "solo-maxxing",
+        "friendflation",
+        "delulu"
+      ],
+      "evidence": [
+        {
+          "source": "rbc-basic",
+          "locator": "Пикми",
+          "checkedAt": "2026-12-12",
+          "method": "Открыт полный материал; самостоятельное краткое изложение определения."
+        }
+      ],
+      "quizEligible": false
+    },
+    {
+      "id": "nen-touch-grass",
+      "slug": "touch-grass",
+      "title": "Потрогать траву",
+      "aliases": [
+        "touch grass",
+        "трогать траву"
+      ],
+      "definition": "Предложение отвлечься от интернета и вернуться к обычной жизни. В споре может звучать как насмешка.",
+      "categories": [
+        "slang"
+      ],
+      "topics": [
+        "offline"
+      ],
+      "sources": [
+        "rbc-basic"
+      ],
+      "generations": [],
+      "keywords": [
+        "хватит сидеть в интернете иди гулять"
+      ],
+      "related": [
+        "brainrot",
+        "nonna-maxxing",
+        "analog-bag",
+        "grannycore"
+      ],
+      "evidence": [
+        {
+          "source": "rbc-basic",
+          "locator": "Потрогать траву",
+          "checkedAt": "2026-12-12",
+          "method": "Открыт полный материал; самостоятельное краткое изложение определения."
+        }
+      ],
+      "quizEligible": true
+    },
+    {
+      "id": "nen-proof",
+      "slug": "proof",
+      "title": "Пруф",
+      "aliases": [
+        "proof",
+        "пруфы"
+      ],
+      "definition": "Доказательство сказанного: ссылка, снимок или другой проверяемый материал. «Где пруфы?» — просьба подтвердить утверждение.",
+      "categories": [
+        "slang"
+      ],
+      "topics": [
+        "school"
+      ],
+      "sources": [
+        "rbc-basic"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [
+        "smellmaxxing",
+        "ohaeshechki",
+        "six-seven",
+        "okak"
+      ],
+      "evidence": [
+        {
+          "source": "rbc-basic",
+          "locator": "Пруф",
+          "checkedAt": "2026-12-12",
+          "method": "Открыт полный материал; самостоятельное краткое изложение определения."
+        }
+      ],
+      "quizEligible": true
+    },
+    {
+      "id": "nen-vaporwave",
+      "slug": "vaporwave",
+      "title": "Вейпорвейв",
+      "aliases": [
+        "vaporwave",
+        "вейпровейв"
+      ],
+      "definition": "Электронная музыка и визуальная эстетика с отсылками к 1980-м: неон, старые компьютеры, античные скульптуры и ностальгия по цифровому прошлому.",
+      "categories": [
+        "aesthetics"
+      ],
+      "topics": [
+        "style"
+      ],
+      "sources": [
+        "tj-aesthetic"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [
+        "era",
+        "looksmaxxing",
+        "softmaxxing",
+        "hardmaxxing"
+      ],
+      "evidence": [
+        {
+          "source": "tj-aesthetic",
+          "locator": "Вейпорвейв",
+          "checkedAt": "2026-12-12",
+          "method": "Открыт полный материал; самостоятельное краткое изложение определения."
+        }
+      ],
+      "quizEligible": true
+    },
+    {
+      "id": "nen-soft-grunge",
+      "slug": "soft-grunge",
+      "title": "Софт-гранж",
+      "aliases": [
+        "soft grunge"
+      ],
+      "definition": "Смесь грубоватого гранжа и романтичности: темный макияж, клетчатые рубашки, кожаные куртки и нарочито небрежные фотографии.",
+      "categories": [
+        "aesthetics"
+      ],
+      "topics": [
+        "style"
+      ],
+      "sources": [
+        "tj-aesthetic"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [
+        "era",
+        "looksmaxxing",
+        "softmaxxing",
+        "hardmaxxing"
+      ],
+      "evidence": [
+        {
+          "source": "tj-aesthetic",
+          "locator": "Софт-гранж",
+          "checkedAt": "2026-12-12",
+          "method": "Открыт полный материал; самостоятельное краткое изложение определения."
+        }
+      ],
+      "quizEligible": true
+    },
+    {
+      "id": "nen-dark-academia",
+      "slug": "dark-academia",
+      "title": "Темная академия",
+      "aliases": [
+        "dark academia",
+        "дарк академия"
+      ],
+      "definition": "Эстетика старых университетов, классической литературы и тайн. Ее приметы — книги, строгая одежда, приглушенные цвета и готические здания.",
+      "categories": [
+        "aesthetics"
+      ],
+      "topics": [
+        "style",
+        "school"
+      ],
+      "sources": [
+        "tj-aesthetic"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [
+        "poetcore",
+        "soft-grunge"
+      ],
+      "evidence": [
+        {
+          "source": "tj-aesthetic",
+          "locator": "Темная академия",
+          "checkedAt": "2026-12-12",
+          "method": "Открыт полный материал; самостоятельное краткое изложение определения."
+        }
+      ],
+      "quizEligible": true
+    },
+    {
+      "id": "nen-goblincore",
+      "slug": "goblincore",
+      "title": "Гоблинкор",
+      "aliases": [
+        "goblincore"
+      ],
+      "definition": "Эстетика мха, грибов, улиток и прочей природы, которую редко ставят на парадную открытку. Любит потертые вещи и маленькие находки.",
+      "categories": [
+        "aesthetics"
+      ],
+      "topics": [
+        "style"
+      ],
+      "sources": [
+        "tj-aesthetic"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [
+        "era",
+        "looksmaxxing",
+        "softmaxxing",
+        "hardmaxxing"
+      ],
+      "evidence": [
+        {
+          "source": "tj-aesthetic",
+          "locator": "Гоблинкор",
+          "checkedAt": "2026-12-12",
+          "method": "Открыт полный материал; самостоятельное краткое изложение определения."
+        }
+      ],
+      "quizEligible": true
+    },
+    {
+      "id": "nen-fairycore",
+      "slug": "fairycore",
+      "title": "Фейрикор",
+      "aliases": [
+        "fairycore"
+      ],
+      "definition": "Сказочная эстетика фей: цветы, бабочки, легкие ткани, крылья и ощущение волшебного леса.",
+      "categories": [
+        "aesthetics"
+      ],
+      "topics": [
+        "style"
+      ],
+      "sources": [
+        "tj-aesthetic"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [
+        "era",
+        "looksmaxxing",
+        "softmaxxing",
+        "hardmaxxing"
+      ],
+      "evidence": [
+        {
+          "source": "tj-aesthetic",
+          "locator": "Фейрикор",
+          "checkedAt": "2026-12-12",
+          "method": "Открыт полный материал; самостоятельное краткое изложение определения."
+        }
+      ],
+      "quizEligible": true
+    },
+    {
+      "id": "nen-kidcore",
+      "slug": "kidcore",
+      "title": "Кидкор",
+      "aliases": [
+        "kidcore"
+      ],
+      "definition": "Яркая эстетика детства: игрушки, мультфильмы, радужные цвета и одежда с наивными рисунками.",
+      "categories": [
+        "aesthetics"
+      ],
+      "topics": [
+        "style"
+      ],
+      "sources": [
+        "tj-aesthetic"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [
+        "era",
+        "looksmaxxing",
+        "softmaxxing",
+        "hardmaxxing"
+      ],
+      "evidence": [
+        {
+          "source": "tj-aesthetic",
+          "locator": "Кидкор",
+          "checkedAt": "2026-12-12",
+          "method": "Открыт полный материал; самостоятельное краткое изложение определения."
+        }
+      ],
+      "quizEligible": true
+    },
+    {
+      "id": "nen-clean-girl",
+      "slug": "clean-girl",
+      "title": "Клин-герл",
+      "aliases": [
+        "clean girl"
+      ],
+      "definition": "Образ подчеркнутой простоты и ухоженности: неброская одежда, аккуратный внешний вид, минимализм. В соцсетях это еще и картинка организованной повседневности.",
+      "categories": [
+        "aesthetics"
+      ],
+      "topics": [
+        "style"
+      ],
+      "sources": [
+        "tj-aesthetic"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [
+        "era",
+        "looksmaxxing",
+        "softmaxxing",
+        "hardmaxxing"
+      ],
+      "evidence": [
+        {
+          "source": "tj-aesthetic",
+          "locator": "Клин-герл",
+          "checkedAt": "2026-12-12",
+          "method": "Открыт полный материал; самостоятельное краткое изложение определения."
+        }
+      ],
+      "quizEligible": true
+    },
+    {
+      "id": "nen-ragebait",
+      "slug": "ragebait",
+      "title": "Рейджбейт",
+      "aliases": [
+        "rage bait",
+        "ragebait"
+      ],
+      "definition": "Контент, специально рассчитанный на злость и возмущение. Раздраженные комментарии тоже приносят автору внимание.",
+      "categories": [
+        "slang",
+        "trends"
+      ],
+      "topics": [
+        "offline"
+      ],
+      "sources": [
+        "tj-words2025"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [
+        "brainrot",
+        "nonna-maxxing",
+        "analog-bag",
+        "grannycore"
+      ],
+      "evidence": [
+        {
+          "source": "tj-words2025",
+          "locator": "Рейджбейт",
+          "checkedAt": "2026-12-12",
+          "method": "Открыт полный материал; самостоятельное краткое изложение определения."
+        }
+      ],
+      "quizEligible": true
+    },
+    {
+      "id": "nen-parasocial",
+      "slug": "parasocial",
+      "title": "Парасоциальные отношения",
+      "aliases": [
+        "парасоциальный",
+        "parasocial"
+      ],
+      "definition": "Чувство близости к блогеру, артисту или персонажу, с которым нет взаимного личного знакомства.",
+      "categories": [
+        "slang"
+      ],
+      "topics": [
+        "fandom",
+        "relationships"
+      ],
+      "sources": [
+        "tj-words2025"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [
+        "lor",
+        "glubokiy-lor",
+        "dropnut-lor",
+        "normis"
+      ],
+      "evidence": [
+        {
+          "source": "tj-words2025",
+          "locator": "Парасоциальные отношения",
+          "checkedAt": "2026-12-12",
+          "method": "Открыт полный материал; самостоятельное краткое изложение определения."
+        }
+      ],
+      "quizEligible": true
+    },
+    {
+      "id": "nen-vibecoding",
+      "slug": "vibecoding",
+      "title": "Вайбкодинг",
+      "aliases": [
+        "vibe coding"
+      ],
+      "definition": "Создание программы через запросы к нейросети: человек описывает желаемое, а система предлагает код и исправления.",
+      "categories": [
+        "trends",
+        "slang"
+      ],
+      "topics": [
+        "money"
+      ],
+      "sources": [
+        "tj-words2025"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [
+        "vozdukhan",
+        "aerogrilniy",
+        "friendflation",
+        "askat"
+      ],
+      "evidence": [
+        {
+          "source": "tj-words2025",
+          "locator": "Вайбкодинг",
+          "checkedAt": "2026-12-12",
+          "method": "Открыт полный материал; самостоятельное краткое изложение определения."
+        }
+      ],
+      "quizEligible": true
+    },
+    {
+      "id": "nen-slop",
+      "slug": "slop",
+      "title": "Слоп",
+      "aliases": [
+        "ИИ-слоп",
+        "нейрослоп",
+        "AI slop"
+      ],
+      "definition": "Низкокачественный контент, массово сделанный нейросетями. Например, бессмысленные картинки или ролики, которыми забита лента.",
+      "categories": [
+        "slang",
+        "trends"
+      ],
+      "topics": [
+        "offline"
+      ],
+      "sources": [
+        "tj-words2025"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [
+        "brainrot",
+        "nonna-maxxing",
+        "analog-bag",
+        "grannycore"
+      ],
+      "evidence": [
+        {
+          "source": "tj-words2025",
+          "locator": "Слоп",
+          "checkedAt": "2026-12-12",
+          "method": "Открыт полный материал; самостоятельное краткое изложение определения."
+        }
+      ],
+      "quizEligible": true
+    },
+    {
+      "id": "nen-clanker",
+      "slug": "clanker",
+      "title": "Кланкер",
+      "aliases": [
+        "clanker"
+      ],
+      "definition": "Насмешливое прозвище робота или нейросети, особенно когда они ошибаются. По смыслу близко к «железяке».",
+      "categories": [
+        "slang",
+        "memes"
+      ],
+      "topics": [],
+      "sources": [
+        "tj-words2025"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [],
+      "evidence": [
+        {
+          "source": "tj-words2025",
+          "locator": "Кланкер",
+          "checkedAt": "2026-12-12",
+          "method": "Открыт полный материал; самостоятельное краткое изложение определения."
+        }
+      ],
+      "quizEligible": true
+    },
+    {
+      "id": "nen-prompt",
+      "slug": "prompt",
+      "title": "Промпт",
+      "aliases": [
+        "prompt"
+      ],
+      "definition": "Запрос или инструкция нейросети: что именно пользователь хочет от нее получить.",
+      "categories": [
+        "slang"
+      ],
+      "topics": [
+        "money"
+      ],
+      "sources": [
+        "tj-words2025"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [
+        "vozdukhan",
+        "aerogrilniy",
+        "friendflation",
+        "askat"
+      ],
+      "evidence": [
+        {
+          "source": "tj-words2025",
+          "locator": "Промпт",
+          "checkedAt": "2026-12-12",
+          "method": "Открыт полный материал; самостоятельное краткое изложение определения."
+        }
+      ],
+      "quizEligible": true
+    },
+    {
+      "id": "nen-italian-brainrot",
+      "slug": "italian-brainrot",
+      "title": "Итальянский брейнрот",
+      "aliases": [
+        "italian brainrot"
+      ],
+      "definition": "Семейство абсурдных мемов с нейросетевыми существами-гибридами и псевдоитальянскими именами. Общий сюжет им часто придумывают сами пользователи.",
+      "categories": [
+        "memes"
+      ],
+      "topics": [
+        "fandom"
+      ],
+      "sources": [
+        "nen-brain-characters"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [
+        "tralalero",
+        "ballerina-cappuccina",
+        "bombardiro",
+        "tung-sahur"
+      ],
+      "evidence": [
+        {
+          "source": "nen-brain-characters",
+          "locator": "Итальянский брейнрот",
+          "checkedAt": "2026-12-12",
+          "method": "Открыт полный материал; самостоятельное краткое изложение определения."
+        }
+      ],
+      "quizEligible": true
+    },
+    {
+      "id": "nen-tralalero",
+      "slug": "tralalero",
+      "title": "Тралалеро Тралала",
+      "aliases": [
+        "Тралалело Тралала",
+        "Tralalero Tralala"
+      ],
+      "definition": "Акула на трех ногах в кроссовках — персонаж итальянского брейнрота. Имя сопровождает ритмичная бессмысленная присказка.",
+      "categories": [
+        "memes"
+      ],
+      "topics": [
+        "fandom"
+      ],
+      "sources": [
+        "nen-brain-characters"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [
+        "italian-brainrot",
+        "bombardiro"
+      ],
+      "evidence": [
+        {
+          "source": "nen-brain-characters",
+          "locator": "Тралалеро Тралала",
+          "checkedAt": "2026-12-12",
+          "method": "Открыт полный материал; самостоятельное краткое изложение определения."
+        }
+      ],
+      "quizEligible": true
+    },
+    {
+      "id": "nen-bombardiro",
+      "slug": "bombardiro",
+      "title": "Бомбардиро Крокодило",
+      "aliases": [
+        "Bombardiro Crocodilo"
+      ],
+      "definition": "Мемный гибрид крокодила и самолета-бомбардировщика из итальянского брейнрота.",
+      "categories": [
+        "memes"
+      ],
+      "topics": [
+        "fandom"
+      ],
+      "sources": [
+        "nen-brain-characters"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [
+        "italian-brainrot",
+        "ballerina-cappuccina"
+      ],
+      "evidence": [
+        {
+          "source": "nen-brain-characters",
+          "locator": "Бомбардиро Крокодило",
+          "checkedAt": "2026-12-12",
+          "method": "Открыт полный материал; самостоятельное краткое изложение определения."
+        }
+      ],
+      "quizEligible": true
+    },
+    {
+      "id": "nen-ballerina-cappuccina",
+      "slug": "ballerina-cappuccina",
+      "title": "Балерина Капучина",
+      "aliases": [
+        "Ballerina Cappuccina"
+      ],
+      "definition": "Персонаж итальянского брейнрота: танцовщица, у которой вместо головы чашка капучино.",
+      "categories": [
+        "memes"
+      ],
+      "topics": [
+        "fandom"
+      ],
+      "sources": [
+        "nen-brain-characters"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [
+        "italian-brainrot",
+        "tung-sahur"
+      ],
+      "evidence": [
+        {
+          "source": "nen-brain-characters",
+          "locator": "Балерина Капучина",
+          "checkedAt": "2026-12-12",
+          "method": "Открыт полный материал; самостоятельное краткое изложение определения."
+        }
+      ],
+      "quizEligible": true
+    },
+    {
+      "id": "nen-tung-sahur",
+      "slug": "tung-sahur",
+      "title": "Тунг Тунг Тунг Сахур",
+      "aliases": [
+        "Tung Tung Tung Sahur"
+      ],
+      "definition": "Мемное деревянное существо с руками, ногами и дубинкой. Его часто включают в общий мир брейнрот-персонажей.",
+      "categories": [
+        "memes"
+      ],
+      "topics": [
+        "fandom"
+      ],
+      "sources": [
+        "nen-brain-characters"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [
+        "lor",
+        "glubokiy-lor",
+        "dropnut-lor",
+        "normis"
+      ],
+      "evidence": [
+        {
+          "source": "nen-brain-characters",
+          "locator": "Тунг Тунг Тунг Сахур",
+          "checkedAt": "2026-12-12",
+          "method": "Открыт полный материал; самостоятельное краткое изложение определения."
+        }
+      ],
+      "quizEligible": true
+    },
+    {
+      "id": "nen-lirili-larila",
+      "slug": "lirili-larila",
+      "title": "Лирили Ларила",
+      "aliases": [
+        "Lirili Larila"
+      ],
+      "definition": "Персонаж брейнрот-мемов, соединяющий слона и кактус. Еще одна узнаваемая деталь образа — шлепанцы.",
+      "categories": [
+        "memes"
+      ],
+      "topics": [
+        "fandom"
+      ],
+      "sources": [
+        "nen-brain-characters"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [
+        "lor",
+        "glubokiy-lor",
+        "dropnut-lor",
+        "normis"
+      ],
+      "evidence": [
+        {
+          "source": "nen-brain-characters",
+          "locator": "Лирили Ларила",
+          "checkedAt": "2026-12-12",
+          "method": "Открыт полный материал; самостоятельное краткое изложение определения."
+        }
+      ],
+      "quizEligible": true
+    },
+    {
+      "id": "nen-postironiya",
+      "slug": "postironiya",
+      "title": "Постирония",
+      "aliases": [
+        "post-irony"
+      ],
+      "definition": "Юмор, в котором трудно отделить шутку от искренности. Нарочитую нелепость могут произносить с совершенно серьезным видом.",
+      "categories": [
+        "memes",
+        "slang"
+      ],
+      "topics": [],
+      "sources": [
+        "nen-brain-characters"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [],
+      "evidence": [
+        {
+          "source": "nen-brain-characters",
+          "locator": "Постирония",
+          "checkedAt": "2026-12-12",
+          "method": "Открыт полный материал; самостоятельное краткое изложение определения."
+        }
+      ],
+      "quizEligible": true
+    },
+    {
+      "id": "nen-side-quest",
+      "slug": "side-quest",
+      "title": "Побочный квест",
+      "aliases": [
+        "side quest",
+        "сайд-квест"
+      ],
+      "definition": "В игре — необязательное задание вне основного сюжета. В жизни — небольшое приключение ради удовольствия: новый маршрут, мастер-класс или неожиданное хобби.",
+      "categories": [
+        "trends",
+        "slang"
+      ],
+      "topics": [
+        "gaming",
+        "offline"
+      ],
+      "sources": [
+        "nen-sidequests"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [
+        "lor",
+        "glubokiy-lor",
+        "dropnut-lor",
+        "investitsiya-v-lor"
+      ],
+      "evidence": [
+        {
+          "source": "nen-sidequests",
+          "locator": "Побочный квест",
+          "checkedAt": "2026-12-12",
+          "method": "Открыт полный материал; самостоятельное краткое изложение определения."
+        }
+      ],
+      "quizEligible": true
+    },
+    {
+      "id": "nen-sidequest-maxxing",
+      "slug": "sidequest-maxxing",
+      "title": "Максинг побочных квестов",
+      "aliases": [
+        "side quest maxxing",
+        "side quest maxxers"
+      ],
+      "definition": "Попытка набрать как можно больше маленьких приключений и достижений вне основной работы или учебы. Даже отдых превращается в список целей.",
+      "categories": [
+        "trends"
+      ],
+      "topics": [
+        "maxxing",
+        "offline"
+      ],
+      "sources": [
+        "nen-sidequests"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [
+        "side-quest",
+        "digital-detox"
+      ],
+      "evidence": [
+        {
+          "source": "nen-sidequests",
+          "locator": "Максинг побочных квестов",
+          "checkedAt": "2026-12-12",
+          "method": "Открыт полный материал; самостоятельное краткое изложение определения."
+        }
+      ],
+      "quizEligible": true
+    },
+    {
+      "id": "nen-poetcore",
+      "slug": "poetcore",
+      "title": "Поэткор",
+      "aliases": [
+        "poetcore"
+      ],
+      "definition": "Одежда с настроением читателя и автора дневников: свободные свитера, твид, потертые пиджаки, ранцы. Романтичный образ без обязательного готического драматизма.",
+      "categories": [
+        "aesthetics"
+      ],
+      "topics": [
+        "style"
+      ],
+      "sources": [
+        "nen-poetcore"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [
+        "era",
+        "looksmaxxing",
+        "softmaxxing",
+        "hardmaxxing"
+      ],
+      "evidence": [
+        {
+          "source": "nen-poetcore",
+          "locator": "Поэткор",
+          "checkedAt": "2026-12-12",
+          "method": "Открыт полный материал; самостоятельное краткое изложение определения."
+        }
+      ],
+      "quizEligible": true
+    },
+    {
+      "id": "nen-vinishko-tyan",
+      "slug": "vinishko-tyan",
+      "title": "Винишко-тян",
+      "aliases": [
+        "винишко тян"
+      ],
+      "definition": "Интернет-типаж второй половины 2010-х: каре, яркие волосы, очки и демонстративная любовь к философии. Название обычно звучало насмешливо.",
+      "categories": [
+        "past",
+        "people"
+      ],
+      "topics": [
+        "style"
+      ],
+      "sources": [
+        "nen-poetcore"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [
+        "era",
+        "looksmaxxing",
+        "softmaxxing",
+        "hardmaxxing"
+      ],
+      "evidence": [
+        {
+          "source": "nen-poetcore",
+          "locator": "Винишко-тян",
+          "checkedAt": "2026-12-12",
+          "method": "Открыт полный материал; самостоятельное краткое изложение определения."
+        }
+      ],
+      "quizEligible": false
+    },
+    {
+      "id": "nen-fomo",
+      "slug": "fomo",
+      "title": "FOMO",
+      "aliases": [
+        "фомо",
+        "fear of missing out"
+      ],
+      "definition": "Страх пропустить что-то важное или интересное: кажется, что все вокруг успевают жить, а вы остаетесь в стороне.",
+      "categories": [
+        "slang"
+      ],
+      "topics": [
+        "offline"
+      ],
+      "sources": [
+        "nen-romo"
+      ],
+      "generations": [],
+      "keywords": [
+        "боюсь пропустить упущенные возможности"
+      ],
+      "related": [
+        "romo",
+        "digital-detox"
+      ],
+      "evidence": [
+        {
+          "source": "nen-romo",
+          "locator": "FOMO",
+          "checkedAt": "2026-12-12",
+          "method": "Открыт полный материал; самостоятельное краткое изложение определения."
+        }
+      ],
+      "quizEligible": true
+    },
+    {
+      "id": "nen-romo",
+      "slug": "romo",
+      "title": "ROMO",
+      "aliases": [
+        "ромо",
+        "relief of missing out"
+      ],
+      "definition": "Облегчение от того, что можно пропустить событие или тренд. Вместо тревоги из-за несостоявшейся вечеринки — радость от свободного вечера.",
+      "categories": [
+        "trends",
+        "slang"
+      ],
+      "topics": [
+        "offline"
+      ],
+      "sources": [
+        "nen-romo"
+      ],
+      "generations": [],
+      "keywords": [
+        "рад что не пошел отдых вместо вечеринки"
+      ],
+      "related": [
+        "fomo",
+        "side-quest"
+      ],
+      "evidence": [
+        {
+          "source": "nen-romo",
+          "locator": "ROMO",
+          "checkedAt": "2026-12-12",
+          "method": "Открыт полный материал; самостоятельное краткое изложение определения."
+        }
+      ],
+      "quizEligible": true
+    },
+    {
+      "id": "nen-friendfluence",
+      "slug": "friendfluence",
+      "title": "Френдфлюенс",
+      "aliases": [
+        "friendfluence",
+        "френдфлюэнс"
+      ],
+      "definition": "Участие друзей в вашей романтической жизни: вместе обсуждать знакомства, выбирать, кому ответить, и советоваться после свидания. Последнее решение все равно остается вашим.",
+      "categories": [
+        "trends"
+      ],
+      "topics": [
+        "relationships"
+      ],
+      "sources": [
+        "nen-friendfluence"
+      ],
+      "generations": [],
+      "keywords": [
+        "френдфлюенсеры советы друзей знакомства"
+      ],
+      "related": [
+        "shipperit",
+        "solo-maxxing",
+        "friendflation",
+        "delulu"
+      ],
+      "evidence": [
+        {
+          "source": "nen-friendfluence",
+          "locator": "Френдфлюенс",
+          "checkedAt": "2026-12-12",
+          "method": "Открыт полный материал; самостоятельное краткое изложение определения."
+        }
+      ],
+      "quizEligible": true
+    },
+    {
+      "id": "nen-bathroom-camping",
+      "slug": "bathroom-camping",
+      "title": "Туалетный кемпинг",
+      "aliases": [
+        "bathroom camping",
+        "кемпинг в ванной"
+      ],
+      "definition": "Уединение в ванной или туалете ради короткой передышки от людей и шума. В соцсетях эту привычку обсуждают как отдельный тренд.",
+      "categories": [
+        "trends"
+      ],
+      "topics": [
+        "offline"
+      ],
+      "sources": [
+        "nen-camping"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [
+        "brainrot",
+        "nonna-maxxing",
+        "analog-bag",
+        "grannycore"
+      ],
+      "evidence": [
+        {
+          "source": "nen-camping",
+          "locator": "Туалетный кемпинг",
+          "checkedAt": "2026-12-12",
+          "method": "Открыт полный материал; самостоятельное краткое изложение определения."
+        }
+      ],
+      "quizEligible": true
+    },
+    {
+      "id": "nen-bed-rotting",
+      "slug": "bed-rotting",
+      "title": "Бед-роттинг",
+      "aliases": [
+        "bed rotting",
+        "бедроттинг"
+      ],
+      "definition": "Проводить часы отдыха в постели: читать, смотреть сериалы, листать телефон. Название буквально означает «гниение в кровати», но употребляется образно.",
+      "categories": [
+        "trends"
+      ],
+      "topics": [
+        "offline"
+      ],
+      "sources": [
+        "nen-camping"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [
+        "brainrot",
+        "nonna-maxxing",
+        "analog-bag",
+        "grannycore"
+      ],
+      "evidence": [
+        {
+          "source": "nen-camping",
+          "locator": "Бед-роттинг",
+          "checkedAt": "2026-12-12",
+          "method": "Открыт полный материал; самостоятельное краткое изложение определения."
+        }
+      ],
+      "quizEligible": true
+    },
+    {
+      "id": "nen-cleantok",
+      "slug": "cleantok",
+      "title": "Клинток",
+      "aliases": [
+        "CleanTok"
+      ],
+      "definition": "Ролики об уборке в TikTok: превращение беспорядка в чистоту, организация вещей и небольшие домашние челленджи.",
+      "categories": [
+        "trends"
+      ],
+      "topics": [],
+      "sources": [
+        "nen-cleantok"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [],
+      "evidence": [
+        {
+          "source": "nen-cleantok",
+          "locator": "Клинток",
+          "checkedAt": "2026-12-12",
+          "method": "Открыт полный материал; самостоятельное краткое изложение определения."
+        }
+      ],
+      "quizEligible": true
+    },
+    {
+      "id": "nen-choppelganger",
+      "slug": "choppelganger",
+      "title": "Чоппелгангер",
+      "aliases": [
+        "choppelganger"
+      ],
+      "definition": "Обидное слово для человека, которого считают менее привлекательным двойником другого. Пришло из англоязычных соцсетей; оценка внешности здесь заведомо субъективна.",
+      "categories": [
+        "people",
+        "slang"
+      ],
+      "topics": [],
+      "sources": [
+        "nen-choppel"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [],
+      "evidence": [
+        {
+          "source": "nen-choppel",
+          "locator": "Чоппелгангер",
+          "checkedAt": "2026-12-12",
+          "method": "Открыт полный материал; самостоятельное краткое изложение определения."
+        }
+      ],
+      "quizEligible": false
+    },
+    {
+      "id": "nen-flip-phone-summer",
+      "slug": "flip-phone-summer",
+      "title": "Лето с раскладушкой",
+      "aliases": [
+        "flip phone summer"
+      ],
+      "definition": "Отказ от смартфона в пользу простого телефона на лето. Англоязычный сетевой тренд, который помогает его участникам реже зависать в приложениях.",
+      "categories": [
+        "trends"
+      ],
+      "topics": [
+        "offline"
+      ],
+      "sources": [
+        "nen-analog-tech"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [
+        "brainrot",
+        "nonna-maxxing",
+        "analog-bag",
+        "grannycore"
+      ],
+      "evidence": [
+        {
+          "source": "nen-analog-tech",
+          "locator": "Лето с раскладушкой",
+          "checkedAt": "2026-12-12",
+          "method": "Открыт полный материал; самостоятельное краткое изложение определения."
+        }
+      ],
+      "quizEligible": true
+    },
+    {
+      "id": "nen-millennial-pause",
+      "slug": "millennial-pause",
+      "title": "Миллениальская пауза",
+      "aliases": [
+        "millennial pause"
+      ],
+      "definition": "Короткая заминка в начале видео после включения записи. В соцсетях над ней шутят как над привычкой старших пользователей.",
+      "categories": [
+        "memes"
+      ],
+      "topics": [],
+      "sources": [
+        "nen-generation-culture"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [],
+      "evidence": [
+        {
+          "source": "nen-generation-culture",
+          "locator": "Миллениальская пауза",
+          "checkedAt": "2026-12-12",
+          "method": "Открыт полный материал; самостоятельное краткое изложение определения."
+        }
+      ],
+      "quizEligible": false
+    },
+    {
+      "id": "nen-keyboard-smash",
+      "slug": "keyboard-smash",
+      "title": "Клавиатурный смех",
+      "aliases": [
+        "keyboard smash",
+        "клавиатурный набор"
+      ],
+      "definition": "Случайная последовательность букв вместо привычного «ха-ха». В переписке так показывают сильный смех или эмоциональную реакцию.",
+      "categories": [
+        "gestures"
+      ],
+      "topics": [],
+      "sources": [
+        "nen-generation-culture"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [
+        "emoji-skull",
+        "emoji-clown",
+        "emoji-eyes"
+      ],
+      "evidence": [
+        {
+          "source": "nen-generation-culture",
+          "locator": "Клавиатурный смех",
+          "checkedAt": "2026-12-12",
+          "method": "Открыт полный материал; самостоятельное краткое изложение определения."
+        }
+      ],
+      "quizEligible": false
+    },
+    {
+      "id": "nen-micro-retirement",
+      "slug": "micro-retirement",
+      "title": "Микропенсия",
+      "aliases": [
+        "micro retirement",
+        "микро-ретайрмент"
+      ],
+      "definition": "Длительный перерыв в работе на накопленные деньги, не дожидаясь обычной пенсии. В молодежных обсуждениях это способ чередовать работу и свободную жизнь.",
+      "categories": [
+        "trends"
+      ],
+      "topics": [
+        "money"
+      ],
+      "sources": [
+        "nen-generation-culture"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [
+        "vozdukhan",
+        "aerogrilniy",
+        "friendflation",
+        "askat"
+      ],
+      "evidence": [
+        {
+          "source": "nen-generation-culture",
+          "locator": "Микропенсия",
+          "checkedAt": "2026-12-12",
+          "method": "Открыт полный материал; самостоятельное краткое изложение определения."
+        }
+      ],
+      "quizEligible": true
+    },
+    {
+      "id": "nen-fanfic",
+      "slug": "fanfic",
+      "title": "Фанфик",
+      "aliases": [
+        "fanfiction",
+        "фанфикшен"
+      ],
+      "definition": "История, которую поклонник пишет на основе уже существующей книги, игры, фильма или другой вселенной.",
+      "categories": [
+        "slang"
+      ],
+      "topics": [
+        "fandom"
+      ],
+      "sources": [
+        "tj-fanfic"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [
+        "canon",
+        "au",
+        "fandom",
+        "steklo"
+      ],
+      "evidence": [
+        {
+          "source": "tj-fanfic",
+          "locator": "Фанфик",
+          "checkedAt": "2026-12-12",
+          "method": "Открыт полный материал; самостоятельное краткое изложение определения."
+        }
+      ],
+      "quizEligible": true
+    },
+    {
+      "id": "nen-fandom",
+      "slug": "fandom",
+      "title": "Фандом",
+      "aliases": [
+        "fandom"
+      ],
+      "definition": "Сообщество поклонников произведения или артиста. В каталогах фанфиков так также называют исходную вселенную.",
+      "categories": [
+        "slang"
+      ],
+      "topics": [
+        "fandom"
+      ],
+      "sources": [
+        "tj-fanfic"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [
+        "lor",
+        "glubokiy-lor",
+        "dropnut-lor",
+        "normis"
+      ],
+      "evidence": [
+        {
+          "source": "tj-fanfic",
+          "locator": "Фандом",
+          "checkedAt": "2026-12-12",
+          "method": "Открыт полный материал; самостоятельное краткое изложение определения."
+        }
+      ],
+      "quizEligible": true
+    },
+    {
+      "id": "nen-canon",
+      "slug": "canon",
+      "title": "Канон",
+      "aliases": [
+        "canon"
+      ],
+      "definition": "События, характеры и устройство мира, установленные оригинальным произведением. Фанатские версии могут от них отличаться.",
+      "categories": [
+        "slang"
+      ],
+      "topics": [
+        "fandom"
+      ],
+      "sources": [
+        "tj-fanfic"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [
+        "au",
+        "ooc",
+        "lor"
+      ],
+      "evidence": [
+        {
+          "source": "tj-fanfic",
+          "locator": "Канон",
+          "checkedAt": "2026-12-12",
+          "method": "Открыт полный материал; самостоятельное краткое изложение определения."
+        }
+      ],
+      "quizEligible": true
+    },
+    {
+      "id": "nen-au",
+      "slug": "au",
+      "title": "AU",
+      "aliases": [
+        "ау",
+        "альтернативная вселенная"
+      ],
+      "definition": "Пометка фанфика, в котором изменены события или устройство исходного мира. Например, знакомых героев перенесли в другую эпоху.",
+      "categories": [
+        "slang"
+      ],
+      "topics": [
+        "fandom"
+      ],
+      "sources": [
+        "tj-fanfic"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [
+        "canon",
+        "crossover"
+      ],
+      "evidence": [
+        {
+          "source": "tj-fanfic",
+          "locator": "AU",
+          "checkedAt": "2026-12-12",
+          "method": "Открыт полный материал; самостоятельное краткое изложение определения."
+        }
+      ],
+      "quizEligible": true
+    },
+    {
+      "id": "nen-ooc",
+      "slug": "ooc",
+      "title": "OOC",
+      "aliases": [
+        "оос",
+        "out of character"
+      ],
+      "definition": "Пометка: характер или поведение героя заметно отличается от оригинального произведения.",
+      "categories": [
+        "slang"
+      ],
+      "topics": [
+        "fandom"
+      ],
+      "sources": [
+        "tj-fanfic"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [
+        "canon",
+        "fanfic"
+      ],
+      "evidence": [
+        {
+          "source": "tj-fanfic",
+          "locator": "OOC",
+          "checkedAt": "2026-12-12",
+          "method": "Открыт полный материал; самостоятельное краткое изложение определения."
+        }
+      ],
+      "quizEligible": true
+    },
+    {
+      "id": "nen-crossover",
+      "slug": "crossover",
+      "title": "Кроссовер",
+      "aliases": [
+        "crossover"
+      ],
+      "definition": "История, объединяющая героев или миры разных произведений.",
+      "categories": [
+        "slang"
+      ],
+      "topics": [
+        "fandom"
+      ],
+      "sources": [
+        "tj-fanfic"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [
+        "lor",
+        "glubokiy-lor",
+        "dropnut-lor",
+        "normis"
+      ],
+      "evidence": [
+        {
+          "source": "tj-fanfic",
+          "locator": "Кроссовер",
+          "checkedAt": "2026-12-12",
+          "method": "Открыт полный материал; самостоятельное краткое изложение определения."
+        }
+      ],
+      "quizEligible": true
+    },
+    {
+      "id": "nen-steklo",
+      "slug": "steklo",
+      "title": "Стекло",
+      "aliases": [
+        "жевать стекло"
+      ],
+      "definition": "В фанатской речи — трагичный сюжет, от которого больно за героев. «Жевать стекло» значит читать или смотреть такое произведение.",
+      "categories": [
+        "slang"
+      ],
+      "topics": [
+        "fandom"
+      ],
+      "sources": [
+        "tj-fanfic"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [
+        "lor",
+        "glubokiy-lor",
+        "dropnut-lor",
+        "normis"
+      ],
+      "evidence": [
+        {
+          "source": "tj-fanfic",
+          "locator": "Стекло",
+          "checkedAt": "2026-12-12",
+          "method": "Открыт полный материал; самостоятельное краткое изложение определения."
+        }
+      ],
+      "quizEligible": true
+    },
+    {
+      "id": "nen-original",
+      "slug": "original",
+      "title": "Ориджинал",
+      "aliases": [
+        "original"
+      ],
+      "definition": "Самостоятельная история с придуманными автором миром и персонажами, опубликованная на площадке для фанатского творчества.",
+      "categories": [
+        "slang"
+      ],
+      "topics": [
+        "fandom"
+      ],
+      "sources": [
+        "tj-fanfic"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [
+        "lor",
+        "glubokiy-lor",
+        "dropnut-lor",
+        "normis"
+      ],
+      "evidence": [
+        {
+          "source": "tj-fanfic",
+          "locator": "Ориджинал",
+          "checkedAt": "2026-12-12",
+          "method": "Открыт полный материал; самостоятельное краткое изложение определения."
+        }
+      ],
+      "quizEligible": true
+    },
+    {
+      "id": "nen-beta-reader",
+      "slug": "beta-reader",
+      "title": "Бета-ридер",
+      "aliases": [
+        "бета",
+        "beta reader"
+      ],
+      "definition": "Помощник автора, который читает текст до публикации и помогает исправить языковые и стилистические ошибки.",
+      "categories": [
+        "slang"
+      ],
+      "topics": [
+        "fandom"
+      ],
+      "sources": [
+        "tj-fanfic"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [
+        "lor",
+        "glubokiy-lor",
+        "dropnut-lor",
+        "normis"
+      ],
+      "evidence": [
+        {
+          "source": "tj-fanfic",
+          "locator": "Бета-ридер",
+          "checkedAt": "2026-12-12",
+          "method": "Открыт полный материал; самостоятельное краткое изложение определения."
+        }
+      ],
+      "quizEligible": true
+    },
+    {
+      "id": "nen-drabble",
+      "slug": "drabble",
+      "title": "Драббл",
+      "aliases": [
+        "drabble"
+      ],
+      "definition": "Очень короткий текст в фанатском творчестве: небольшая сцена или зарисовка вместо длинной истории.",
+      "categories": [
+        "slang"
+      ],
+      "topics": [
+        "fandom"
+      ],
+      "sources": [
+        "tj-fanfic"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [
+        "lor",
+        "glubokiy-lor",
+        "dropnut-lor",
+        "normis"
+      ],
+      "evidence": [
+        {
+          "source": "tj-fanfic",
+          "locator": "Драббл",
+          "checkedAt": "2026-12-12",
+          "method": "Открыт полный материал; самостоятельное краткое изложение определения."
+        }
+      ],
+      "quizEligible": true
+    },
+    {
+      "id": "nen-kpop",
+      "slug": "kpop",
+      "title": "Кей-поп",
+      "aliases": [
+        "k-pop",
+        "к-поп",
+        "kpop"
+      ],
+      "definition": "Южнокорейская поп-музыка и индустрия вокруг нее, где песни, хореография и визуальные образы работают вместе.",
+      "categories": [
+        "trends"
+      ],
+      "topics": [
+        "fandom"
+      ],
+      "sources": [
+        "tj-kpop"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [
+        "idol",
+        "bias",
+        "lightstick"
+      ],
+      "evidence": [
+        {
+          "source": "tj-kpop",
+          "locator": "Кей-поп",
+          "checkedAt": "2026-12-12",
+          "method": "Открыт полный материал; самостоятельное краткое изложение определения."
+        }
+      ],
+      "quizEligible": true
+    },
+    {
+      "id": "nen-idol",
+      "slug": "idol",
+      "title": "Айдол",
+      "aliases": [
+        "idol"
+      ],
+      "definition": "Артист корейской поп-индустрии, обычно прошедший подготовку в агентстве: вокал, танцы и работу на публике.",
+      "categories": [
+        "people"
+      ],
+      "topics": [
+        "fandom"
+      ],
+      "sources": [
+        "tj-kpop"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [
+        "trainee",
+        "bias",
+        "maknae"
+      ],
+      "evidence": [
+        {
+          "source": "tj-kpop",
+          "locator": "Айдол",
+          "checkedAt": "2026-12-12",
+          "method": "Открыт полный материал; самостоятельное краткое изложение определения."
+        }
+      ],
+      "quizEligible": true
+    },
+    {
+      "id": "nen-bias",
+      "slug": "bias",
+      "title": "Биас",
+      "aliases": [
+        "bias"
+      ],
+      "definition": "Любимый участник музыкальной группы в речи поклонников кей-попа.",
+      "categories": [
+        "slang"
+      ],
+      "topics": [
+        "fandom"
+      ],
+      "sources": [
+        "tj-kpop"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [
+        "lor",
+        "glubokiy-lor",
+        "dropnut-lor",
+        "normis"
+      ],
+      "evidence": [
+        {
+          "source": "tj-kpop",
+          "locator": "Биас",
+          "checkedAt": "2026-12-12",
+          "method": "Открыт полный материал; самостоятельное краткое изложение определения."
+        }
+      ],
+      "quizEligible": true
+    },
+    {
+      "id": "nen-trainee",
+      "slug": "trainee",
+      "title": "Трейни",
+      "aliases": [
+        "trainee"
+      ],
+      "definition": "Будущий артист на обучении в корейском музыкальном агентстве. Дебют ему еще предстоит.",
+      "categories": [
+        "people"
+      ],
+      "topics": [
+        "fandom"
+      ],
+      "sources": [
+        "tj-kpop"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [
+        "lor",
+        "glubokiy-lor",
+        "dropnut-lor",
+        "normis"
+      ],
+      "evidence": [
+        {
+          "source": "tj-kpop",
+          "locator": "Трейни",
+          "checkedAt": "2026-12-12",
+          "method": "Открыт полный материал; самостоятельное краткое изложение определения."
+        }
+      ],
+      "quizEligible": true
+    },
+    {
+      "id": "nen-maknae",
+      "slug": "maknae",
+      "title": "Макнэ",
+      "aliases": [
+        "maknae"
+      ],
+      "definition": "Самый младший участник кей-поп-группы. Речь о возрасте, а не о времени вступления в коллектив.",
+      "categories": [
+        "slang"
+      ],
+      "topics": [
+        "fandom"
+      ],
+      "sources": [
+        "tj-kpop"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [
+        "lor",
+        "glubokiy-lor",
+        "dropnut-lor",
+        "normis"
+      ],
+      "evidence": [
+        {
+          "source": "tj-kpop",
+          "locator": "Макнэ",
+          "checkedAt": "2026-12-12",
+          "method": "Открыт полный материал; самостоятельное краткое изложение определения."
+        }
+      ],
+      "quizEligible": true
+    },
+    {
+      "id": "nen-lightstick",
+      "slug": "lightstick",
+      "title": "Лайтстик",
+      "aliases": [
+        "lightstick"
+      ],
+      "definition": "Фирменный светящийся аксессуар поклонников музыкальной группы. На концерте такие огни превращают зал в часть шоу.",
+      "categories": [
+        "trends"
+      ],
+      "topics": [
+        "fandom"
+      ],
+      "sources": [
+        "tj-kpop"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [
+        "lor",
+        "glubokiy-lor",
+        "dropnut-lor",
+        "normis"
+      ],
+      "evidence": [
+        {
+          "source": "tj-kpop",
+          "locator": "Лайтстик",
+          "checkedAt": "2026-12-12",
+          "method": "Открыт полный материал; самостоятельное краткое изложение определения."
+        }
+      ],
+      "quizEligible": true
+    },
+    {
+      "id": "nen-kpop-card",
+      "slug": "kpop-card",
+      "title": "Картон",
+      "aliases": [
+        "фотокарточка айдола"
+      ],
+      "definition": "На языке кей-поп-фанатов — коллекционная фотокарточка артиста. Такие карточки, например, вкладывают в музыкальные альбомы.",
+      "categories": [
+        "slang"
+      ],
+      "topics": [
+        "fandom"
+      ],
+      "sources": [
+        "tj-kpop"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [
+        "lor",
+        "glubokiy-lor",
+        "dropnut-lor",
+        "normis"
+      ],
+      "evidence": [
+        {
+          "source": "tj-kpop",
+          "locator": "Картон",
+          "checkedAt": "2026-12-12",
+          "method": "Открыт полный материал; самостоятельное краткое изложение определения."
+        }
+      ],
+      "quizEligible": true
+    },
+    {
+      "id": "nen-fancam",
+      "slug": "fancam",
+      "title": "Фанкам",
+      "aliases": [
+        "fancam"
+      ],
+      "definition": "Видео выступления, в котором камера следит за одним конкретным артистом.",
+      "categories": [
+        "slang"
+      ],
+      "topics": [
+        "fandom"
+      ],
+      "sources": [
+        "tj-kpop"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [
+        "lor",
+        "glubokiy-lor",
+        "dropnut-lor",
+        "normis"
+      ],
+      "evidence": [
+        {
+          "source": "tj-kpop",
+          "locator": "Фанкам",
+          "checkedAt": "2026-12-12",
+          "method": "Открыт полный материал; самостоятельное краткое изложение определения."
+        }
+      ],
+      "quizEligible": true
+    },
+    {
+      "id": "nen-fanchant",
+      "slug": "fanchant",
+      "title": "Фанчант",
+      "aliases": [
+        "fanchant"
+      ],
+      "definition": "Подготовленные выкрики фанатов во время выступления: имена участников или фразы в нужных местах песни.",
+      "categories": [
+        "slang"
+      ],
+      "topics": [
+        "fandom"
+      ],
+      "sources": [
+        "tj-kpop"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [
+        "lor",
+        "glubokiy-lor",
+        "dropnut-lor",
+        "normis"
+      ],
+      "evidence": [
+        {
+          "source": "tj-kpop",
+          "locator": "Фанчант",
+          "checkedAt": "2026-12-12",
+          "method": "Открыт полный материал; самостоятельное краткое изложение определения."
+        }
+      ],
+      "quizEligible": true
+    },
+    {
+      "id": "nen-coverdance",
+      "slug": "coverdance",
+      "title": "Каверденс",
+      "aliases": [
+        "cover dance"
+      ],
+      "definition": "Повторение хореографии любимых артистов. Фанаты разучивают номер и снимают собственное исполнение.",
+      "categories": [
+        "trends"
+      ],
+      "topics": [
+        "fandom"
+      ],
+      "sources": [
+        "tj-kpop"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [
+        "lor",
+        "glubokiy-lor",
+        "dropnut-lor",
+        "normis"
+      ],
+      "evidence": [
+        {
+          "source": "tj-kpop",
+          "locator": "Каверденс",
+          "checkedAt": "2026-12-12",
+          "method": "Открыт полный материал; самостоятельное краткое изложение определения."
+        }
+      ],
+      "quizEligible": true
+    },
+    {
+      "id": "nen-agritsya",
+      "slug": "agritsya",
+      "title": "Агриться",
+      "aliases": [
+        "агр",
+        "сагриться"
+      ],
+      "definition": "Злиться и вести себя агрессивно. Может описывать реакцию и в игре, и в обычном разговоре.",
+      "categories": [
+        "slang"
+      ],
+      "topics": [
+        "gaming",
+        "school"
+      ],
+      "sources": [
+        "urgpu"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [
+        "lor",
+        "glubokiy-lor",
+        "dropnut-lor",
+        "investitsiya-v-lor"
+      ],
+      "evidence": [
+        {
+          "source": "urgpu",
+          "locator": "Агриться",
+          "checkedAt": "2026-12-12",
+          "method": "Открыт полный материал; самостоятельное краткое изложение определения."
+        }
+      ],
+      "quizEligible": true
+    },
+    {
+      "id": "nen-ban",
+      "slug": "ban",
+      "title": "Бан",
+      "aliases": [
+        "банить",
+        "забанить"
+      ],
+      "definition": "Блокировка пользователя в интернете: ограничение доступа к аккаунту, чату или площадке.",
+      "categories": [
+        "slang"
+      ],
+      "topics": [
+        "gaming"
+      ],
+      "sources": [
+        "urgpu"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [
+        "lor",
+        "glubokiy-lor",
+        "dropnut-lor",
+        "investitsiya-v-lor"
+      ],
+      "evidence": [
+        {
+          "source": "urgpu",
+          "locator": "Бан",
+          "checkedAt": "2026-12-12",
+          "method": "Открыт полный материал; самостоятельное краткое изложение определения."
+        }
+      ],
+      "quizEligible": true
+    },
+    {
+      "id": "nen-dnokly",
+      "slug": "dnokly",
+      "title": "Дноклы",
+      "aliases": [],
+      "definition": "Шутливое сокращение слова «одноклассники».",
+      "categories": [
+        "slang"
+      ],
+      "topics": [
+        "school"
+      ],
+      "sources": [
+        "urgpu"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [
+        "smellmaxxing",
+        "ohaeshechki",
+        "six-seven",
+        "okak"
+      ],
+      "evidence": [
+        {
+          "source": "urgpu",
+          "locator": "Дноклы",
+          "checkedAt": "2026-12-12",
+          "method": "Открыт полный материал; самостоятельное краткое изложение определения."
+        }
+      ],
+      "quizEligible": true
+    },
+    {
+      "id": "nen-katka",
+      "slug": "katka",
+      "title": "Катка",
+      "aliases": [],
+      "definition": "Одна игровая партия или матч. «Еще катку» — предложение сыграть снова.",
+      "categories": [
+        "slang"
+      ],
+      "topics": [
+        "gaming"
+      ],
+      "sources": [
+        "urgpu"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [
+        "noob",
+        "cheater",
+        "tashcher"
+      ],
+      "evidence": [
+        {
+          "source": "urgpu",
+          "locator": "Катка",
+          "checkedAt": "2026-12-12",
+          "method": "Открыт полный материал; самостоятельное краткое изложение определения."
+        }
+      ],
+      "quizEligible": true
+    },
+    {
+      "id": "nen-creepy",
+      "slug": "creepy",
+      "title": "Криповый",
+      "aliases": [
+        "creepy",
+        "крипота"
+      ],
+      "definition": "Пугающий, жутковатый, вызывающий неприятное ощущение. Так могут описать картинку, историю или поведение.",
+      "categories": [
+        "slang"
+      ],
+      "topics": [
+        "fandom"
+      ],
+      "sources": [
+        "urgpu"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [
+        "lor",
+        "glubokiy-lor",
+        "dropnut-lor",
+        "normis"
+      ],
+      "evidence": [
+        {
+          "source": "urgpu",
+          "locator": "Криповый",
+          "checkedAt": "2026-12-12",
+          "method": "Открыт полный материал; самостоятельное краткое изложение определения."
+        }
+      ],
+      "quizEligible": true
+    },
+    {
+      "id": "nen-merch",
+      "slug": "merch",
+      "title": "Мерч",
+      "aliases": [
+        "merch"
+      ],
+      "definition": "Вещи с символикой артиста, группы или другого проекта: футболки, значки, сумки и многое другое.",
+      "categories": [
+        "slang"
+      ],
+      "topics": [
+        "fandom",
+        "money"
+      ],
+      "sources": [
+        "urgpu"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [
+        "lor",
+        "glubokiy-lor",
+        "dropnut-lor",
+        "normis"
+      ],
+      "evidence": [
+        {
+          "source": "urgpu",
+          "locator": "Мерч",
+          "checkedAt": "2026-12-12",
+          "method": "Открыт полный материал; самостоятельное краткое изложение определения."
+        }
+      ],
+      "quizEligible": true
+    },
+    {
+      "id": "nen-noob",
+      "slug": "noob",
+      "title": "Нуб",
+      "aliases": [
+        "noob",
+        "нубас"
+      ],
+      "definition": "Новичок или неопытный игрок. Иногда это беззлобная самоирония, иногда — обидная оценка чужой игры.",
+      "categories": [
+        "slang",
+        "people"
+      ],
+      "topics": [
+        "gaming"
+      ],
+      "sources": [
+        "urgpu"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [
+        "tashcher",
+        "skill"
+      ],
+      "evidence": [
+        {
+          "source": "urgpu",
+          "locator": "Нуб",
+          "checkedAt": "2026-12-12",
+          "method": "Открыт полный материал; самостоятельное краткое изложение определения."
+        }
+      ],
+      "quizEligible": true
+    },
+    {
+      "id": "nen-pal",
+      "slug": "pal",
+      "title": "Паль",
+      "aliases": [
+        "паленый"
+      ],
+      "definition": "Подделка, чаще всего одежда или обувь, которую выдают за известный бренд.",
+      "categories": [
+        "slang"
+      ],
+      "topics": [
+        "money",
+        "style"
+      ],
+      "sources": [
+        "urgpu"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [
+        "era",
+        "looksmaxxing",
+        "softmaxxing",
+        "hardmaxxing"
+      ],
+      "evidence": [
+        {
+          "source": "urgpu",
+          "locator": "Паль",
+          "checkedAt": "2026-12-12",
+          "method": "Открыт полный материал; самостоятельное краткое изложение определения."
+        }
+      ],
+      "quizEligible": true
+    },
+    {
+      "id": "nen-tashcher",
+      "slug": "tashcher",
+      "title": "Тащер",
+      "aliases": [
+        "тащить"
+      ],
+      "definition": "Сильный игрок, способный помочь команде выиграть даже трудный матч.",
+      "categories": [
+        "slang",
+        "people"
+      ],
+      "topics": [
+        "gaming"
+      ],
+      "sources": [
+        "urgpu"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [
+        "lor",
+        "glubokiy-lor",
+        "dropnut-lor",
+        "investitsiya-v-lor"
+      ],
+      "evidence": [
+        {
+          "source": "urgpu",
+          "locator": "Тащер",
+          "checkedAt": "2026-12-12",
+          "method": "Открыт полный материал; самостоятельное краткое изложение определения."
+        }
+      ],
+      "quizEligible": true
+    },
+    {
+      "id": "nen-facepalm",
+      "slug": "facepalm",
+      "title": "Фейспалм",
+      "aliases": [
+        "facepalm",
+        "🤦"
+      ],
+      "definition": "Жест «лицо в ладони»: реакция на неловкость, глупость или разочарование.",
+      "categories": [
+        "gestures",
+        "slang"
+      ],
+      "topics": [],
+      "sources": [
+        "urgpu"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [
+        "emoji-skull",
+        "emoji-clown",
+        "emoji-eyes"
+      ],
+      "evidence": [
+        {
+          "source": "urgpu",
+          "locator": "Фейспалм",
+          "checkedAt": "2026-12-12",
+          "method": "Открыт полный материал; самостоятельное краткое изложение определения."
+        }
+      ],
+      "quizEligible": false
+    },
+    {
+      "id": "nen-chill",
+      "slug": "chill",
+      "title": "Чилить",
+      "aliases": [
+        "chill",
+        "чилл"
+      ],
+      "definition": "Спокойно отдыхать и расслабляться, никуда не торопясь.",
+      "categories": [
+        "slang"
+      ],
+      "topics": [
+        "offline"
+      ],
+      "sources": [
+        "urgpu"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [
+        "brainrot",
+        "nonna-maxxing",
+        "analog-bag",
+        "grannycore"
+      ],
+      "evidence": [
+        {
+          "source": "urgpu",
+          "locator": "Чилить",
+          "checkedAt": "2026-12-12",
+          "method": "Открыт полный материал; самостоятельное краткое изложение определения."
+        }
+      ],
+      "quizEligible": true
+    },
+    {
+      "id": "nen-cheater",
+      "slug": "cheater",
+      "title": "Читер",
+      "aliases": [
+        "cheater"
+      ],
+      "definition": "Игрок, который получает нечестное преимущество с помощью запрещенных средств.",
+      "categories": [
+        "slang",
+        "people"
+      ],
+      "topics": [
+        "gaming"
+      ],
+      "sources": [
+        "urgpu"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [
+        "lor",
+        "glubokiy-lor",
+        "dropnut-lor",
+        "investitsiya-v-lor"
+      ],
+      "evidence": [
+        {
+          "source": "urgpu",
+          "locator": "Читер",
+          "checkedAt": "2026-12-12",
+          "method": "Открыт полный материал; самостоятельное краткое изложение определения."
+        }
+      ],
+      "quizEligible": true
+    },
+    {
+      "id": "nen-cringe",
+      "slug": "cringe",
+      "title": "Кринж",
+      "aliases": [
+        "cringe",
+        "кринге",
+        "кринжовый"
+      ],
+      "definition": "Неловкость и стыд за чужие или собственные действия: хочется отвернуться и не смотреть.",
+      "categories": [
+        "slang"
+      ],
+      "topics": [],
+      "sources": [
+        "urgpu"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [],
+      "evidence": [
+        {
+          "source": "urgpu",
+          "locator": "Кринж",
+          "checkedAt": "2026-12-12",
+          "method": "Открыт полный материал; самостоятельное краткое изложение определения."
+        }
+      ],
+      "quizEligible": true
+    },
+    {
+      "id": "nen-rofl",
+      "slug": "rofl",
+      "title": "Рофл",
+      "aliases": [
+        "rofl",
+        "рофлить"
+      ],
+      "definition": "Шутка или сильный смех. «Я рофлю» может означать, что сказанное не нужно понимать всерьез.",
+      "categories": [
+        "slang"
+      ],
+      "topics": [],
+      "sources": [
+        "urgpu"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [
+        "lol",
+        "oru"
+      ],
+      "evidence": [
+        {
+          "source": "urgpu",
+          "locator": "Рофл",
+          "checkedAt": "2026-12-12",
+          "method": "Открыт полный материал; самостоятельное краткое изложение определения."
+        }
+      ],
+      "quizEligible": true
+    },
+    {
+      "id": "nen-lol",
+      "slug": "lol",
+      "title": "Лол",
+      "aliases": [
+        "lol"
+      ],
+      "definition": "Короткая реакция на что-то смешное в переписке. Иногда выражает ироническое удивление.",
+      "categories": [
+        "slang",
+        "gestures"
+      ],
+      "topics": [],
+      "sources": [
+        "urgpu"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [
+        "rofl",
+        "emoji-skull"
+      ],
+      "evidence": [
+        {
+          "source": "urgpu",
+          "locator": "Лол",
+          "checkedAt": "2026-12-12",
+          "method": "Открыт полный материал; самостоятельное краткое изложение определения."
+        }
+      ],
+      "quizEligible": false
+    },
+    {
+      "id": "nen-check",
+      "slug": "check",
+      "title": "Чекать",
+      "aliases": [
+        "check",
+        "чекни"
+      ],
+      "definition": "Проверять или просматривать. «Чекни сообщение» — просьба заглянуть в переписку.",
+      "categories": [
+        "slang"
+      ],
+      "topics": [],
+      "sources": [
+        "urgpu"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [],
+      "evidence": [
+        {
+          "source": "urgpu",
+          "locator": "Чекать",
+          "checkedAt": "2026-12-12",
+          "method": "Открыт полный материал; самостоятельное краткое изложение определения."
+        }
+      ],
+      "quizEligible": true
+    },
+    {
+      "id": "nen-brick",
+      "slug": "brick",
+      "title": "Телефон-кирпич",
+      "aliases": [
+        "Brick",
+        "брикинг"
+      ],
+      "definition": "В тренде Brick доступ к выбранным приложениям блокируют, а для разблокировки нужно физическое устройство. Идея — разорвать привычку автоматически открывать ленту.",
+      "categories": [
+        "trends"
+      ],
+      "topics": [
+        "offline"
+      ],
+      "sources": [
+        "nen-brick"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [
+        "dumbphone",
+        "digital-detox"
+      ],
+      "evidence": [
+        {
+          "source": "nen-brick",
+          "locator": "Телефон-кирпич",
+          "checkedAt": "2026-12-12",
+          "method": "Открыт полный материал; самостоятельное краткое изложение определения."
+        }
+      ],
+      "quizEligible": true
+    },
+    {
+      "id": "nen-rawdogging",
+      "slug": "rawdogging",
+      "title": "Роудоггинг",
+      "aliases": [
+        "rawdogging",
+        "raw dogging",
+        "равдоггинг"
+      ],
+      "definition": "В цифровом тренде — проводить время без привычных развлечений и экранов: например, ехать без наушников. У английского слова есть и сексуальное значение.",
+      "categories": [
+        "trends"
+      ],
+      "topics": [
+        "offline"
+      ],
+      "sources": [
+        "nen-brick"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [
+        "brainrot",
+        "nonna-maxxing",
+        "analog-bag",
+        "grannycore"
+      ],
+      "evidence": [
+        {
+          "source": "nen-brick",
+          "locator": "Роудоггинг",
+          "checkedAt": "2026-12-12",
+          "method": "Открыт полный материал; самостоятельное краткое изложение определения."
+        }
+      ],
+      "quizEligible": false
+    },
+    {
+      "id": "nen-dumbphone",
+      "slug": "dumbphone",
+      "title": "Дамбофон",
+      "aliases": [
+        "dumbphone",
+        "dumb phone",
+        "тупой телефон"
+      ],
+      "definition": "Простой телефон с ограниченными функциями вместо смартфона. Его выбирают, чтобы звонить и оставаться на связи без постоянного доступа к приложениям.",
+      "categories": [
+        "trends"
+      ],
+      "topics": [
+        "offline"
+      ],
+      "sources": [
+        "nen-brick"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [
+        "brainrot",
+        "nonna-maxxing",
+        "analog-bag",
+        "grannycore"
+      ],
+      "evidence": [
+        {
+          "source": "nen-brick",
+          "locator": "Дамбофон",
+          "checkedAt": "2026-12-12",
+          "method": "Открыт полный материал; самостоятельное краткое изложение определения."
+        }
+      ],
+      "quizEligible": true
+    },
+    {
+      "id": "nen-digital-detox",
+      "slug": "digital-detox",
+      "title": "Цифровой детокс",
+      "aliases": [
+        "digital detox",
+        "цифровая разгрузка"
+      ],
+      "definition": "Временное сокращение экранного времени: от паузы в соцсетях до выходного без гаджетов. Это название привычки, а не медицинская процедура.",
+      "categories": [
+        "trends"
+      ],
+      "topics": [
+        "offline"
+      ],
+      "sources": [
+        "nen-brick"
+      ],
+      "generations": [],
+      "keywords": [
+        "отдых от телефона без гаджетов"
+      ],
+      "related": [
+        "brainrot",
+        "nonna-maxxing",
+        "analog-bag",
+        "grannycore"
+      ],
+      "evidence": [
+        {
+          "source": "nen-brick",
+          "locator": "Цифровой детокс",
+          "checkedAt": "2026-12-12",
+          "method": "Открыт полный материал; самостоятельное краткое изложение определения."
+        }
+      ],
+      "quizEligible": true
+    },
+    {
+      "id": "nen-vanilno",
+      "slug": "vanilno",
+      "title": "Ванильно",
+      "aliases": [
+        "ванильный"
+      ],
+      "definition": "Слишком романтично и сентиментально. Филолог Светлана Гурьянова приводит это употребление как пример сленга, который стали использовать реже.",
+      "categories": [
+        "slang",
+        "cringe"
+      ],
+      "topics": [
+        "relationships"
+      ],
+      "sources": [
+        "tj-language"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [
+        "shipperit",
+        "solo-maxxing",
+        "friendflation",
+        "delulu"
+      ],
+      "evidence": [
+        {
+          "source": "tj-language",
+          "locator": "Ванильно",
+          "checkedAt": "2026-12-12",
+          "method": "Открыт полный материал; самостоятельное краткое изложение определения."
+        }
+      ],
+      "quizEligible": false,
+      "decliningEvidence": {
+        "source": "tj-language",
+        "description": "Интервью 12.09.2025: филолог прямо называет употребление редеющим."
+      }
+    },
+    {
+      "id": "nen-kun",
+      "slug": "kun",
+      "title": "Кун",
+      "aliases": [
+        "кунчик"
+      ],
+      "definition": "Юноша или парень в русскоязычном интернет-сленге, связанном с японской культурой. Слово образовано от японского суффикса; в общем сленге употребляется реже.",
+      "categories": [
+        "slang",
+        "cringe"
+      ],
+      "topics": [
+        "fandom"
+      ],
+      "sources": [
+        "tj-language"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [
+        "tyan",
+        "fanfic"
+      ],
+      "evidence": [
+        {
+          "source": "tj-language",
+          "locator": "Кун",
+          "checkedAt": "2026-12-12",
+          "method": "Открыт полный материал; самостоятельное краткое изложение определения."
+        }
+      ],
+      "quizEligible": true,
+      "decliningEvidence": {
+        "source": "tj-language",
+        "description": "Интервью 12.09.2025: филолог прямо называет употребление редеющим."
+      }
+    },
+    {
+      "id": "nen-tyan",
+      "slug": "tyan",
+      "title": "Тян",
+      "aliases": [
+        "тянка"
+      ],
+      "definition": "Девушка в русскоязычном интернет-сленге, связанном с аниме. Название восходит к японскому суффиксу; его использование за пределами сообщества сокращается.",
+      "categories": [
+        "slang",
+        "cringe"
+      ],
+      "topics": [
+        "fandom"
+      ],
+      "sources": [
+        "tj-language"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [
+        "kun",
+        "altushka"
+      ],
+      "evidence": [
+        {
+          "source": "tj-language",
+          "locator": "Тян",
+          "checkedAt": "2026-12-12",
+          "method": "Открыт полный материал; самостоятельное краткое изложение определения."
+        }
+      ],
+      "quizEligible": true,
+      "decliningEvidence": {
+        "source": "tj-language",
+        "description": "Интервью 12.09.2025: филолог прямо называет употребление редеющим."
+      }
+    },
+    {
+      "id": "nen-kamchatka",
+      "slug": "kamchatka",
+      "title": "Камчатка",
+      "aliases": [],
+      "definition": "Задние парты в классе. Школьное прозвище, которое пережило не одно поколение учеников.",
+      "categories": [
+        "past",
+        "slang"
+      ],
+      "topics": [
+        "school"
+      ],
+      "sources": [
+        "tj-language"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [
+        "smellmaxxing",
+        "ohaeshechki",
+        "six-seven",
+        "okak"
+      ],
+      "evidence": [
+        {
+          "source": "tj-language",
+          "locator": "Камчатка",
+          "checkedAt": "2026-12-12",
+          "method": "Открыт полный материал; самостоятельное краткое изложение определения."
+        }
+      ],
+      "quizEligible": true
+    },
+    {
+      "id": "nen-klassuha",
+      "slug": "klassuha",
+      "title": "Классуха",
+      "aliases": [],
+      "definition": "Фамильярное прозвище классной руководительницы. Слово из школьного жаргона, у которого есть долгая история.",
+      "categories": [
+        "past",
+        "slang"
+      ],
+      "topics": [
+        "school"
+      ],
+      "sources": [
+        "tj-language"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [
+        "smellmaxxing",
+        "ohaeshechki",
+        "six-seven",
+        "okak"
+      ],
+      "evidence": [
+        {
+          "source": "tj-language",
+          "locator": "Классуха",
+          "checkedAt": "2026-12-12",
+          "method": "Открыт полный материал; самостоятельное краткое изложение определения."
+        }
+      ],
+      "quizEligible": true
+    },
+    {
+      "id": "nen-unboxing",
+      "slug": "unboxing",
+      "title": "Анбоксинг",
+      "aliases": [
+        "unboxing",
+        "распаковка"
+      ],
+      "definition": "Видео или фотографии, на которых человек открывает покупку либо посылку и показывает содержимое.",
+      "categories": [
+        "trends"
+      ],
+      "topics": [
+        "money"
+      ],
+      "sources": [
+        "mel-school2017"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [
+        "vozdukhan",
+        "aerogrilniy",
+        "friendflation",
+        "askat"
+      ],
+      "evidence": [
+        {
+          "source": "mel-school2017",
+          "locator": "Анбоксинг",
+          "checkedAt": "2026-12-12",
+          "method": "Открыт полный материал; самостоятельное краткое изложение определения."
+        }
+      ],
+      "quizEligible": true
+    },
+    {
+      "id": "nen-bro",
+      "slug": "bro",
+      "title": "Бро",
+      "aliases": [
+        "bro"
+      ],
+      "definition": "Дружеское обращение к собеседнику: примерно как «брат», но родство не требуется.",
+      "categories": [
+        "slang"
+      ],
+      "topics": [
+        "relationships",
+        "school"
+      ],
+      "sources": [
+        "mel-school2017"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [
+        "smellmaxxing",
+        "ohaeshechki",
+        "shipperit",
+        "six-seven"
+      ],
+      "evidence": [
+        {
+          "source": "mel-school2017",
+          "locator": "Бро",
+          "checkedAt": "2026-12-12",
+          "method": "Открыт полный материал; самостоятельное краткое изложение определения."
+        }
+      ],
+      "quizEligible": true
+    },
+    {
+      "id": "nen-go",
+      "slug": "go",
+      "title": "Го",
+      "aliases": [
+        "гоу",
+        "go"
+      ],
+      "definition": "Короткое приглашение что-нибудь сделать: пойти гулять, сыграть или начать общее дело.",
+      "categories": [
+        "slang"
+      ],
+      "topics": [
+        "gaming",
+        "school"
+      ],
+      "sources": [
+        "mel-school2017"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [
+        "lor",
+        "glubokiy-lor",
+        "dropnut-lor",
+        "investitsiya-v-lor"
+      ],
+      "evidence": [
+        {
+          "source": "mel-school2017",
+          "locator": "Го",
+          "checkedAt": "2026-12-12",
+          "method": "Открыт полный материал; самостоятельное краткое изложение определения."
+        }
+      ],
+      "quizEligible": true
+    },
+    {
+      "id": "nen-dratuti",
+      "slug": "dratuti",
+      "title": "Дратути",
+      "aliases": [],
+      "definition": "Нарочито исковерканное «здравствуйте» — шутливое приветствие, знакомое по мемам 2010-х.",
+      "categories": [
+        "past",
+        "slang"
+      ],
+      "topics": [],
+      "sources": [
+        "mel-school2017"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [],
+      "evidence": [
+        {
+          "source": "mel-school2017",
+          "locator": "Дратути",
+          "checkedAt": "2026-12-12",
+          "method": "Открыт полный материал; самостоятельное краткое изложение определения."
+        }
+      ],
+      "quizEligible": true
+    },
+    {
+      "id": "nen-izi",
+      "slug": "izi",
+      "title": "Изи",
+      "aliases": [
+        "easy",
+        "на изи"
+      ],
+      "definition": "Легко, без особых усилий. Можно пройти уровень на изи или так же описать простое задание.",
+      "categories": [
+        "slang"
+      ],
+      "topics": [
+        "gaming",
+        "school"
+      ],
+      "sources": [
+        "mel-school2017"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [
+        "lor",
+        "glubokiy-lor",
+        "dropnut-lor",
+        "investitsiya-v-lor"
+      ],
+      "evidence": [
+        {
+          "source": "mel-school2017",
+          "locator": "Изи",
+          "checkedAt": "2026-12-12",
+          "method": "Открыт полный материал; самостоятельное краткое изложение определения."
+        }
+      ],
+      "quizEligible": true
+    },
+    {
+      "id": "nen-letsplay",
+      "slug": "letsplay",
+      "title": "Летсплей",
+      "aliases": [
+        "let’s play",
+        "letsplay"
+      ],
+      "definition": "Запись прохождения видеоигры с комментариями человека, который в нее играет.",
+      "categories": [
+        "trends"
+      ],
+      "topics": [
+        "gaming"
+      ],
+      "sources": [
+        "mel-school2017"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [
+        "lor",
+        "glubokiy-lor",
+        "dropnut-lor",
+        "investitsiya-v-lor"
+      ],
+      "evidence": [
+        {
+          "source": "mel-school2017",
+          "locator": "Летсплей",
+          "checkedAt": "2026-12-12",
+          "method": "Открыт полный материал; самостоятельное краткое изложение определения."
+        }
+      ],
+      "quizEligible": true
+    },
+    {
+      "id": "nen-mb",
+      "slug": "mb",
+      "title": "МБ",
+      "aliases": [
+        "мб"
+      ],
+      "definition": "Сокращенное «может быть» в переписке.",
+      "categories": [
+        "slang"
+      ],
+      "topics": [
+        "school"
+      ],
+      "sources": [
+        "mel-school2017"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [
+        "smellmaxxing",
+        "ohaeshechki",
+        "six-seven",
+        "okak"
+      ],
+      "evidence": [
+        {
+          "source": "mel-school2017",
+          "locator": "МБ",
+          "checkedAt": "2026-12-12",
+          "method": "Открыт полный материал; самостоятельное краткое изложение определения."
+        }
+      ],
+      "quizEligible": true
+    },
+    {
+      "id": "nen-oru",
+      "slug": "oru",
+      "title": "Ору",
+      "aliases": [
+        "орать"
+      ],
+      "definition": "В комментариях часто означает «очень смешно», даже если человек вовсе не кричит вслух.",
+      "categories": [
+        "slang",
+        "gestures"
+      ],
+      "topics": [],
+      "sources": [
+        "mel-school2017"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [
+        "emoji-skull",
+        "emoji-clown",
+        "emoji-eyes"
+      ],
+      "evidence": [
+        {
+          "source": "mel-school2017",
+          "locator": "Ору",
+          "checkedAt": "2026-12-12",
+          "method": "Открыт полный материал; самостоятельное краткое изложение определения."
+        }
+      ],
+      "quizEligible": false
+    },
+    {
+      "id": "nen-skill",
+      "slug": "skill",
+      "title": "Скилл",
+      "aliases": [
+        "skill",
+        "скил"
+      ],
+      "definition": "Умение, мастерство. В играх — насколько хорошо человек справляется с игровыми задачами.",
+      "categories": [
+        "slang"
+      ],
+      "topics": [
+        "gaming"
+      ],
+      "sources": [
+        "mel-school2017"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [
+        "lor",
+        "glubokiy-lor",
+        "dropnut-lor",
+        "investitsiya-v-lor"
+      ],
+      "evidence": [
+        {
+          "source": "mel-school2017",
+          "locator": "Скилл",
+          "checkedAt": "2026-12-12",
+          "method": "Открыт полный материал; самостоятельное краткое изложение определения."
+        }
+      ],
+      "quizEligible": true
+    },
+    {
+      "id": "nen-prank",
+      "slug": "prank",
+      "title": "Пранк",
+      "aliases": [
+        "prank"
+      ],
+      "definition": "Розыгрыш. Если его снимают для интернета, реакция участника обычно становится главным содержанием ролика.",
+      "categories": [
+        "trends"
+      ],
+      "topics": [
+        "school"
+      ],
+      "sources": [
+        "mel-school2017"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [
+        "smellmaxxing",
+        "ohaeshechki",
+        "six-seven",
+        "okak"
+      ],
+      "evidence": [
+        {
+          "source": "mel-school2017",
+          "locator": "Пранк",
+          "checkedAt": "2026-12-12",
+          "method": "Открыт полный материал; самостоятельное краткое изложение определения."
+        }
+      ],
+      "quizEligible": true
+    },
+    {
+      "id": "nen-backburner",
+      "slug": "backburner",
+      "title": "Бэкбернер",
+      "aliases": [
+        "back burner",
+        "backburner",
+        "бэкбёрнер"
+      ],
+      "definition": "Потенциальный партнер, с которым поддерживают контакт «на всякий случай», пока отношения строят с кем-то другим. Человек в запасе может не знать о такой роли.",
+      "categories": [
+        "slang"
+      ],
+      "topics": [
+        "relationships"
+      ],
+      "sources": [
+        "nen-backburner"
+      ],
+      "generations": [],
+      "keywords": [
+        "запасной партнер план б"
+      ],
+      "related": [
+        "situationship",
+        "gosting"
+      ],
+      "evidence": [
+        {
+          "source": "nen-backburner",
+          "locator": "Бэкбернер",
+          "checkedAt": "2026-12-12",
+          "method": "Открыт полный материал; самостоятельное краткое изложение определения."
+        }
+      ],
+      "quizEligible": true
     }
   ]
 }

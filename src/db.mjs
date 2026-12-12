@@ -3,6 +3,7 @@ import {readFileSync,mkdirSync} from 'node:fs';
 import {dirname,resolve} from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {normalize,score} from './search.mjs';
+import {migrate} from './features.mjs';
 export const root=resolve(dirname(fileURLToPath(import.meta.url)),'..');
 export const seed=JSON.parse(readFileSync(resolve(root,'data/seed.json'),'utf8'));
 export function openDB(path=resolve(root,process.env.DB_PATH||'var/encyclopedia.sqlite')){
@@ -18,7 +19,7 @@ export function openDB(path=resolve(root,process.env.DB_PATH||'var/encyclopedia.
  CREATE TABLE IF NOT EXISTS pending_articles(url TEXT PRIMARY KEY,title TEXT NOT NULL,reason TEXT NOT NULL,discovered_at TEXT NOT NULL DEFAULT CURRENT_TIMESTAMP);
  CREATE VIRTUAL TABLE IF NOT EXISTS concepts_fts USING fts5(id UNINDEXED,title,aliases,definition,keywords,tokenize='unicode61');`);
  db.exec('BEGIN');try{for(const s of seed.sources)db.prepare('INSERT OR IGNORE INTO sources VALUES(?,?,?,?)').run(s.id,s.url,s.title,s.checkedAt);
- for(const c of seed.concepts){if(db.prepare('SELECT id FROM concepts WHERE id=?').get(c.id))continue;saveConcept(db,c,'seed');}db.exec('COMMIT');}catch(e){db.exec('ROLLBACK');throw e;}return db;
+ for(const c of seed.concepts){if(db.prepare('SELECT id FROM concepts WHERE id=?').get(c.id))continue;saveConcept(db,c,'seed');}db.exec('COMMIT');}catch(e){db.exec('ROLLBACK');throw e;}migrate(db);return db;
 }
 export function saveConcept(db,c,actor='import'){
  if(!c.id||!c.slug||!c.title||!c.definition||!c.sources?.length)throw Error('Missing required concept fields');
@@ -35,7 +36,7 @@ export function saveConcept(db,c,actor='import'){
  db.prepare('INSERT INTO revisions(concept_id,old_payload,new_payload,actor) VALUES(?,?,?,?)').run(c.id,old?.payload||null,payload,actor);db.exec('RELEASE save_concept');return true;
  }catch(e){db.exec('ROLLBACK TO save_concept; RELEASE save_concept');throw e;}
 }
-export const allConcepts=db=>db.prepare('SELECT payload FROM concepts ORDER BY title').all().map(r=>JSON.parse(r.payload));
+export const allConcepts=db=>db.prepare('SELECT payload FROM concepts ORDER BY title').all().map(r=>JSON.parse(r.payload)).filter(c=>!c.hidden);
 export function search(db,{q='',category='',collection='',generation=''}={}){q=q.slice(0,160);let hits=new Set();const tokens=normalize(q).split(' ').filter(Boolean);if(tokens.length){const match=tokens.map(t=>'"'+t+'"*').join(' AND ');hits=new Set(db.prepare('SELECT id FROM concepts_fts WHERE concepts_fts MATCH ? LIMIT 200').all(match).map(x=>x.id));}
  return allConcepts(db).filter(c=>(!category||c.categories.includes(category))&&(!collection||c.topics.includes(collection))&&(!generation||c.generations.some(g=>g.id===generation))).map(c=>({c,score:Math.max(score(c,q),hits.has(c.id)?45:0)})).filter(x=>x.score>0).sort((a,b)=>b.score-a.score||a.c.title.localeCompare(b.c.title,'ru')).map(x=>x.c);
 }
