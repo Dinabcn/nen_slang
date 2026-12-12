@@ -1,0 +1,7 @@
+export const normalize=s=>String(s).normalize('NFKC').toLowerCase().replace(/ё/g,'е').replace(/[^\p{L}\p{N}\s]/gu,' ').replace(/\s+/g,' ').trim();
+const letters={а:'a',б:'b',в:'v',г:'g',д:'d',е:'e',ж:'zh',з:'z',и:'i',й:'y',к:'k',л:'l',м:'m',н:'n',о:'o',п:'p',р:'r',с:'s',т:'t',у:'u',ф:'f',х:'kh',ц:'ts',ч:'ch',ш:'sh',щ:'shch',ъ:'',ы:'y',ь:'',э:'e',ю:'yu',я:'ya'};
+export const transliterate=s=>normalize(s).split('').map(c=>letters[c]??c).join('');
+export function distance(a,b){if(Math.abs(a.length-b.length)>2)return 3;let row=Array.from({length:b.length+1},(_,i)=>i);for(let i=1;i<=a.length;i++){const next=[i];for(let j=1;j<=b.length;j++)next[j]=Math.min(next[j-1]+1,row[j]+1,row[j-1]+(a[i-1]!==b[j-1]));row=next;}return row[b.length];}
+export function score(card,query){const q=normalize(query);if(!q)return 1;const names=[card.title,...card.aliases].map(normalize);if(names.includes(q))return 100; if(names.some(n=>n.includes(q)))return 80;const tq=transliterate(q);if(names.some(n=>transliterate(n)===tq))return 90;
+const text=normalize([card.title,...card.aliases,card.definition,...card.keywords].join(' '));const words=text.split(' ');const tokens=q.split(' ');if(tokens.every(t=>words.some(w=>w===t||(t.length>=4&&w.startsWith(t.slice(0,Math.max(4,t.length-2)))))))return 50;
+if(q.length>=4&&q.length<=32&&names.some(n=>distance(n,q)<= (q.length>7?2:1)||distance(transliterate(n),tq)<=1))return 20;return 0;}

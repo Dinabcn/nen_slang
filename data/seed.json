@@ -1,0 +1,1379 @@
+{
+  "version": 1,
+  "sources": [
+    {
+      "id": "glossary",
+      "url": "https://n-e-n.ru/luksmaksing-praym-i-investicii-v-lor-novyy-urok-podrostkovogo-yazyka/",
+      "title": "Луксмаксинг, прайм и инвестиции в лор: новый урок подросткового языка",
+      "checkedAt": "2026-12-11"
+    },
+    {
+      "id": "words",
+      "url": "https://n-e-n.ru/vozduhan-aerogrilnyy-larp-8-novyh-slov-iz-podrostkovogo-slenga/",
+      "title": "Воздухан, аэрогрильный, ларп: 8 новых слов из подросткового сленга",
+      "checkedAt": "2026-12-11"
+    },
+    {
+      "id": "memes",
+      "url": "https://n-e-n.ru/six-seven-ank-okak-obnovlaem-roditelskiy-slovar-podrostkovogo-slenga/",
+      "title": "«Сикс-севен», «черемша» и «окак»: обновляем родительский словарь подросткового сленга",
+      "checkedAt": "2026-12-11"
+    },
+    {
+      "id": "maxxing",
+      "url": "https://n-e-n.ru/vse-podrostkovye-maxingi/",
+      "title": "Все подростковые «максинги»: ТикТок тренды, которые могут однажды дойти до нас",
+      "checkedAt": "2026-12-11"
+    },
+    {
+      "id": "aura",
+      "url": "https://n-e-n.ru/chto-takoe-aura-farming-battly/",
+      "title": "«Тунг-тунг-тунг-сахур» на улицах города, или Что такое аура-фарминг баттлы",
+      "checkedAt": "2026-12-11"
+    },
+    {
+      "id": "nonna",
+      "url": "https://n-e-n.ru/italianskaa-babushka-kak-rolevaa-model-fenomen-nonna-maxxing/",
+      "title": "Итальянская бабушка как ролевая модель: феномен nonna-maxxing",
+      "checkedAt": "2026-12-11"
+    },
+    {
+      "id": "analog",
+      "url": "https://n-e-n.ru/chto-takoe-analoggovaya-sumka-i-zachem-ona-zumeram/",
+      "title": "Что такое «аналоговая сумка» и зачем она зумерам. Возможно, вам тоже надо",
+      "checkedAt": "2026-12-11"
+    },
+    {
+      "id": "granny",
+      "url": "https://n-e-n.ru/grannycore-pochemu-zumery-hotat-zhit-kak-babushki-i-dedushki/",
+      "title": "Грэнникор: почему зумеры хотят жить как бабушки и дедушки",
+      "checkedAt": "2026-12-11"
+    },
+    {
+      "id": "solo",
+      "url": "https://n-e-n.ru/solo-maxxing-zumery-otkazyvautsa-ot-svidaniy-v-polzu-odinochestva/",
+      "title": "Solo-Maxxing: зумеры отказываются от свиданий в пользу одиночества",
+      "checkedAt": "2026-12-11"
+    },
+    {
+      "id": "friends",
+      "url": "https://n-e-n.ru/friendflation-pochemu-zumeram-trudno-druzhit/",
+      "title": "Friendflation: что это такое и почему зумерам трудно дружить",
+      "checkedAt": "2026-12-11"
+    },
+    {
+      "id": "numbers",
+      "url": "https://n-e-n.ru/memy-six-seven-52-group-7-svodat-s-uma-millenialov-i-zumerov/",
+      "title": "«67», «52», «41» и «Group 7»: мемы поколения Альфа, которые сводят с ума миллениалов и зумеров",
+      "checkedAt": "2026-12-11"
+    },
+    {
+      "id": "brain",
+      "url": "https://n-e-n.ru/pravda-li-mozg-gniet-ot-brainrot-kontenta-otvechaut-uchenye/",
+      "title": "Правда ли мозг гниет от брейнрот-контента? Отвечают ученые",
+      "checkedAt": "2026-12-11"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "nen-lor",
+      "slug": "lor",
+      "title": "Лор",
+      "aliases": [
+        "lore",
+        "предыстория"
+      ],
+      "definition": "История персонажа или мира; в разговоре — еще и прошлое человека, особенно его неожиданные подробности.",
+      "categories": [
+        "slang"
+      ],
+      "topics": [
+        "gaming",
+        "fandom"
+      ],
+      "sources": [
+        "glossary"
+      ],
+      "generations": [],
+      "keywords": [
+        "история биография прошлое как все началось"
+      ],
+      "related": [
+        "glubokiy-lor",
+        "investitsiya-v-lor"
+      ]
+    },
+    {
+      "id": "nen-glubokiy-lor",
+      "slug": "glubokiy-lor",
+      "title": "Глубокий лор",
+      "aliases": [
+        "deep lore"
+      ],
+      "definition": "Богатая событиями биография: за человеком или историей стоит много подробностей.",
+      "categories": [
+        "slang"
+      ],
+      "topics": [
+        "gaming",
+        "fandom"
+      ],
+      "sources": [
+        "glossary"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [
+        "lor"
+      ]
+    },
+    {
+      "id": "nen-dropnut-lor",
+      "slug": "dropnut-lor",
+      "title": "Дропнуть лор",
+      "aliases": [
+        "дропать лор"
+      ],
+      "definition": "Неожиданно рассказать историю из своего прошлого.",
+      "categories": [
+        "slang"
+      ],
+      "topics": [
+        "gaming",
+        "fandom"
+      ],
+      "sources": [
+        "glossary"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [
+        "lor"
+      ]
+    },
+    {
+      "id": "nen-investitsiya-v-lor",
+      "slug": "investitsiya-v-lor",
+      "title": "Инвестиция в лор",
+      "aliases": [
+        "инвестиции в лор"
+      ],
+      "definition": "Поступок ради истории, которую потом можно будет рассказывать.",
+      "categories": [
+        "slang"
+      ],
+      "topics": [
+        "gaming"
+      ],
+      "sources": [
+        "glossary"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [
+        "lor",
+        "igrok"
+      ]
+    },
+    {
+      "id": "nen-igrok",
+      "slug": "igrok",
+      "title": "Игрок",
+      "aliases": [
+        "player"
+      ],
+      "definition": "В интернет-сленге — человек, который действует по своим правилам и не боится выделяться.",
+      "categories": [
+        "slang",
+        "people"
+      ],
+      "topics": [
+        "gaming"
+      ],
+      "sources": [
+        "glossary"
+      ],
+      "generations": [],
+      "keywords": [
+        "самостоятельный независимый"
+      ],
+      "related": [
+        "npc"
+      ]
+    },
+    {
+      "id": "nen-npc",
+      "slug": "npc",
+      "title": "NPC",
+      "aliases": [
+        "НПС",
+        "непись",
+        "non-player character"
+      ],
+      "definition": "В игре — персонаж под управлением программы. В сленге — насмешливое обозначение человека, который будто действует по готовому сценарию.",
+      "categories": [
+        "slang",
+        "people"
+      ],
+      "topics": [
+        "gaming"
+      ],
+      "sources": [
+        "glossary"
+      ],
+      "generations": [],
+      "keywords": [],
+      "warning": "В отношении человека может звучать оскорбительно.",
+      "related": [
+        "igrok",
+        "lor"
+      ]
+    },
+    {
+      "id": "nen-normis",
+      "slug": "normis",
+      "title": "Нормис",
+      "aliases": [
+        "normie",
+        "нормисы"
+      ],
+      "definition": "Человек с массовыми вкусами, не погруженный в особые субкультуры. Часто звучит пренебрежительно или самоиронично.",
+      "categories": [
+        "slang",
+        "people"
+      ],
+      "topics": [
+        "fandom"
+      ],
+      "sources": [
+        "glossary"
+      ],
+      "generations": [],
+      "keywords": [],
+      "warning": "Может использоваться как насмешка."
+    },
+    {
+      "id": "nen-prime",
+      "slug": "prime",
+      "title": "Прайм",
+      "aliases": [
+        "prime",
+        "прайм-эра"
+      ],
+      "definition": "Лучший период, пик возможностей, успеха или привлекательности.",
+      "categories": [
+        "slang"
+      ],
+      "topics": [
+        "gaming"
+      ],
+      "sources": [
+        "glossary"
+      ],
+      "generations": [],
+      "keywords": [
+        "расцвет лучшая пора пик"
+      ],
+      "related": [
+        "era"
+      ]
+    },
+    {
+      "id": "nen-era",
+      "slug": "era",
+      "title": "Эра",
+      "aliases": [
+        "era"
+      ],
+      "definition": "Период жизни, связанный с увлечением, привычкой или настроением. Часто сказано с самоиронией.",
+      "categories": [
+        "slang"
+      ],
+      "topics": [
+        "style"
+      ],
+      "sources": [
+        "glossary"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [
+        "prime"
+      ]
+    },
+    {
+      "id": "nen-looksmaxxing",
+      "slug": "looksmaxxing",
+      "title": "Луксмаксинг",
+      "aliases": [
+        "looksmaxxing",
+        "looksmaxing",
+        "луксмаксингом"
+      ],
+      "definition": "Стремление максимально улучшить внешность. Методы варьируются от ухода за собой до радикальных вмешательств.",
+      "categories": [
+        "trends",
+        "aesthetics"
+      ],
+      "topics": [
+        "maxxing",
+        "style"
+      ],
+      "sources": [
+        "glossary"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [
+        "softmaxxing",
+        "hardmaxxing",
+        "mogging"
+      ],
+      "warning": "Популярность практики не подтверждает ее безопасность."
+    },
+    {
+      "id": "nen-softmaxxing",
+      "slug": "softmaxxing",
+      "title": "Софтмаксинг",
+      "aliases": [
+        "softmaxxing",
+        "софт-максинг"
+      ],
+      "definition": "Подход к улучшению внешности через уход, стрижку, одежду и повседневные привычки.",
+      "categories": [
+        "trends",
+        "aesthetics"
+      ],
+      "topics": [
+        "maxxing",
+        "style"
+      ],
+      "sources": [
+        "maxxing"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [
+        "looksmaxxing",
+        "hardmaxxing"
+      ]
+    },
+    {
+      "id": "nen-hardmaxxing",
+      "slug": "hardmaxxing",
+      "title": "Хардмаксинг",
+      "aliases": [
+        "hardmaxxing",
+        "хард-максинг"
+      ],
+      "definition": "Радикальное изменение внешности, включая хирургические и другие инвазивные вмешательства.",
+      "categories": [
+        "trends",
+        "aesthetics"
+      ],
+      "topics": [
+        "maxxing",
+        "style"
+      ],
+      "sources": [
+        "maxxing"
+      ],
+      "generations": [],
+      "keywords": [],
+      "warning": "Некоторые практики опасны. Карточка объясняет термин, а не рекомендует вмешательства.",
+      "related": [
+        "looksmaxxing",
+        "softmaxxing"
+      ]
+    },
+    {
+      "id": "nen-smellmaxxing",
+      "slug": "smellmaxxing",
+      "title": "Смеллмаксинг",
+      "aliases": [
+        "smellmaxxing",
+        "смелл-максинг"
+      ],
+      "definition": "Увлечение подбором парфюмерии, чтобы производить более привлекательное впечатление.",
+      "categories": [
+        "trends"
+      ],
+      "topics": [
+        "maxxing",
+        "style",
+        "school"
+      ],
+      "sources": [
+        "maxxing"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [
+        "looksmaxxing"
+      ]
+    },
+    {
+      "id": "nen-auramaxxing",
+      "slug": "auramaxxing",
+      "title": "Аурамаксинг",
+      "aliases": [
+        "auramaxxing",
+        "аура-максинг"
+      ],
+      "definition": "Стремление улучшать впечатление от себя через уверенность, спокойствие и присутствие в моменте.",
+      "categories": [
+        "trends"
+      ],
+      "topics": [
+        "maxxing",
+        "aura"
+      ],
+      "sources": [
+        "maxxing"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [
+        "aura",
+        "aura-farming"
+      ]
+    },
+    {
+      "id": "nen-vozdukhan",
+      "slug": "vozdukhan",
+      "title": "Воздухан",
+      "aliases": [
+        "воздуханы",
+        "пустослов"
+      ],
+      "definition": "Человек, чьи громкие обещания и рассказы о достижениях не подкрепляются делами.",
+      "categories": [
+        "slang",
+        "people",
+        "memes"
+      ],
+      "topics": [
+        "money"
+      ],
+      "sources": [
+        "words"
+      ],
+      "generations": [],
+      "keywords": [
+        "болтун обещания балабол"
+      ],
+      "warning": "Обычно выражает неодобрение."
+    },
+    {
+      "id": "nen-ohaeshechki",
+      "slug": "ohaeshechki",
+      "title": "Охаешечки-даттебаешечки",
+      "aliases": [
+        "охаешечки",
+        "даттебаешечки"
+      ],
+      "definition": "Шуточное приветствие с отсылкой к японскому языку и словечку Наруто.",
+      "categories": [
+        "slang",
+        "memes"
+      ],
+      "topics": [
+        "fandom",
+        "school"
+      ],
+      "sources": [
+        "words"
+      ],
+      "generations": [],
+      "keywords": [
+        "привет доброе утро"
+      ]
+    },
+    {
+      "id": "nen-larpit",
+      "slug": "larpit",
+      "title": "Ларпить",
+      "aliases": [
+        "ларп",
+        "LARP"
+      ],
+      "definition": "В сленге — изображать из себя кого-то, кем не являешься. Название пришло от ролевых игр живого действия.",
+      "categories": [
+        "slang"
+      ],
+      "topics": [
+        "fandom"
+      ],
+      "sources": [
+        "words"
+      ],
+      "generations": [],
+      "keywords": [
+        "притворяться позерство образ"
+      ]
+    },
+    {
+      "id": "nen-kinnit",
+      "slug": "kinnit",
+      "title": "Киннить",
+      "aliases": [
+        "кинн",
+        "kin",
+        "кинить"
+      ],
+      "definition": "Узнавать себя в персонаже, замечать общие черты и обстоятельства. Такого персонажа называют кинном.",
+      "categories": [
+        "slang"
+      ],
+      "topics": [
+        "fandom"
+      ],
+      "sources": [
+        "words"
+      ],
+      "generations": [],
+      "keywords": [
+        "похож персонаж ассоциировать"
+      ],
+      "related": [
+        "kinn-list"
+      ]
+    },
+    {
+      "id": "nen-kinn-list",
+      "slug": "kinn-list",
+      "title": "Кинн-лист",
+      "aliases": [
+        "кинн лист",
+        "kin list"
+      ],
+      "definition": "Подборка персонажей, с которыми человек себя ассоциирует.",
+      "categories": [
+        "slang"
+      ],
+      "topics": [
+        "fandom"
+      ],
+      "sources": [
+        "words"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [
+        "kinnit"
+      ]
+    },
+    {
+      "id": "nen-shipperit",
+      "slug": "shipperit",
+      "title": "Шипперить",
+      "aliases": [
+        "шип",
+        "шиппер",
+        "shipping"
+      ],
+      "definition": "Представлять персонажей или реальных людей романтической парой, даже если они не встречаются.",
+      "categories": [
+        "slang"
+      ],
+      "topics": [
+        "relationships",
+        "fandom"
+      ],
+      "sources": [
+        "words"
+      ],
+      "generations": [],
+      "keywords": [
+        "пара роман любовь отношения"
+      ]
+    },
+    {
+      "id": "nen-nisheviy",
+      "slug": "nisheviy",
+      "title": "Нишевый",
+      "aliases": [
+        "нишевость"
+      ],
+      "definition": "В сленге — необычный, выделяющийся на фоне массовой культуры. Слово используют и иронично, говоря об обычных вещах.",
+      "categories": [
+        "slang"
+      ],
+      "topics": [
+        "style"
+      ],
+      "sources": [
+        "words"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [
+        "normis"
+      ]
+    },
+    {
+      "id": "nen-mogging",
+      "slug": "mogging",
+      "title": "Могать",
+      "aliases": [
+        "могнуть",
+        "моггинг",
+        "mogging",
+        "замогать"
+      ],
+      "definition": "Затмевать кого-то внешностью или стилем. В мемах сравнивают так и людей, и вещи.",
+      "categories": [
+        "slang",
+        "memes"
+      ],
+      "topics": [
+        "style",
+        "maxxing"
+      ],
+      "sources": [
+        "words"
+      ],
+      "generations": [],
+      "keywords": [],
+      "warning": "Сравнение внешности может быть обидным.",
+      "related": [
+        "looksmaxxing"
+      ]
+    },
+    {
+      "id": "nen-aerogrilniy",
+      "slug": "aerogrilniy",
+      "title": "Аэрогрильный",
+      "aliases": [
+        "аэрогрильщик",
+        "аэрогрильщики"
+      ],
+      "definition": "Ироничное обозначение обывательского вкуса и сосредоточенности на бытовом комфорте.",
+      "categories": [
+        "slang",
+        "people",
+        "memes"
+      ],
+      "topics": [
+        "money"
+      ],
+      "sources": [
+        "words"
+      ],
+      "generations": [],
+      "keywords": [],
+      "warning": "Может звучать пренебрежительно.",
+      "related": [
+        "normis"
+      ]
+    },
+    {
+      "id": "nen-six-seven",
+      "slug": "six-seven",
+      "title": "Сикс-севен",
+      "aliases": [
+        "six seven",
+        "six-seven",
+        "6-7",
+        "67"
+      ],
+      "definition": "Мемная фраза без постоянного значения: ее повторяют ради абсурда и узнавания своих. Часто сопровождается покачиванием ладоней.",
+      "categories": [
+        "memes",
+        "slang",
+        "gestures"
+      ],
+      "topics": [
+        "school",
+        "aura"
+      ],
+      "sources": [
+        "numbers"
+      ],
+      "generations": [
+        {
+          "id": "alpha",
+          "source": "numbers",
+          "note": "Статья прямо описывает мем поколения Альфа; это распространенность, а не исключительная принадлежность."
+        }
+      ],
+      "keywords": [
+        "шесть семь цифры"
+      ],
+      "related": [
+        "aura-battle"
+      ]
+    },
+    {
+      "id": "nen-okak",
+      "slug": "okak",
+      "title": "Окак",
+      "aliases": [
+        "о как"
+      ],
+      "definition": "Реакция на странное или неожиданное событие. Мемный образ — кот в капюшоне.",
+      "categories": [
+        "slang",
+        "memes"
+      ],
+      "topics": [
+        "school"
+      ],
+      "sources": [
+        "memes"
+      ],
+      "generations": [],
+      "keywords": []
+    },
+    {
+      "id": "nen-unc",
+      "slug": "unc",
+      "title": "Анк",
+      "aliases": [
+        "unc",
+        "uncle"
+      ],
+      "definition": "Ироничное обращение к человеку, который уже выпал из молодежных трендов, но остается своим.",
+      "categories": [
+        "slang",
+        "people"
+      ],
+      "topics": [
+        "school"
+      ],
+      "sources": [
+        "memes"
+      ],
+      "generations": [],
+      "keywords": []
+    },
+    {
+      "id": "nen-brainrot",
+      "slug": "brainrot",
+      "title": "Брейнрот",
+      "aliases": [
+        "brain rot",
+        "brainrot",
+        "брейнрот-контент"
+      ],
+      "definition": "Слово о бессмысленном интернет-контенте и ощущении опустошения после его просмотра. Буквальный перевод — «гниение мозга».",
+      "categories": [
+        "memes",
+        "slang"
+      ],
+      "topics": [
+        "school",
+        "offline"
+      ],
+      "sources": [
+        "brain"
+      ],
+      "generations": [
+        {
+          "id": "z",
+          "source": "brain",
+          "note": "В статье прямо названы зумеры и поколение Альфа."
+        },
+        {
+          "id": "alpha",
+          "source": "brain",
+          "note": "В статье прямо названы зумеры и поколение Альфа."
+        }
+      ],
+      "keywords": [],
+      "warning": "Это разговорное выражение, а не медицинский диагноз.",
+      "related": [
+        "cheremsha"
+      ]
+    },
+    {
+      "id": "nen-imba",
+      "slug": "imba",
+      "title": "Имба",
+      "aliases": [
+        "имбово",
+        "imbalance",
+        "imba"
+      ],
+      "definition": "В играх — чрезмерно сильный элемент, нарушающий баланс. В повседневной речи — высокая похвала.",
+      "categories": [
+        "slang"
+      ],
+      "topics": [
+        "gaming"
+      ],
+      "sources": [
+        "memes"
+      ],
+      "generations": [],
+      "keywords": [
+        "круто отлично сильный"
+      ]
+    },
+    {
+      "id": "nen-shneyne",
+      "slug": "shneyne",
+      "title": "Шнейне-ватафа",
+      "aliases": [
+        "шнейне",
+        "ватафа"
+      ],
+      "definition": "Мемный набор звуков, связанный с рэпером Ганвестом: от восхищения роскошью до эмоционального недовольства.",
+      "categories": [
+        "slang",
+        "memes"
+      ],
+      "topics": [
+        "school"
+      ],
+      "sources": [
+        "memes"
+      ],
+      "generations": [],
+      "keywords": [],
+      "warning": "Часть выражения отсылает к английскому ругательству."
+    },
+    {
+      "id": "nen-dead-inside",
+      "slug": "dead-inside",
+      "title": "Дед инсайд",
+      "aliases": [
+        "dead inside",
+        "дединсайд"
+      ],
+      "definition": "Самоироничное описание внутренней опустошенности или усталости. Возраст человека здесь ни при чем.",
+      "categories": [
+        "slang"
+      ],
+      "topics": [
+        "school"
+      ],
+      "sources": [
+        "memes"
+      ],
+      "generations": [],
+      "keywords": [],
+      "warning": "Сленговое самоописание не является диагнозом."
+    },
+    {
+      "id": "nen-viper",
+      "slug": "viper",
+      "title": "Вайпер",
+      "aliases": [
+        "вайперы"
+      ],
+      "definition": "Поклонник Kai Angel и 9mice; образ связан с мрачным гламуром и особым стилем одежды и макияжа.",
+      "categories": [
+        "people",
+        "aesthetics"
+      ],
+      "topics": [
+        "style"
+      ],
+      "sources": [
+        "memes"
+      ],
+      "generations": [],
+      "keywords": []
+    },
+    {
+      "id": "nen-cheremsha",
+      "slug": "cheremsha",
+      "title": "Черемша",
+      "aliases": [
+        "черемша мем"
+      ],
+      "definition": "Гибрид льва и кролика из абсурдных интернет-мемов, в том числе роликов с советской эстетикой.",
+      "categories": [
+        "memes",
+        "people"
+      ],
+      "topics": [
+        "school"
+      ],
+      "sources": [
+        "memes"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [
+        "brdysh",
+        "semga",
+        "brainrot"
+      ]
+    },
+    {
+      "id": "nen-brdysh",
+      "slug": "brdysh",
+      "title": "Брдыщ",
+      "aliases": [
+        "брдыщ мем"
+      ],
+      "definition": "Рыба с собачьей головой — персонаж абсурдной мемной вселенной Черемши.",
+      "categories": [
+        "memes",
+        "people"
+      ],
+      "topics": [
+        "school"
+      ],
+      "sources": [
+        "memes"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [
+        "cheremsha",
+        "semga"
+      ]
+    },
+    {
+      "id": "nen-semga",
+      "slug": "semga",
+      "title": "Семга",
+      "aliases": [
+        "сёмга мем"
+      ],
+      "definition": "Кролик с тигриной головой из мемной вселенной Черемши. Его роль меняется от сюжета к сюжету.",
+      "categories": [
+        "memes",
+        "people"
+      ],
+      "topics": [
+        "school"
+      ],
+      "sources": [
+        "memes"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [
+        "cheremsha",
+        "brdysh"
+      ]
+    },
+    {
+      "id": "nen-plus-vibe",
+      "slug": "plus-vibe",
+      "title": "Плюс вайб",
+      "aliases": [
+        "плюс вайбик"
+      ],
+      "definition": "Положительная оценка атмосферы или впечатления.",
+      "categories": [
+        "slang"
+      ],
+      "topics": [
+        "school"
+      ],
+      "sources": [
+        "memes"
+      ],
+      "generations": [],
+      "keywords": [
+        "приятная атмосфера настроение"
+      ],
+      "related": [
+        "minus-vibe"
+      ]
+    },
+    {
+      "id": "nen-minus-vibe",
+      "slug": "minus-vibe",
+      "title": "Минус вайб",
+      "aliases": [
+        "минус вайбик"
+      ],
+      "definition": "Отрицательная оценка атмосферы или впечатления.",
+      "categories": [
+        "slang"
+      ],
+      "topics": [
+        "school"
+      ],
+      "sources": [
+        "memes"
+      ],
+      "generations": [],
+      "keywords": [
+        "неприятная атмосфера настроение"
+      ],
+      "related": [
+        "plus-vibe"
+      ]
+    },
+    {
+      "id": "nen-aura",
+      "slug": "aura",
+      "title": "Аура",
+      "aliases": [
+        "aura"
+      ],
+      "definition": "Условная мера крутости и харизмы. В шутках ее можно заработать или потерять.",
+      "categories": [
+        "slang"
+      ],
+      "topics": [
+        "aura",
+        "gaming"
+      ],
+      "sources": [
+        "aura"
+      ],
+      "generations": [],
+      "keywords": [
+        "харизма крутость очки"
+      ],
+      "related": [
+        "aura-farming",
+        "aura-battle"
+      ]
+    },
+    {
+      "id": "nen-aura-farming",
+      "slug": "aura-farming",
+      "title": "Аура-фарминг",
+      "aliases": [
+        "aura farming",
+        "фармить ауру",
+        "фармим ауру"
+      ],
+      "definition": "Производить впечатление невозмутимого, харизматичного человека — будто накапливать очки крутости.",
+      "categories": [
+        "slang",
+        "trends"
+      ],
+      "topics": [
+        "aura",
+        "gaming"
+      ],
+      "sources": [
+        "aura"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [
+        "aura",
+        "aura-battle"
+      ]
+    },
+    {
+      "id": "nen-aura-battle",
+      "slug": "aura-battle",
+      "title": "Аура-баттл",
+      "aliases": [
+        "аура-фарминг баттлы",
+        "aura farming battles"
+      ],
+      "definition": "Поединок мемных поз, движений и образов. Участники стараются впечатлить зрителей и сохранить невозмутимость.",
+      "categories": [
+        "trends"
+      ],
+      "topics": [
+        "aura",
+        "school"
+      ],
+      "sources": [
+        "aura"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [
+        "aura-farming",
+        "six-seven",
+        "sigma",
+        "siuuu"
+      ]
+    },
+    {
+      "id": "nen-sigma",
+      "slug": "sigma",
+      "title": "Сигма",
+      "aliases": [
+        "sigma",
+        "сигма-бой"
+      ],
+      "definition": "Интернет-образ независимого и невозмутимого мужчины, которому будто бы никто не нужен.",
+      "categories": [
+        "people",
+        "memes"
+      ],
+      "topics": [
+        "aura"
+      ],
+      "sources": [
+        "aura"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [
+        "aura-battle"
+      ]
+    },
+    {
+      "id": "nen-siuuu",
+      "slug": "siuuu",
+      "title": "Siuuu",
+      "aliases": [
+        "сиу",
+        "сууу"
+      ],
+      "definition": "Крик и характерное празднование гола Криштиану Роналду, ставшие узнаваемой мемной отсылкой.",
+      "categories": [
+        "memes",
+        "gestures"
+      ],
+      "topics": [
+        "aura"
+      ],
+      "sources": [
+        "aura"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [
+        "aura-battle"
+      ]
+    },
+    {
+      "id": "nen-mewing",
+      "slug": "mewing",
+      "title": "Мьюинг",
+      "aliases": [
+        "mewing"
+      ],
+      "definition": "В мемах — подчеркнутая линия челюсти, сомкнутые губы и серьезный взгляд. Образ связан с трендом на изменение внешности.",
+      "categories": [
+        "gestures",
+        "memes",
+        "trends"
+      ],
+      "topics": [
+        "aura",
+        "style",
+        "maxxing"
+      ],
+      "sources": [
+        "aura"
+      ],
+      "generations": [],
+      "keywords": [],
+      "warning": "Мем не подтверждает эффективность практики изменения внешности.",
+      "related": [
+        "sigma",
+        "looksmaxxing"
+      ]
+    },
+    {
+      "id": "nen-nonna-maxxing",
+      "slug": "nonna-maxxing",
+      "title": "Нонна-максинг",
+      "aliases": [
+        "nonna-maxxing",
+        "nonna-maxxxing",
+        "нонамаксинг",
+        "ноннамаксинг"
+      ],
+      "definition": "Ориентация на образ жизни итальянской бабушки: неспешность, близкие люди и удовольствие от простых повседневных занятий.",
+      "categories": [
+        "trends"
+      ],
+      "topics": [
+        "maxxing",
+        "offline"
+      ],
+      "sources": [
+        "nonna"
+      ],
+      "generations": [
+        {
+          "id": "z",
+          "source": "nonna",
+          "note": "Статья прямо связывает этот тренд с зумерами."
+        }
+      ],
+      "keywords": [],
+      "related": [
+        "grannycore",
+        "analog-bag"
+      ]
+    },
+    {
+      "id": "nen-analog-bag",
+      "slug": "analog-bag",
+      "title": "Аналоговая сумка",
+      "aliases": [
+        "analog bag",
+        "аналоговый шопер"
+      ],
+      "definition": "Сумка с занятиями вместо телефона: например, книгой, вязанием или материалами для рисования.",
+      "categories": [
+        "trends"
+      ],
+      "topics": [
+        "offline"
+      ],
+      "sources": [
+        "analog"
+      ],
+      "generations": [
+        {
+          "id": "z",
+          "source": "analog",
+          "note": "В статье прямо названы представители поколения Z."
+        }
+      ],
+      "keywords": [
+        "без телефона отдых гаджеты цифровой детокс"
+      ],
+      "related": [
+        "nonna-maxxing"
+      ]
+    },
+    {
+      "id": "nen-grannycore",
+      "slug": "grannycore",
+      "title": "Грэнникор",
+      "aliases": [
+        "grannycore",
+        "гранникор"
+      ],
+      "definition": "Стиль жизни с «бабушкиными» увлечениями: рукоделием, домашней выпечкой, садоводством и неспешным бытом.",
+      "categories": [
+        "trends",
+        "aesthetics"
+      ],
+      "topics": [
+        "offline",
+        "style"
+      ],
+      "sources": [
+        "granny"
+      ],
+      "generations": [
+        {
+          "id": "z",
+          "source": "granny",
+          "note": "Материал посвящен грэнникору среди зумеров."
+        }
+      ],
+      "keywords": [],
+      "related": [
+        "cottagecore",
+        "nonna-maxxing",
+        "anemoia"
+      ]
+    },
+    {
+      "id": "nen-cottagecore",
+      "slug": "cottagecore",
+      "title": "Коттеджкор",
+      "aliases": [
+        "cottagecore",
+        "котеджкор"
+      ],
+      "definition": "Эстетика деревенского уюта: натуральные материалы, растения, мягкие ткани и спокойная домашняя обстановка.",
+      "categories": [
+        "aesthetics"
+      ],
+      "topics": [
+        "style",
+        "offline"
+      ],
+      "sources": [
+        "granny"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [
+        "grannycore"
+      ]
+    },
+    {
+      "id": "nen-anemoia",
+      "slug": "anemoia",
+      "title": "Анемойя",
+      "aliases": [
+        "anemoia"
+      ],
+      "definition": "Ностальгия по времени, в котором человек сам не жил.",
+      "categories": [
+        "slang"
+      ],
+      "topics": [
+        "offline",
+        "style"
+      ],
+      "sources": [
+        "granny"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [
+        "grannycore"
+      ]
+    },
+    {
+      "id": "nen-solo-maxxing",
+      "slug": "solo-maxxing",
+      "title": "Соло-максинг",
+      "aliases": [
+        "solo-maxxing",
+        "соломаксинг"
+      ],
+      "definition": "Осознанный выбор жизни без свиданий, с вниманием к собственному времени и интересам.",
+      "categories": [
+        "trends"
+      ],
+      "topics": [
+        "maxxing",
+        "relationships"
+      ],
+      "sources": [
+        "solo"
+      ],
+      "generations": [
+        {
+          "id": "z",
+          "source": "solo",
+          "note": "Источник прямо описывает тренд среди зумеров."
+        }
+      ],
+      "keywords": [],
+      "related": [
+        "nonna-maxxing"
+      ]
+    },
+    {
+      "id": "nen-friendflation",
+      "slug": "friendflation",
+      "title": "Френдфляция",
+      "aliases": [
+        "friendflation",
+        "френдфлейшн"
+      ],
+      "definition": "Рост расходов на поддержание дружбы: встречи, совместные развлечения и подарки становятся дороже.",
+      "categories": [
+        "trends",
+        "slang"
+      ],
+      "topics": [
+        "relationships",
+        "money"
+      ],
+      "sources": [
+        "friends"
+      ],
+      "generations": [
+        {
+          "id": "z",
+          "source": "friends",
+          "note": "Источник рассматривает явление в жизни зумеров."
+        }
+      ],
+      "keywords": [
+        "деньги друзья дорогая дружба"
+      ]
+    }
+  ]
+}
