@@ -2,15 +2,5 @@ services:
   slang:
     build: .
     restart: unless-stopped
-    env_file: .env
-    environment:
-      HOST: 0.0.0.0
-      PORT: 4317
-      DB_PATH: /app/var/encyclopedia.sqlite
     ports:
       - "127.0.0.1:4317:4317"
-    volumes:
-      - slang-data:/app/var
-    stop_grace_period: 30s
-volumes:
-  slang-data:

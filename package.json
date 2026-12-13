@@ -1,22 +1,16 @@
 {
   "name": "nen-slang",
-  "version": "0.3.0",
+  "version": "1.0.0",
   "private": true,
   "type": "module",
   "engines": {
-    "node": ">=24.0.0"
+    "node": ">=22.0.0"
   },
   "scripts": {
-    "start": "node --env-file-if-exists=.env src/server.mjs",
-    "dev": "node --watch --env-file-if-exists=.env src/server.mjs",
-    "test": "node --test",
-    "inventory": "node --env-file-if-exists=.env scripts/inventory.mjs",
-    "backup": "node --env-file-if-exists=.env scripts/backup.mjs",
-    "restore": "node --env-file-if-exists=.env scripts/restore.mjs",
-    "sync": "node --env-file-if-exists=.env scripts/sync.mjs",
-    "admin:setup": "node scripts/admin-setup.mjs",
-    "seed:update": "node --env-file-if-exists=.env scripts/update-seed.mjs",
-    "check": "node --check src/server.mjs && node --check public/interactive.js && node --test",
-    "watch:official": "node --env-file-if-exists=.env scripts/official-watch.mjs"
+    "build": "node scripts/build-static.mjs",
+    "start": "node scripts/serve-static.mjs",
+    "dev": "node scripts/build-static.mjs && node scripts/serve-static.mjs",
+    "test": "node --test test/static.test.mjs",
+    "check": "node scripts/build-static.mjs && node --test test/static.test.mjs"
   }
 }

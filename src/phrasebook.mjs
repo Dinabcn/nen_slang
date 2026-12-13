@@ -1,4 +1,4 @@
-import {allConcepts,search} from './db.mjs';
+import {allConcepts,search} from './catalog-data.mjs';
 import {normalize} from './search.mjs';
 import {isCurrent} from './relevance.mjs';
 // Every correspondence points to a sourced card; examples are editorial illustrations.
