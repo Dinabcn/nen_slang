@@ -2,7 +2,7 @@ import {DatabaseSync} from 'node:sqlite';
 import {readFileSync,mkdirSync} from 'node:fs';
 import {dirname,resolve} from 'node:path';
 import {fileURLToPath} from 'node:url';
-import {normalize,score} from './search.mjs';
+import {normalize,score,semanticQuery} from './search.mjs';
 import {migrate} from './features.mjs';
 export const root=resolve(dirname(fileURLToPath(import.meta.url)),'..');
 export const seed=JSON.parse(readFileSync(resolve(root,'data/seed.json'),'utf8'));
@@ -23,9 +23,11 @@ export function openDB(path=resolve(root,process.env.DB_PATH||'var/encyclopedia.
 }
 export function saveConcept(db,c,actor='import'){
  if(!c.id||!c.slug||!c.title||!c.definition||!c.sources?.length)throw Error('Missing required concept fields');
+ if(!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(c.slug)||c.slug.length>100)throw Error('Invalid stable slug');
+ if(![c.aliases,c.categories,c.topics,c.sources,c.keywords,c.generations].every(Array.isArray)||![...c.aliases,...c.categories,...c.topics,...c.sources,...c.keywords].every(x=>typeof x==='string'))throw Error('Invalid concept arrays');
  const old=db.prepare('SELECT * FROM concepts WHERE id=?').get(c.id);if(old?.editorial_lock&&actor!=='editor')return false;
  if(old&&old.slug!==c.slug)throw Error('Persistent slug cannot be changed without a redirect migration');
- const names=[...new Set([c.title,...c.aliases].map(normalize))];for(const name of names){const collision=db.prepare('SELECT concept_id FROM aliases WHERE normalized=?').get(name);if(collision&&collision.concept_id!==c.id)throw Error(`Duplicate alias: ${name}`);}
+ const names=[...new Set([c.title,...c.aliases].map(normalize).filter(Boolean))];for(const name of names){const collision=db.prepare('SELECT concept_id FROM aliases WHERE normalized=?').get(name);if(collision&&collision.concept_id!==c.id)throw Error(`Duplicate alias: ${name}`);}
  for(const id of c.sources)if(!db.prepare('SELECT id FROM sources WHERE id=?').get(id))throw Error(`Unknown source: ${id}`);
  const payload=JSON.stringify(c);if(old?.payload===payload)return false;
  db.exec('SAVEPOINT save_concept');try{
@@ -38,6 +40,6 @@ export function saveConcept(db,c,actor='import'){
 }
 export const allConcepts=db=>db.prepare('SELECT payload FROM concepts ORDER BY title').all().map(r=>JSON.parse(r.payload)).filter(c=>!c.hidden);
 export function search(db,{q='',category='',collection='',generation=''}={}){q=q.slice(0,160);let hits=new Set();const tokens=normalize(q).split(' ').filter(Boolean);if(tokens.length){const match=tokens.map(t=>'"'+t+'"*').join(' AND ');hits=new Set(db.prepare('SELECT id FROM concepts_fts WHERE concepts_fts MATCH ? LIMIT 200').all(match).map(x=>x.id));}
- return allConcepts(db).filter(c=>(!category||c.categories.includes(category))&&(!collection||c.topics.includes(collection))&&(!generation||c.generations.some(g=>g.id===generation))).map(c=>({c,score:Math.max(score(c,q),hits.has(c.id)?45:0)})).filter(x=>x.score>0).sort((a,b)=>b.score-a.score||a.c.title.localeCompare(b.c.title,'ru')).map(x=>x.c);
+ return allConcepts(db).filter(c=>(!category||c.categories.includes(category))&&(!collection||c.topics.includes(collection))&&(!generation||c.generations.some(g=>g.id===generation))).map(c=>({c,score:Math.max(score(c,q),score(c,semanticQuery(q))*.85,hits.has(c.id)?45:0)})).filter(x=>x.score>0).sort((a,b)=>b.score-a.score||a.c.title.localeCompare(b.c.title,'ru')).map(x=>x.c);
 }
 export function wordOfDay(cards,date=new Date()){const sorted=[...cards].sort((a,b)=>a.id.localeCompare(b.id));return sorted[Math.floor(Date.UTC(date.getUTCFullYear(),date.getUTCMonth(),date.getUTCDate())/86400000)%sorted.length];}

@@ -1,0 +1,13 @@
+[Unit]
+Description=NEN slang encyclopedia
+After=network.target
+[Service]
+User=nen-slang
+WorkingDirectory=/opt/nen-slang
+EnvironmentFile=/opt/nen-slang/.env
+ExecStart=/usr/bin/node src/server.mjs
+Restart=on-failure
+NoNewPrivileges=true
+PrivateTmp=true
+[Install]
+WantedBy=multi-user.target

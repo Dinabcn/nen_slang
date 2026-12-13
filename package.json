@@ -10,6 +10,7 @@
     "test": "node --test",
     "inventory": "node --env-file-if-exists=.env scripts/inventory.mjs",
     "backup": "node --env-file-if-exists=.env scripts/backup.mjs",
+    "restore": "node --env-file-if-exists=.env scripts/restore.mjs",
     "sync": "node --env-file-if-exists=.env scripts/sync.mjs",
     "admin:setup": "node scripts/admin-setup.mjs",
     "seed:update": "node --env-file-if-exists=.env scripts/update-seed.mjs",

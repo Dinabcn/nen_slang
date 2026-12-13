@@ -6,7 +6,7 @@ import {pathToFileURL} from 'node:url';
 import {openDB,root,allConcepts} from './db.mjs';
 import {home,catalog,detail,collectionsPage,about,layout,base,href,esc} from './views.mjs';
 import {translatePage,gamePage,privacyPage} from './feature-views.mjs';
-import {vote,voteResults,translate,startGame,getGame,answerGame} from './features.mjs';
+import {vote,voteResults,translate,startGame,getGame,answerGame,metric} from './features.mjs';
 import {adminRoute} from './admin.mjs';
 import {collections,categories} from './taxonomy.mjs';
 
@@ -38,7 +38,7 @@ export function createApp(db=openDB()){
  }
  if(path.startsWith('/admin')||path.startsWith('/api/admin'))return adminRoute({db,req,res,path,body,json,send,owner});
  try{
- if(path==='/api/translate'&&req.method==='POST')return json(200,translate(db,body.text,body.direction));
+ if(path==='/api/translate'&&req.method==='POST'){const result=translate(db,body.text,body.direction);metric(db,'translate',body.direction);return json(200,result);}
  if(path==='/api/vote'&&req.method==='POST')return json(200,vote(db,body.concept,owner,body.choice,body.age,body.adult===true));
  if(path==='/api/votes/delete'&&req.method==='POST'){db.prepare('DELETE FROM votes WHERE voter=?').run(owner);return json(200,{ok:true});}
  if(path==='/api/vote'&&req.method==='GET')return json(200,voteResults(db,url.searchParams.get('concept'),owner));
@@ -48,17 +48,17 @@ export function createApp(db=openDB()){
  if(path==='/api/suggest'&&req.method==='POST'){const message=String(body.message||'').trim();if(message.length<5||message.length>1500)throw Error('Напишите замечание длиной от 5 до 1500 символов.');db.prepare('INSERT INTO suggestions(concept_id,message) VALUES(?,?)').run(String(body.concept||'').slice(0,100),message);return json(200,{ok:true});}
  }catch(e){return json(400,{error:e.message});}return json(404,{error:'Адрес не найден.'});}
  if(req.method==='POST'){res.setHeader('Allow','GET, HEAD');return send(405,'Method not allowed','text/plain');}
- if(path.startsWith('/assets/')){let p;try{p=decodeURIComponent(path.slice(8));}catch{return send(400,'Bad path','text/plain');}const publicDir=resolve(root,'public');const file=resolve(publicDir,p);if(!file.startsWith(publicDir+sep)||!existsSync(file)||!statSync(file).isFile())return send(404,'Not found','text/plain');const types={'.css':'text/css','.js':'text/javascript','.svg':'image/svg+xml','.woff2':'font/woff2'};if(!types[extname(file)])return send(404,'Not found','text/plain');res.setHeader('Cache-Control','public,max-age=3600');return send(200,readFileSync(file),types[extname(file)]);}
+ if(path.startsWith('/assets/')){let p;try{p=decodeURIComponent(path.slice(8));}catch{return send(400,'Bad path','text/plain');}const publicDir=resolve(root,'public');const file=resolve(publicDir,p);if(!file.startsWith(publicDir+sep)||!existsSync(file)||!statSync(file).isFile())return send(404,'Not found','text/plain');const types={'.css':'text/css','.js':'text/javascript','.svg':'image/svg+xml','.woff2':'font/woff2'};if(!types[extname(file)])return send(404,'Not found','text/plain');res.setHeader('Cache-Control','no-cache');return send(200,readFileSync(file),types[extname(file)]);}
  if(path==='/health')return send(200,JSON.stringify({status:'ok',concepts:allConcepts(db).length}),'application/json');
  if(path==='/robots.txt')return send(200,process.env.INDEXING_ENABLED!=='true'?'User-agent: *\nDisallow: /\n':`User-agent: *\nDisallow: ${base}/api/\nDisallow: ${base}/admin\nDisallow: /*?\nSitemap: ${(process.env.PUBLIC_ORIGIN||'http://127.0.0.1:4317')}${href('/sitemap.xml')}\n`,'text/plain');
  if(path==='/sitemap.xml'){const origin=(process.env.PUBLIC_ORIGIN||'http://127.0.0.1:4317').replace(/\/$/,'');const paths=['/','/catalog','/collections','/about','/translate','/quiz','/battle',...categories.filter(t=>allConcepts(db).some(c=>c.categories.includes(t.id))).map(t=>'/category/'+t.id),...allConcepts(db).map(c=>'/term/'+c.slug),...collections.filter(t=>allConcepts(db).some(c=>c.topics.includes(t.id))).map(c=>'/collections/'+c.id)];return send(200,`<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${paths.map(p=>`<url><loc>${esc(origin+href(p))}</loc></url>`).join('')}</urlset>`,'application/xml');}
  if(path==='/random'){const cs=allConcepts(db);res.writeHead(302,{Location:href('/term/'+cs[randomInt(cs.length)].slug),'Cache-Control':'no-store'});return res.end();}
- if(path==='/')return send(200,home(db));
+ if(path==='/'){if(req.method==='GET')metric(db,'page','home');return send(200,home(db));}
  if(path==='/catalog')return send(200,catalog(db,url));
  if(path.startsWith('/category/')){const id=path.slice(10);if(categories.some(c=>c.id===id))return send(200,catalog(db,url,'',id));}
  if(path==='/collections')return send(200,collectionsPage(db));
  if(/^\/collections\/[^/]+$/.test(path)){const id=path.split('/')[2];if(collections.some(c=>c.id===id))return send(200,catalog(db,url,id));}
- if(path.startsWith('/term/')){const moved=db.prepare('SELECT target FROM redirects WHERE slug=?').get(path.slice(6));if(moved){res.writeHead(301,{Location:href('/term/'+moved.target)});return res.end();}const c=allConcepts(db).find(c=>c.slug===path.slice(6));if(c)return send(200,detail(db,c));}
+ if(path.startsWith('/term/')){const moved=db.prepare('SELECT target FROM redirects WHERE slug=?').get(path.slice(6));if(moved){res.writeHead(301,{Location:href('/term/'+moved.target)});return res.end();}const c=allConcepts(db).find(c=>c.slug===path.slice(6));if(c){if(req.method==='GET')metric(db,'card',c.id);return send(200,detail(db,c));}}
  if(path==='/about')return send(200,about());
  if(path==='/translate')return send(200,translatePage());
  if(path==='/quiz')return send(200,gamePage(db));

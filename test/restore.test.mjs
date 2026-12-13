@@ -1,0 +1,10 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {mkdtempSync,rmSync,existsSync} from 'node:fs';
+import {tmpdir} from 'node:os';
+import {join,resolve} from 'node:path';
+import {spawnSync} from 'node:child_process';
+import {fileURLToPath} from 'node:url';
+import {backup} from 'node:sqlite';
+import {openDB} from '../src/db.mjs';
+test('backup and restore preserve persisted data in isolated files',async()=>{const dir=mkdtempSync(join(tmpdir(),'nen-restore-'));try{const source=join(dir,'source.sqlite'),target=join(dir,'restored.sqlite');const db=openDB(source);db.prepare("INSERT INTO settings VALUES('restore-test','saved')").run();await backup(db,join(dir,'backup.sqlite'));db.close();const run=spawnSync(process.execPath,[fileURLToPath(new URL('../scripts/restore.mjs',import.meta.url)),join(dir,'backup.sqlite')],{env:{...process.env,DB_PATH:target},encoding:'utf8'});assert.equal(run.status,0,run.stderr);assert(existsSync(target));const restored=openDB(target);assert.equal(restored.prepare("SELECT value FROM settings WHERE key='restore-test'").get().value,'saved');restored.close();}finally{rmSync(dir,{recursive:true,force:true});}});

@@ -1,0 +1,27 @@
+{
+  "testMode": "Изолированная база: одна исходная карточка удалена только для проверки создания из реальной статьи",
+  "source": "https://n-e-n.ru/vozduhan-aerogrilnyy-larp-8-novyh-slov-iz-podrostkovogo-slenga/",
+  "before": 202,
+  "after": 203,
+  "first": {
+    "checked": 1,
+    "changed": 1,
+    "notModified": 0,
+    "errors": 0,
+    "published": 1,
+    "updated": 0,
+    "pending": 4,
+    "failures": []
+  },
+  "second": {
+    "checked": 0,
+    "changed": 0,
+    "notModified": 0,
+    "errors": 0,
+    "published": 0,
+    "updated": 0,
+    "pending": 0,
+    "failures": []
+  },
+  "checkedAt": "2026-12-12T19:51:04.744Z"
+}
