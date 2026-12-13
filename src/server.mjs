@@ -1,3 +1,6 @@
+import {startScheduler} from './automation.mjs';
+import {currentPool} from './relevance.mjs';
+import {phraseOptions,phraseResult,publicCard} from './phrasebook.mjs';
 import {createServer} from 'node:http';
 import {readFileSync,existsSync,statSync} from 'node:fs';
 import {resolve,extname,sep} from 'node:path';
@@ -11,11 +14,11 @@ import {adminRoute} from './admin.mjs';
 import {collections,categories} from './taxonomy.mjs';
 
 export function createApp(db=openDB()){
- const limits=new Map();const timer=setInterval(()=>limits.clear(),60000);timer.unref();
+ const limits=new Map(),writes=new Map();const timer=setInterval(()=>{limits.clear();writes.clear();},60000);timer.unref();
  const server=createServer(async(req,res)=>{try{
- const client=req.socket.remoteAddress;const n=(limits.get(client)||0)+1;limits.set(client,n);
+ const client=process.env.TRUST_PROXY==='true'?String(req.headers['x-forwarded-for']||req.socket.remoteAddress).split(',').at(-1).trim():req.socket.remoteAddress;const n=(limits.get(client)||0)+1;limits.set(client,n);const posts=req.method==='POST'?(writes.get(client)||0)+1:0;if(posts)writes.set(client,posts);
  res.setHeader('X-Content-Type-Options','nosniff');res.setHeader('Referrer-Policy','strict-origin-when-cross-origin');res.setHeader('Content-Security-Policy',"default-src 'self'; style-src 'self'; font-src 'self'; img-src 'self'; script-src 'self'; object-src 'none'; base-uri 'none'; frame-ancestors 'none'; form-action 'self'");
- if(n>600||(req.method==='POST'&&n>120)){res.writeHead(429,{'Retry-After':'60'});return res.end('Слишком много запросов. Попробуйте через минуту.');}
+ if(n>600||posts>60){res.writeHead(429,{'Retry-After':'60'});return res.end('Слишком много запросов. Попробуйте через минуту.');}
  if(!['GET','HEAD','POST'].includes(req.method)){res.writeHead(405,{'Allow':'GET, HEAD, POST'});return res.end('Method not allowed');}
  const url=new URL(req.url,'http://localhost');let path=url.pathname;
  if(base&&!path.startsWith(base+'/')&&path!==base){res.writeHead(404);return res.end('Not found');}path=path.slice(base.length)||'/';
@@ -38,6 +41,8 @@ export function createApp(db=openDB()){
  }
  if(path.startsWith('/admin')||path.startsWith('/api/admin'))return adminRoute({db,req,res,path,body,json,send,owner});
  try{
+ if(path==='/api/phrase-options'&&req.method==='GET')return json(200,{options:phraseOptions(db,Object.fromEntries(url.searchParams))});
+ if(path==='/api/phrase'&&req.method==='POST'){metric(db,'translate',body.direction);return json(200,phraseResult(db,body));}
  if(path==='/api/translate'&&req.method==='POST'){const result=translate(db,body.text,body.direction);metric(db,'translate',body.direction);return json(200,result);}
  if(path==='/api/vote'&&req.method==='POST')return json(200,vote(db,body.concept,owner,body.choice,body.age,body.adult===true));
  if(path==='/api/votes/delete'&&req.method==='POST'){db.prepare('DELETE FROM votes WHERE voter=?').run(owner);return json(200,{ok:true});}
@@ -52,7 +57,7 @@ export function createApp(db=openDB()){
  if(path==='/health')return send(200,JSON.stringify({status:'ok',concepts:allConcepts(db).length}),'application/json');
  if(path==='/robots.txt')return send(200,process.env.INDEXING_ENABLED!=='true'?'User-agent: *\nDisallow: /\n':`User-agent: *\nDisallow: ${base}/api/\nDisallow: ${base}/admin\nDisallow: /*?\nSitemap: ${(process.env.PUBLIC_ORIGIN||'http://127.0.0.1:4317')}${href('/sitemap.xml')}\n`,'text/plain');
  if(path==='/sitemap.xml'){const origin=(process.env.PUBLIC_ORIGIN||'http://127.0.0.1:4317').replace(/\/$/,'');const paths=['/','/catalog','/collections','/about','/translate','/quiz','/battle',...categories.filter(t=>allConcepts(db).some(c=>c.categories.includes(t.id))).map(t=>'/category/'+t.id),...allConcepts(db).map(c=>'/term/'+c.slug),...collections.filter(t=>allConcepts(db).some(c=>c.topics.includes(t.id))).map(c=>'/collections/'+c.id)];return send(200,`<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${paths.map(p=>`<url><loc>${esc(origin+href(p))}</loc></url>`).join('')}</urlset>`,'application/xml');}
- if(path==='/random'){const cs=allConcepts(db);res.writeHead(302,{Location:href('/term/'+cs[randomInt(cs.length)].slug),'Cache-Control':'no-store'});return res.end();}
+ if(path==='/random'){const cs=currentPool(allConcepts(db));res.writeHead(302,{Location:href('/term/'+cs[randomInt(cs.length)].slug),'Cache-Control':'no-store'});return res.end();}
  if(path==='/'){if(req.method==='GET')metric(db,'page','home');return send(200,home(db));}
  if(path==='/catalog')return send(200,catalog(db,url));
  if(path.startsWith('/category/')){const id=path.slice(10);if(categories.some(c=>c.id===id))return send(200,catalog(db,url,'',id));}
@@ -60,7 +65,7 @@ export function createApp(db=openDB()){
  if(/^\/collections\/[^/]+$/.test(path)){const id=path.split('/')[2];if(collections.some(c=>c.id===id))return send(200,catalog(db,url,id));}
  if(path.startsWith('/term/')){const moved=db.prepare('SELECT target FROM redirects WHERE slug=?').get(path.slice(6));if(moved){res.writeHead(301,{Location:href('/term/'+moved.target)});return res.end();}const c=allConcepts(db).find(c=>c.slug===path.slice(6));if(c){if(req.method==='GET')metric(db,'card',c.id);return send(200,detail(db,c));}}
  if(path==='/about')return send(200,about());
- if(path==='/translate')return send(200,translatePage());
+ if(path==='/translate')return send(200,translatePage(db));
  if(path==='/quiz')return send(200,gamePage(db));
  if(path==='/battle')return send(200,gamePage(db,true));
  if(path==='/privacy')return send(200,privacyPage());
@@ -68,4 +73,4 @@ export function createApp(db=openDB()){
  }catch(e){console.error(JSON.stringify({event:'request_error',type:e.name}));res.writeHead(500,{'Content-Type':'text/plain; charset=utf-8'});res.end('Не удалось открыть страницу. Попробуйте еще раз.');}});
  server.on('close',()=>clearInterval(timer));return server;
 }
-if(process.argv[1]&&import.meta.url===pathToFileURL(resolve(process.argv[1])).href){const port=Number(process.env.PORT||4317),host=process.env.HOST||'127.0.0.1';createApp().listen(port,host,()=>console.log(`НЭН: http://${host}:${port}${base}/`));}
+if(process.argv[1]&&import.meta.url===pathToFileURL(resolve(process.argv[1])).href){const port=Number(process.env.PORT||4317),host=process.env.HOST||'127.0.0.1';const db=openDB(),app=createApp(db);if(process.env.SCHEDULER_ENABLED==='true'){const stop=startScheduler(db,resolve(root,process.env.DB_PATH||'var/encyclopedia.sqlite'));app.on('close',stop);}app.listen(port,host,()=>console.log(`НЭН: http://${host}:${port}${base}/`));let stopping=false;const shutdown=()=>{if(stopping)return;stopping=true;app.close(()=>{db.close();process.exit(0);});setTimeout(()=>process.exit(1),10000).unref();};process.on('SIGINT',shutdown);process.on('SIGTERM',shutdown);}
