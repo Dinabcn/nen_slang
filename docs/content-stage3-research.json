@@ -1,0 +1,2238 @@
+{
+  "version": 1,
+  "checkedAt": "2026-12-13",
+  "sources": [
+    {
+      "id": "woty-gramota-2026",
+      "url": "https://gramota.ru/journal/novosti-i-sobytiya/nishevyy-slovo-2026-goda-po-versii-gramoty",
+      "title": "Грамота: «Нишевый» — слово2026 года",
+      "checkedAt": "2026-12-13",
+      "visibility": "internal",
+      "publishedAt": "2026-12-09",
+      "eventYear": 2026
+    },
+    {
+      "id": "woty-gramota-2026-list",
+      "url": "https://slovogoda.gramota.ru/",
+      "title": "Грамота: короткий список2026",
+      "checkedAt": "2026-12-13",
+      "visibility": "internal",
+      "eventYear": 2026
+    },
+    {
+      "id": "woty-gramota-2026-shortlist",
+      "url": "https://gramota.ru/journal/novosti-i-sobytiya/gramota-predstavila-spisok-finalistov-aktsii-slovo-goda-2026",
+      "title": "Грамота: объявление финалистов2026",
+      "checkedAt": "2026-12-13",
+      "visibility": "internal",
+      "publishedAt": "2026-11-05",
+      "eventYear": 2026
+    },
+    {
+      "id": "woty-gramota-2025",
+      "url": "https://slovogoda.gramota.ru/2025/",
+      "title": "Грамота: слова2025 года",
+      "checkedAt": "2026-12-13",
+      "visibility": "internal",
+      "eventYear": 2025
+    },
+    {
+      "id": "woty-gramota-2025-result",
+      "url": "https://gramota.ru/journal/novosti-i-sobytiya/zumer-slovo-2025-goda-po-versii-gramoty",
+      "title": "Грамота: «Зумер» — слово2025 года",
+      "checkedAt": "2026-12-13",
+      "visibility": "internal",
+      "publishedAt": "2025-12-11",
+      "eventYear": 2025
+    },
+    {
+      "id": "woty-gramota-2024",
+      "url": "https://slovogoda.gramota.ru/2024/",
+      "title": "Грамота: слова2024 года",
+      "checkedAt": "2026-12-13",
+      "visibility": "internal",
+      "eventYear": 2024
+    },
+    {
+      "id": "woty-dictionary-2026",
+      "url": "https://www.dictionary.com/articles/word-of-the-year-2026",
+      "title": "Dictionary.com: Maxxing",
+      "checkedAt": "2026-12-13",
+      "visibility": "internal",
+      "publishedAt": "2026-10-25",
+      "eventYear": 2026
+    },
+    {
+      "id": "woty-dictionary-2025",
+      "url": "https://www.dictionary.com/articles/word-of-the-year-2025",
+      "title": "Dictionary.com:67",
+      "checkedAt": "2026-12-13",
+      "visibility": "internal",
+      "publishedAt": "2025-10-28",
+      "eventYear": 2025
+    },
+    {
+      "id": "woty-dictionary-2024",
+      "url": "https://www.dictionary.com/articles/word-of-the-year-2024",
+      "title": "Dictionary.com: Demure",
+      "checkedAt": "2026-12-13",
+      "visibility": "internal",
+      "publishedAt": "2024-11-25",
+      "eventYear": 2024
+    },
+    {
+      "id": "ru-woty-2024-forbes",
+      "url": "https://www.forbes.ru/forbeslife/527355-vajb-brain-rot-i-manifest-kak-slova-2024-goda-otrazaut-nasi-strahi-i-nadezdy",
+      "title": "Forbes Life: слова2024, русские формы демьюр и манифестировать",
+      "checkedAt": "2026-12-13",
+      "visibility": "internal",
+      "eventYear": 2024
+    },
+    {
+      "id": "woty-cambridge-2024",
+      "url": "https://www.cambridge.org/news-and-insights/manifest-media-misinformation",
+      "title": "Cambridge: Manifesting, media and misinformation",
+      "checkedAt": "2026-12-13",
+      "visibility": "internal",
+      "publishedAt": "2024-11-28",
+      "eventYear": 2024
+    },
+    {
+      "id": "woty-macquarie-2023",
+      "url": "https://media-macquarie-wspdigitalproduction-com.s3.amazonaws.com/media/hosted_files/WOTY_2023_longlist.pdf",
+      "title": "Macquarie: полный тематический лонг-лист2023",
+      "checkedAt": "2026-12-13",
+      "visibility": "internal",
+      "eventYear": 2023
+    },
+    {
+      "id": "woty-macquarie-2024",
+      "url": "https://www.macquariedictionary.com.au/wp-content/uploads/2024/11/WOTY_2024_longlist_FINAL.pdf",
+      "title": "Macquarie: полный тематический лонг-лист2024",
+      "checkedAt": "2026-12-13",
+      "visibility": "internal",
+      "eventYear": 2024
+    },
+    {
+      "id": "woty-macquarie-2025",
+      "url": "https://www.macquariedictionary.com.au/wp-content/uploads/2025/11/WOTY_2025_longlist.pdf",
+      "title": "Macquarie: полный тематический лонг-лист2025",
+      "checkedAt": "2026-12-13",
+      "visibility": "internal",
+      "eventYear": 2025
+    },
+    {
+      "id": "woty-macquarie-2026",
+      "url": "https://www.macquariedictionary.com.au/wp-content/uploads/2026/11/WOTY_2026_longlist.pdf",
+      "title": "Macquarie: полный тематический лонг-лист2026",
+      "checkedAt": "2026-12-13",
+      "visibility": "internal",
+      "eventYear": 2026
+    },
+    {
+      "id": "ru-roman-empire",
+      "url": "https://t-j.ru/list/best-memes-2023/",
+      "title": "Т—Ж: мемы2023, «Римская империя»",
+      "checkedAt": "2026-12-13",
+      "visibility": "internal",
+      "eventYear": 2023
+    },
+    {
+      "id": "ru-romantasy",
+      "url": "https://www.mn.ru/short/slovom-2024-goda-stalo-brejnrot-po-versii-oksfordskogo-slovarya",
+      "title": "Московские новости: слова2024, русская форма ромэнтези",
+      "checkedAt": "2026-12-13",
+      "visibility": "internal",
+      "publishedAt": "2024-12-02",
+      "eventYear": 2024
+    },
+    {
+      "id": "woty-collins-2026",
+      "url": "https://blog.collinsdictionary.com/language-lovers/collins-word-of-the-year-2026-a-year-of-being-outdone/",
+      "title": "Collins: Mogging",
+      "checkedAt": "2026-12-13",
+      "visibility": "internal",
+      "publishedAt": "2026-11-03",
+      "eventYear": 2026
+    },
+    {
+      "id": "woty-collins-2025",
+      "url": "https://blog.collinsdictionary.com/language-lovers/collins-word-of-the-year-2025-ai-meets-authenticity-as-society-shifts/",
+      "title": "Collins: Vibe coding",
+      "checkedAt": "2026-12-13",
+      "visibility": "internal",
+      "publishedAt": "2025-11-06",
+      "eventYear": 2025
+    },
+    {
+      "id": "woty-cambridge-2025",
+      "url": "https://www.cambridge.org/elt/blog/2025/11/18/parasocial-classroom-ideas-exploring-the-cambridge-dictionary-word-of-the-year-2025/",
+      "title": "Cambridge: Parasocial",
+      "checkedAt": "2026-12-13",
+      "visibility": "internal",
+      "publishedAt": "2025-11-18",
+      "eventYear": 2025
+    },
+    {
+      "id": "woty-cambridge-2026",
+      "url": "https://www.cambridgeenglish.org/news/view/human-is-the-cambridge-dictionary-word-of-the-year-2026/",
+      "title": "Cambridge: Human, сопутствующие новые слова",
+      "checkedAt": "2026-12-13",
+      "visibility": "internal",
+      "publishedAt": "2026-11-18",
+      "eventYear": 2026
+    },
+    {
+      "id": "woty-oxford-2023",
+      "url": "https://corp.oup.com/news/rizz-crowned-oxford-word-of-the-year-2023/",
+      "title": "Oxford: Rizz",
+      "checkedAt": "2026-12-13",
+      "visibility": "internal",
+      "publishedAt": "2023-12-04",
+      "eventYear": 2023
+    },
+    {
+      "id": "woty-oxford-2024",
+      "url": "https://corp.oup.com/news/voting-opens-for-oxford-word-of-the-year-2024/",
+      "title": "Oxford: шорт-лист2024",
+      "checkedAt": "2026-12-13",
+      "visibility": "internal",
+      "publishedAt": "2024-11-14",
+      "eventYear": 2024
+    },
+    {
+      "id": "woty-oxford-2026",
+      "url": "https://corp.oup.com/word-of-the-year/",
+      "title": "Oxford: Slopaganda и шорт-лист2026",
+      "checkedAt": "2026-12-13",
+      "visibility": "internal",
+      "eventYear": 2026
+    },
+    {
+      "id": "woty-ads-archive",
+      "url": "https://americandialect.org/woty/all-of-the-words-of-the-year-1990-to-present/",
+      "title": "ADS: полные номинации и результаты1990–2025",
+      "checkedAt": "2026-12-13",
+      "visibility": "internal",
+      "eventYear": null
+    }
+  ],
+  "concepts": [
+    {
+      "id": "nen-iishka",
+      "slug": "iishka",
+      "title": "Иишка",
+      "aliases": [],
+      "definition": "Разговорное название искусственного интеллекта, нейросети или чат-бота. Так сложный инструмент становится в речи привычным помощником.",
+      "categories": [
+        "slang"
+      ],
+      "topics": [
+        "school"
+      ],
+      "sources": [
+        "woty-gramota-2026-shortlist"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [],
+      "examples": [
+        "Попросила иишку объяснить задачу, а решение проверила сама."
+      ],
+      "quizEligible": true,
+      "evidence": [
+        {
+          "source": "woty-gramota-2026-shortlist",
+          "url": "https://gramota.ru/journal/novosti-i-sobytiya/gramota-predstavila-spisok-finalistov-aktsii-slovo-goda-2026",
+          "date": "2026-11-05",
+          "eventYear": 2026,
+          "award": "Финалист2026; второе место в итогах9 декабря",
+          "kind": "word-of-year",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "source": "woty-gramota-2026-list",
+          "url": "https://slovogoda.gramota.ru/",
+          "date": null,
+          "eventYear": 2026,
+          "award": "Определение и русское написание",
+          "kind": "definition",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "relevanceEvidence": [
+        {
+          "kind": "word-of-year",
+          "date": "2026-11-05",
+          "eventYear": 2026,
+          "url": "https://gramota.ru/journal/novosti-i-sobytiya/gramota-predstavila-spisok-finalistov-aktsii-slovo-goda-2026",
+          "note": "Финалист2026; второе место в итогах9 декабря"
+        }
+      ]
+    },
+    {
+      "id": "nen-generit",
+      "slug": "generit",
+      "title": "Генерить",
+      "aliases": [
+        "сгенерить",
+        "нагенерить"
+      ],
+      "definition": "Создавать что-либо, особенно текст, картинку или код с помощью нейросети. Можно также генерить идеи без участия ИИ.",
+      "categories": [
+        "slang"
+      ],
+      "topics": [
+        "school"
+      ],
+      "sources": [
+        "woty-gramota-2026-shortlist"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [],
+      "examples": [
+        "Давай сначала нагенерим идеи для названия, а потом выберем одну."
+      ],
+      "quizEligible": true,
+      "evidence": [
+        {
+          "source": "woty-gramota-2026-shortlist",
+          "url": "https://gramota.ru/journal/novosti-i-sobytiya/gramota-predstavila-spisok-finalistov-aktsii-slovo-goda-2026",
+          "date": "2026-11-05",
+          "eventYear": 2026,
+          "award": "Финалист2026; третье место в итогах9 декабря",
+          "kind": "word-of-year",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "source": "woty-gramota-2026-list",
+          "url": "https://slovogoda.gramota.ru/",
+          "date": null,
+          "eventYear": 2026,
+          "award": "Определение и русское написание",
+          "kind": "definition",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "relevanceEvidence": [
+        {
+          "kind": "word-of-year",
+          "date": "2026-11-05",
+          "eventYear": 2026,
+          "url": "https://gramota.ru/journal/novosti-i-sobytiya/gramota-predstavila-spisok-finalistov-aktsii-slovo-goda-2026",
+          "note": "Финалист2026; третье место в итогах9 декабря"
+        }
+      ]
+    },
+    {
+      "id": "nen-dofaminovy",
+      "slug": "dofaminovy",
+      "title": "Дофаминовый",
+      "aliases": [],
+      "definition": "В разговоре о стиле — яркий, необычный и радующий. Например, дофаминовым называют цветной наряд или интерьер; это образное слово, а не измерение уровня дофамина.",
+      "categories": [
+        "slang",
+        "aesthetics"
+      ],
+      "topics": [
+        "style"
+      ],
+      "sources": [
+        "woty-gramota-2026-shortlist"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [],
+      "examples": [
+        "Сегодня у меня дофаминовый образ: желтый свитер и разные носки."
+      ],
+      "quizEligible": true,
+      "evidence": [
+        {
+          "source": "woty-gramota-2026-shortlist",
+          "url": "https://gramota.ru/journal/novosti-i-sobytiya/gramota-predstavila-spisok-finalistov-aktsii-slovo-goda-2026",
+          "date": "2026-11-05",
+          "eventYear": 2026,
+          "award": "Финалист2026",
+          "kind": "word-of-year",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "source": "woty-gramota-2026-list",
+          "url": "https://slovogoda.gramota.ru/",
+          "date": null,
+          "eventYear": 2026,
+          "award": "Определение и русское написание",
+          "kind": "definition",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "relevanceEvidence": [
+        {
+          "kind": "word-of-year",
+          "date": "2026-11-05",
+          "eventYear": 2026,
+          "url": "https://gramota.ru/journal/novosti-i-sobytiya/gramota-predstavila-spisok-finalistov-aktsii-slovo-goda-2026",
+          "note": "Финалист2026"
+        }
+      ]
+    },
+    {
+      "id": "nen-trevozhnik",
+      "slug": "trevozhnik",
+      "title": "Тревожник",
+      "aliases": [],
+      "definition": "Разговорное название человека, который часто волнуется и заранее переживает из-за возможных неприятностей. Может быть самоописанием; само слово не означает диагноз.",
+      "categories": [
+        "people",
+        "slang"
+      ],
+      "topics": [],
+      "sources": [
+        "woty-gramota-2026-shortlist"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [],
+      "examples": [
+        "Я тревожник: проверил время отправления уже три раза."
+      ],
+      "quizEligible": false,
+      "evidence": [
+        {
+          "source": "woty-gramota-2026-shortlist",
+          "url": "https://gramota.ru/journal/novosti-i-sobytiya/gramota-predstavila-spisok-finalistov-aktsii-slovo-goda-2026",
+          "date": "2026-11-05",
+          "eventYear": 2026,
+          "award": "Финалист2026",
+          "kind": "word-of-year",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "source": "woty-gramota-2026-list",
+          "url": "https://slovogoda.gramota.ru/",
+          "date": null,
+          "eventYear": 2026,
+          "award": "Определение и русское написание",
+          "kind": "definition",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "relevanceEvidence": [
+        {
+          "kind": "word-of-year",
+          "date": "2026-11-05",
+          "eventYear": 2026,
+          "url": "https://gramota.ru/journal/novosti-i-sobytiya/gramota-predstavila-spisok-finalistov-aktsii-slovo-goda-2026",
+          "note": "Финалист2026"
+        }
+      ]
+    },
+    {
+      "id": "nen-zumer",
+      "slug": "zumer",
+      "title": "Зумер",
+      "aliases": [
+        "зумеры",
+        "Gen Z"
+      ],
+      "definition": "Человек из поколения Z, чье детство и взросление пришлись на эпоху интернета и смартфонов. Границы поколения условны, а слово не описывает характер каждого его представителя.",
+      "categories": [
+        "people",
+        "slang"
+      ],
+      "topics": [],
+      "sources": [
+        "woty-gramota-2025-result"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [],
+      "examples": [
+        "Я зумер, но тоже люблю слушать музыку на кассетах."
+      ],
+      "quizEligible": false,
+      "evidence": [
+        {
+          "source": "woty-gramota-2025-result",
+          "url": "https://gramota.ru/journal/novosti-i-sobytiya/zumer-slovo-2025-goda-po-versii-gramoty",
+          "date": "2025-12-11",
+          "eventYear": 2025,
+          "award": "Победитель2025",
+          "kind": "word-of-year",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "source": "woty-gramota-2025",
+          "url": "https://slovogoda.gramota.ru/2025/",
+          "date": null,
+          "eventYear": 2025,
+          "award": "Определение и русское написание",
+          "kind": "definition",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "relevanceEvidence": [
+        {
+          "kind": "word-of-year",
+          "date": "2025-12-11",
+          "eventYear": 2025,
+          "url": "https://gramota.ru/journal/novosti-i-sobytiya/zumer-slovo-2025-goda-po-versii-gramoty",
+          "note": "Победитель2025"
+        }
+      ]
+    },
+    {
+      "id": "nen-pupupu",
+      "slug": "pupupu",
+      "title": "Пупупу",
+      "aliases": [
+        "пу-пу-пу"
+      ],
+      "definition": "Междометие, которым передают замешательство, усталое разочарование или попытку собраться с мыслями после неожиданной новости.",
+      "categories": [
+        "slang",
+        "memes"
+      ],
+      "topics": [],
+      "sources": [
+        "woty-gramota-2025-result"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [],
+      "examples": [
+        "Пупупу… Я сделал презентацию, но забыл ее сохранить."
+      ],
+      "quizEligible": true,
+      "evidence": [
+        {
+          "source": "woty-gramota-2025-result",
+          "url": "https://gramota.ru/journal/novosti-i-sobytiya/zumer-slovo-2025-goda-po-versii-gramoty",
+          "date": "2025-12-11",
+          "eventYear": 2025,
+          "award": "Финалист2025",
+          "kind": "word-of-year",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "source": "woty-gramota-2025",
+          "url": "https://slovogoda.gramota.ru/2025/",
+          "date": null,
+          "eventYear": 2025,
+          "award": "Определение и русское написание",
+          "kind": "definition",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "relevanceEvidence": [
+        {
+          "kind": "word-of-year",
+          "date": "2025-12-11",
+          "eventYear": 2025,
+          "url": "https://gramota.ru/journal/novosti-i-sobytiya/zumer-slovo-2025-goda-po-versii-gramoty",
+          "note": "Финалист2025"
+        }
+      ]
+    },
+    {
+      "id": "nen-limb",
+      "slug": "limb",
+      "title": "Лимб",
+      "aliases": [],
+      "definition": "В переносном смысле — затянувшаяся неопределенность, когда ничего не решается и непонятно, что будет дальше.",
+      "categories": [
+        "slang"
+      ],
+      "topics": [],
+      "sources": [
+        "woty-gramota-2025-result"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [],
+      "examples": [
+        "Моя заявка уже месяц в лимбе: ни отказа, ни ответа."
+      ],
+      "quizEligible": true,
+      "evidence": [
+        {
+          "source": "woty-gramota-2025-result",
+          "url": "https://gramota.ru/journal/novosti-i-sobytiya/zumer-slovo-2025-goda-po-versii-gramoty",
+          "date": "2025-12-11",
+          "eventYear": 2025,
+          "award": "Финалист2025",
+          "kind": "word-of-year",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "source": "woty-gramota-2025",
+          "url": "https://slovogoda.gramota.ru/2025/",
+          "date": null,
+          "eventYear": 2025,
+          "award": "Определение и русское написание",
+          "kind": "definition",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "relevanceEvidence": [
+        {
+          "kind": "word-of-year",
+          "date": "2025-12-11",
+          "eventYear": 2025,
+          "url": "https://gramota.ru/journal/novosti-i-sobytiya/zumer-slovo-2025-goda-po-versii-gramoty",
+          "note": "Финалист2025"
+        }
+      ]
+    },
+    {
+      "id": "nen-maxxing",
+      "slug": "maxxing",
+      "title": "Максинг",
+      "aliases": [
+        "maxxing",
+        "максить"
+      ],
+      "definition": "Попытка прокачать какую-то сторону жизни до максимума. В интернете это и серьезное стремление к улучшению, и шутливое название обычного занятия.",
+      "categories": [
+        "slang",
+        "trends"
+      ],
+      "topics": [
+        "maxxing"
+      ],
+      "sources": [
+        "woty-dictionary-2026",
+        "maxxing"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [
+        "looksmaxxing",
+        "nonna-maxxing",
+        "sidequest-maxxing"
+      ],
+      "examples": [
+        "Мой максинг на выходные — выспаться и дочитать книгу."
+      ],
+      "quizEligible": true,
+      "evidence": [
+        {
+          "source": "woty-dictionary-2026",
+          "url": "https://www.dictionary.com/articles/word-of-the-year-2026",
+          "date": "2026-10-25",
+          "eventYear": 2026,
+          "award": "Победитель2026",
+          "kind": "word-of-year",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "source": "maxxing",
+          "url": "https://n-e-n.ru/vse-podrostkovye-maxingi/",
+          "kind": "russian-usage",
+          "checkedAt": "2026-12-13",
+          "locator": "Заголовок и текст «Все подростковые максинги»"
+        }
+      ],
+      "relevanceEvidence": [
+        {
+          "kind": "word-of-year",
+          "date": "2026-10-25",
+          "eventYear": 2026,
+          "url": "https://www.dictionary.com/articles/word-of-the-year-2026",
+          "note": "Победитель2026"
+        }
+      ]
+    },
+    {
+      "id": "nen-demure",
+      "slug": "demure",
+      "title": "Демьюр",
+      "aliases": [
+        "demure",
+        "very demure, very mindful"
+      ],
+      "definition": "Нарочито скромный, сдержанный и аккуратный образ или поведение. В мемах слово часто звучит иронично, как демонстративный отказ от всего вызывающего.",
+      "categories": [
+        "slang",
+        "memes",
+        "aesthetics"
+      ],
+      "topics": [
+        "style"
+      ],
+      "sources": [
+        "woty-dictionary-2024",
+        "ru-woty-2024-forbes"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [],
+      "examples": [
+        "Пришла на вечеринку в самой скромной рубашке — сегодня я очень демьюр."
+      ],
+      "quizEligible": true,
+      "evidence": [
+        {
+          "source": "woty-dictionary-2024",
+          "url": "https://www.dictionary.com/articles/word-of-the-year-2024",
+          "date": "2024-11-25",
+          "eventYear": 2024,
+          "award": "Победитель2024",
+          "kind": "word-of-year",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "source": "ru-woty-2024-forbes",
+          "url": "https://www.forbes.ru/forbeslife/527355-vajb-brain-rot-i-manifest-kak-slova-2024-goda-otrazaut-nasi-strahi-i-nadezdy",
+          "date": null,
+          "eventYear": 2024,
+          "award": "Подтверждена русская форма",
+          "kind": "russian-usage",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "source": "woty-oxford-2024",
+          "url": "https://corp.oup.com/news/voting-opens-for-oxford-word-of-the-year-2024/",
+          "date": "2024-11-14",
+          "eventYear": 2024,
+          "award": "Шорт-лист2024",
+          "kind": "word-of-year",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "relevanceEvidence": [
+        {
+          "kind": "word-of-year",
+          "date": "2024-11-25",
+          "eventYear": 2024,
+          "url": "https://www.dictionary.com/articles/word-of-the-year-2024",
+          "note": "Победитель2024"
+        }
+      ]
+    },
+    {
+      "id": "nen-manifest",
+      "slug": "manifest",
+      "title": "Манифестировать",
+      "aliases": [
+        "манифестация",
+        "manifest"
+      ],
+      "definition": "Представлять желаемое будущее и мысленно настраиваться на его осуществление. В соцсетях это называют способом «притянуть» успех; само представление не гарантирует результат.",
+      "categories": [
+        "trends",
+        "slang"
+      ],
+      "topics": [],
+      "sources": [
+        "woty-cambridge-2024",
+        "ru-woty-2024-forbes"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [],
+      "examples": [
+        "Манифестирую каникулы у моря — и параллельно коплю на билеты."
+      ],
+      "quizEligible": false,
+      "evidence": [
+        {
+          "source": "woty-cambridge-2024",
+          "url": "https://www.cambridge.org/news-and-insights/manifest-media-misinformation",
+          "date": "2024-11-28",
+          "eventYear": 2024,
+          "award": "Победитель2024",
+          "kind": "word-of-year",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "source": "ru-woty-2024-forbes",
+          "url": "https://www.forbes.ru/forbeslife/527355-vajb-brain-rot-i-manifest-kak-slova-2024-goda-otrazaut-nasi-strahi-i-nadezdy",
+          "date": null,
+          "eventYear": 2024,
+          "award": "Подтверждена русская форма",
+          "kind": "russian-usage",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "relevanceEvidence": [
+        {
+          "kind": "word-of-year",
+          "date": "2024-11-28",
+          "eventYear": 2024,
+          "url": "https://www.cambridge.org/news-and-insights/manifest-media-misinformation",
+          "note": "ПобедительCambridge2024; публикация о значении и ограничениях практики"
+        }
+      ]
+    },
+    {
+      "id": "nen-roman-empire",
+      "slug": "roman-empire",
+      "title": "Римская империя",
+      "aliases": [
+        "Roman Empire",
+        "моя римская империя"
+      ],
+      "definition": "Тема, история или воспоминание, к которым человек постоянно возвращается мыслями. В мемах «своя Римская империя» может быть у каждого и вовсе не обязана касаться истории.",
+      "categories": [
+        "memes",
+        "slang"
+      ],
+      "topics": [],
+      "sources": [
+        "woty-macquarie-2025",
+        "ru-roman-empire"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [],
+      "examples": [
+        "Этот странный финал сериала — моя Римская империя: до сих пор о нем думаю."
+      ],
+      "quizEligible": true,
+      "evidence": [
+        {
+          "source": "woty-macquarie-2025",
+          "url": "https://www.macquariedictionary.com.au/wp-content/uploads/2025/11/WOTY_2025_longlist.pdf",
+          "date": null,
+          "eventYear": 2025,
+          "award": "Лонг-лист2025, с.3",
+          "kind": "word-of-year",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "source": "ru-roman-empire",
+          "url": "https://t-j.ru/list/best-memes-2023/",
+          "date": null,
+          "eventYear": 2023,
+          "award": "Русское употребление мема",
+          "kind": "russian-usage",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "relevanceEvidence": [
+        {
+          "kind": "word-of-year",
+          "date": "2025-01-01",
+          "eventYear": 2025,
+          "url": "https://www.macquariedictionary.com.au/wp-content/uploads/2025/11/WOTY_2025_longlist.pdf",
+          "note": "Лонг-лист2025, Colloquial, с.3"
+        }
+      ]
+    },
+    {
+      "id": "nen-romantasy",
+      "slug": "romantasy",
+      "title": "Ромэнтези",
+      "aliases": [
+        "romantasy",
+        "романтическое фэнтези"
+      ],
+      "definition": "Истории, в которых любовная линия соединяется с фэнтези: магией, фантастическими мирами и существами. Романтические отношения здесь — одна из основ сюжета.",
+      "categories": [
+        "trends"
+      ],
+      "topics": [
+        "fandom"
+      ],
+      "sources": [
+        "woty-macquarie-2023",
+        "ru-romantasy"
+      ],
+      "generations": [],
+      "keywords": [],
+      "related": [],
+      "examples": [
+        "Взяла ромэнтези: хочу и приключений с драконами, и любовную историю."
+      ],
+      "quizEligible": true,
+      "evidence": [
+        {
+          "source": "woty-macquarie-2023",
+          "url": "https://media-macquarie-wspdigitalproduction-com.s3.amazonaws.com/media/hosted_files/WOTY_2023_longlist.pdf",
+          "date": null,
+          "eventYear": 2023,
+          "award": "Лонг-лист2023, с.1",
+          "kind": "word-of-year",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "source": "ru-romantasy",
+          "url": "https://www.mn.ru/short/slovom-2024-goda-stalo-brejnrot-po-versii-oksfordskogo-slovarya",
+          "date": "2024-12-02",
+          "eventYear": 2024,
+          "award": "Подтверждена русская форма",
+          "kind": "russian-usage",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "source": "woty-oxford-2024",
+          "url": "https://corp.oup.com/news/voting-opens-for-oxford-word-of-the-year-2024/",
+          "date": "2024-11-14",
+          "eventYear": 2024,
+          "award": "Шорт-лист2024",
+          "kind": "word-of-year",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "relevanceEvidence": [
+        {
+          "kind": "word-of-year",
+          "date": "2023-01-01",
+          "eventYear": 2023,
+          "url": "https://media-macquarie-wspdigitalproduction-com.s3.amazonaws.com/media/hosted_files/WOTY_2023_longlist.pdf",
+          "note": "Лонг-лист2023, Arts, с.1"
+        }
+      ]
+    }
+  ],
+  "updates": [
+    {
+      "slug": "nisheviy",
+      "evidence": [
+        {
+          "source": "woty-gramota-2026",
+          "url": "https://gramota.ru/journal/novosti-i-sobytiya/nishevyy-slovo-2026-goda-po-versii-gramoty",
+          "date": "2026-12-09",
+          "eventYear": 2026,
+          "award": "Победитель2026",
+          "kind": "word-of-year",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "relevanceEvidence": [
+        {
+          "kind": "word-of-year",
+          "date": "2026-12-09",
+          "eventYear": 2026,
+          "url": "https://gramota.ru/journal/novosti-i-sobytiya/nishevyy-slovo-2026-goda-po-versii-gramoty",
+          "note": "Победитель2026"
+        }
+      ]
+    },
+    {
+      "slug": "vozdukhan",
+      "evidence": [
+        {
+          "source": "woty-gramota-2026-shortlist",
+          "url": "https://gramota.ru/journal/novosti-i-sobytiya/gramota-predstavila-spisok-finalistov-aktsii-slovo-goda-2026",
+          "date": "2026-11-05",
+          "eventYear": 2026,
+          "award": "Финалист2026",
+          "kind": "word-of-year",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "relevanceEvidence": [
+        {
+          "kind": "word-of-year",
+          "date": "2026-11-05",
+          "eventYear": 2026,
+          "url": "https://gramota.ru/journal/novosti-i-sobytiya/gramota-predstavila-spisok-finalistov-aktsii-slovo-goda-2026",
+          "note": "Финалист2026"
+        }
+      ]
+    },
+    {
+      "slug": "vibecoding",
+      "evidence": [
+        {
+          "source": "woty-gramota-2026-shortlist",
+          "url": "https://gramota.ru/journal/novosti-i-sobytiya/gramota-predstavila-spisok-finalistov-aktsii-slovo-goda-2026",
+          "date": "2026-11-05",
+          "eventYear": 2026,
+          "award": "Финалист2026",
+          "kind": "word-of-year",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "source": "woty-collins-2025",
+          "url": "https://blog.collinsdictionary.com/language-lovers/collins-word-of-the-year-2025-ai-meets-authenticity-as-society-shifts/",
+          "date": "2025-11-06",
+          "eventYear": 2025,
+          "award": "Победитель2025",
+          "kind": "word-of-year",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "source": "woty-ads-archive",
+          "url": "https://americandialect.org/woty/all-of-the-words-of-the-year-1990-to-present/",
+          "date": "2026-01-09",
+          "eventYear": 2025,
+          "award": "Результаты ADS2025; победитель либо номинант специальной категории, см. реестр",
+          "kind": "word-of-year",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "relevanceEvidence": [
+        {
+          "kind": "word-of-year",
+          "date": "2026-11-05",
+          "eventYear": 2026,
+          "url": "https://gramota.ru/journal/novosti-i-sobytiya/gramota-predstavila-spisok-finalistov-aktsii-slovo-goda-2026",
+          "note": "Финалист2026"
+        },
+        {
+          "kind": "word-of-year",
+          "date": "2025-11-06",
+          "eventYear": 2025,
+          "url": "https://blog.collinsdictionary.com/language-lovers/collins-word-of-the-year-2025-ai-meets-authenticity-as-society-shifts/",
+          "note": "Победитель2025"
+        },
+        {
+          "kind": "word-of-year",
+          "date": "2026-01-09",
+          "eventYear": 2025,
+          "url": "https://americandialect.org/woty/all-of-the-words-of-the-year-1990-to-present/",
+          "note": "Результаты ADS2025; победитель либо номинант специальной категории, см. реестр"
+        }
+      ]
+    },
+    {
+      "slug": "prime",
+      "evidence": [
+        {
+          "source": "woty-gramota-2026-shortlist",
+          "url": "https://gramota.ru/journal/novosti-i-sobytiya/gramota-predstavila-spisok-finalistov-aktsii-slovo-goda-2026",
+          "date": "2026-11-05",
+          "eventYear": 2026,
+          "award": "Прайм-эра, финалист2026; уже синоним prime",
+          "kind": "word-of-year",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "relevanceEvidence": [
+        {
+          "kind": "word-of-year",
+          "date": "2026-11-05",
+          "eventYear": 2026,
+          "url": "https://gramota.ru/journal/novosti-i-sobytiya/gramota-predstavila-spisok-finalistov-aktsii-slovo-goda-2026",
+          "note": "Прайм-эра, финалист2026; уже синоним prime"
+        }
+      ]
+    },
+    {
+      "slug": "brainrot",
+      "evidence": [
+        {
+          "source": "woty-gramota-2025-result",
+          "url": "https://gramota.ru/journal/novosti-i-sobytiya/zumer-slovo-2025-goda-po-versii-gramoty",
+          "date": "2025-12-11",
+          "eventYear": 2025,
+          "award": "Финалист2025; состав списка проверен на странице проекта",
+          "kind": "word-of-year",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "source": "woty-oxford-2024",
+          "url": "https://corp.oup.com/news/voting-opens-for-oxford-word-of-the-year-2024/",
+          "date": "2024-11-14",
+          "eventYear": 2024,
+          "award": "Шорт-лист2024",
+          "kind": "word-of-year",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "source": "woty-macquarie-2024",
+          "url": "https://www.macquariedictionary.com.au/wp-content/uploads/2024/11/WOTY_2024_longlist_FINAL.pdf",
+          "date": null,
+          "eventYear": 2024,
+          "award": "Тематический лонг-лист2024",
+          "kind": "word-of-year",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "source": "woty-ads-archive",
+          "url": "https://americandialect.org/woty/all-of-the-words-of-the-year-1990-to-present/",
+          "date": "2025-01-10",
+          "eventYear": 2024,
+          "award": "Результаты ADS2024; победитель либо номинант специальной категории, см. реестр",
+          "kind": "word-of-year",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "relevanceEvidence": [
+        {
+          "kind": "word-of-year",
+          "date": "2025-12-11",
+          "eventYear": 2025,
+          "url": "https://gramota.ru/journal/novosti-i-sobytiya/zumer-slovo-2025-goda-po-versii-gramoty",
+          "note": "Финалист2025; состав списка проверен на странице проекта"
+        },
+        {
+          "kind": "word-of-year",
+          "date": "2024-11-14",
+          "eventYear": 2024,
+          "url": "https://corp.oup.com/news/voting-opens-for-oxford-word-of-the-year-2024/",
+          "note": "Шорт-лист2024"
+        },
+        {
+          "kind": "word-of-year",
+          "date": "2025-01-10",
+          "eventYear": 2024,
+          "url": "https://americandialect.org/woty/all-of-the-words-of-the-year-1990-to-present/",
+          "note": "Результаты ADS2024; победитель либо номинант специальной категории, см. реестр"
+        }
+      ]
+    },
+    {
+      "slug": "imba",
+      "evidence": [
+        {
+          "source": "woty-gramota-2025-result",
+          "url": "https://gramota.ru/journal/novosti-i-sobytiya/zumer-slovo-2025-goda-po-versii-gramoty",
+          "date": "2025-12-11",
+          "eventYear": 2025,
+          "award": "Финалист2025; состав списка проверен на странице проекта",
+          "kind": "word-of-year",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "relevanceEvidence": [
+        {
+          "kind": "word-of-year",
+          "date": "2025-12-11",
+          "eventYear": 2025,
+          "url": "https://gramota.ru/journal/novosti-i-sobytiya/zumer-slovo-2025-goda-po-versii-gramoty",
+          "note": "Финалист2025; состав списка проверен на странице проекта"
+        }
+      ]
+    },
+    {
+      "slug": "prompt",
+      "evidence": [
+        {
+          "source": "woty-gramota-2025-result",
+          "url": "https://gramota.ru/journal/novosti-i-sobytiya/zumer-slovo-2025-goda-po-versii-gramoty",
+          "date": "2025-12-11",
+          "eventYear": 2025,
+          "award": "Финалист2025; состав списка проверен на странице проекта",
+          "kind": "word-of-year",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "source": "woty-oxford-2023",
+          "url": "https://corp.oup.com/news/rizz-crowned-oxford-word-of-the-year-2023/",
+          "date": "2023-12-04",
+          "eventYear": 2023,
+          "award": "Финалист2023",
+          "kind": "word-of-year",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "relevanceEvidence": [
+        {
+          "kind": "word-of-year",
+          "date": "2025-12-11",
+          "eventYear": 2025,
+          "url": "https://gramota.ru/journal/novosti-i-sobytiya/zumer-slovo-2025-goda-po-versii-gramoty",
+          "note": "Финалист2025; состав списка проверен на странице проекта"
+        },
+        {
+          "kind": "word-of-year",
+          "date": "2023-12-04",
+          "eventYear": 2023,
+          "url": "https://corp.oup.com/news/rizz-crowned-oxford-word-of-the-year-2023/",
+          "note": "Финалист2023"
+        }
+      ]
+    },
+    {
+      "slug": "redflag",
+      "evidence": [
+        {
+          "source": "woty-gramota-2025-result",
+          "url": "https://gramota.ru/journal/novosti-i-sobytiya/zumer-slovo-2025-goda-po-versii-gramoty",
+          "date": "2025-12-11",
+          "eventYear": 2025,
+          "award": "Финалист2025; состав списка проверен на странице проекта",
+          "kind": "word-of-year",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "relevanceEvidence": [
+        {
+          "kind": "word-of-year",
+          "date": "2025-12-11",
+          "eventYear": 2025,
+          "url": "https://gramota.ru/journal/novosti-i-sobytiya/zumer-slovo-2025-goda-po-versii-gramoty",
+          "note": "Финалист2025; состав списка проверен на странице проекта"
+        }
+      ]
+    },
+    {
+      "slug": "sigma",
+      "evidence": [
+        {
+          "source": "woty-gramota-2025-result",
+          "url": "https://gramota.ru/journal/novosti-i-sobytiya/zumer-slovo-2025-goda-po-versii-gramoty",
+          "date": "2025-12-11",
+          "eventYear": 2025,
+          "award": "Финалист2025; состав списка проверен на странице проекта",
+          "kind": "word-of-year",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "source": "woty-macquarie-2024",
+          "url": "https://www.macquariedictionary.com.au/wp-content/uploads/2024/11/WOTY_2024_longlist_FINAL.pdf",
+          "date": null,
+          "eventYear": 2024,
+          "award": "Тематический лонг-лист2024",
+          "kind": "word-of-year",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "relevanceEvidence": [
+        {
+          "kind": "word-of-year",
+          "date": "2025-12-11",
+          "eventYear": 2025,
+          "url": "https://gramota.ru/journal/novosti-i-sobytiya/zumer-slovo-2025-goda-po-versii-gramoty",
+          "note": "Финалист2025; состав списка проверен на странице проекта"
+        }
+      ]
+    },
+    {
+      "slug": "slop",
+      "evidence": [
+        {
+          "source": "woty-gramota-2025-result",
+          "url": "https://gramota.ru/journal/novosti-i-sobytiya/zumer-slovo-2025-goda-po-versii-gramoty",
+          "date": "2025-12-11",
+          "eventYear": 2025,
+          "award": "Финалист2025; состав списка проверен на странице проекта",
+          "kind": "word-of-year",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "source": "woty-oxford-2024",
+          "url": "https://corp.oup.com/news/voting-opens-for-oxford-word-of-the-year-2024/",
+          "date": "2024-11-14",
+          "eventYear": 2024,
+          "award": "Шорт-лист2024",
+          "kind": "word-of-year",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "source": "woty-macquarie-2025",
+          "url": "https://www.macquariedictionary.com.au/wp-content/uploads/2025/11/WOTY_2025_longlist.pdf",
+          "date": null,
+          "eventYear": 2025,
+          "award": "Тематический лонг-лист2025",
+          "kind": "word-of-year",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "source": "woty-ads-archive",
+          "url": "https://americandialect.org/woty/all-of-the-words-of-the-year-1990-to-present/",
+          "date": "2026-01-09",
+          "eventYear": 2025,
+          "award": "Результаты ADS2025; победитель либо номинант специальной категории, см. реестр",
+          "kind": "word-of-year",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "relevanceEvidence": [
+        {
+          "kind": "word-of-year",
+          "date": "2025-12-11",
+          "eventYear": 2025,
+          "url": "https://gramota.ru/journal/novosti-i-sobytiya/zumer-slovo-2025-goda-po-versii-gramoty",
+          "note": "Финалист2025; состав списка проверен на странице проекта"
+        },
+        {
+          "kind": "word-of-year",
+          "date": "2024-11-14",
+          "eventYear": 2024,
+          "url": "https://corp.oup.com/news/voting-opens-for-oxford-word-of-the-year-2024/",
+          "note": "Шорт-лист2024"
+        },
+        {
+          "kind": "word-of-year",
+          "date": "2026-01-09",
+          "eventYear": 2025,
+          "url": "https://americandialect.org/woty/all-of-the-words-of-the-year-1990-to-present/",
+          "note": "Результаты ADS2025; победитель либо номинант специальной категории, см. реестр"
+        }
+      ]
+    },
+    {
+      "slug": "vibe",
+      "evidence": [
+        {
+          "source": "woty-gramota-2024",
+          "url": "https://slovogoda.gramota.ru/2024/",
+          "date": null,
+          "eventYear": 2024,
+          "award": "Победитель2024",
+          "kind": "word-of-year",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "relevanceEvidence": []
+    },
+    {
+      "slug": "pov",
+      "evidence": [
+        {
+          "source": "woty-gramota-2024",
+          "url": "https://slovogoda.gramota.ru/2024/",
+          "date": null,
+          "eventYear": 2024,
+          "award": "Финалист2024",
+          "kind": "word-of-year",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "relevanceEvidence": []
+    },
+    {
+      "slug": "normis",
+      "evidence": [
+        {
+          "source": "woty-gramota-2024",
+          "url": "https://slovogoda.gramota.ru/2024/",
+          "date": null,
+          "eventYear": 2024,
+          "award": "Финалист2024",
+          "kind": "word-of-year",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "relevanceEvidence": []
+    },
+    {
+      "slug": "skuf",
+      "evidence": [
+        {
+          "source": "woty-gramota-2024",
+          "url": "https://slovogoda.gramota.ru/2024/",
+          "date": null,
+          "eventYear": 2024,
+          "award": "Финалист2024",
+          "kind": "word-of-year",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "relevanceEvidence": []
+    },
+    {
+      "slug": "unc",
+      "evidence": [
+        {
+          "source": "woty-dictionary-2026",
+          "url": "https://www.dictionary.com/articles/word-of-the-year-2026",
+          "date": "2026-10-25",
+          "eventYear": 2026,
+          "award": "Финалист2026",
+          "kind": "word-of-year",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "source": "woty-macquarie-2026",
+          "url": "https://www.macquariedictionary.com.au/wp-content/uploads/2026/11/WOTY_2026_longlist.pdf",
+          "date": null,
+          "eventYear": 2026,
+          "award": "Тематический лонг-лист2026",
+          "kind": "word-of-year",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "source": "woty-ads-archive",
+          "url": "https://americandialect.org/woty/all-of-the-words-of-the-year-1990-to-present/",
+          "date": "2026-01-09",
+          "eventYear": 2025,
+          "award": "Результаты ADS2025; победитель либо номинант специальной категории, см. реестр",
+          "kind": "word-of-year",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "relevanceEvidence": [
+        {
+          "kind": "word-of-year",
+          "date": "2026-10-25",
+          "eventYear": 2026,
+          "url": "https://www.dictionary.com/articles/word-of-the-year-2026",
+          "note": "Финалист2026"
+        },
+        {
+          "kind": "word-of-year",
+          "date": "2026-01-09",
+          "eventYear": 2025,
+          "url": "https://americandialect.org/woty/all-of-the-words-of-the-year-1990-to-present/",
+          "note": "Результаты ADS2025; победитель либо номинант специальной категории, см. реестр"
+        }
+      ]
+    },
+    {
+      "slug": "looksmaxxing",
+      "evidence": [
+        {
+          "source": "woty-dictionary-2026",
+          "url": "https://www.dictionary.com/articles/word-of-the-year-2026",
+          "date": "2026-10-25",
+          "eventYear": 2026,
+          "award": "Семейство maxxing в статье о победителе2026",
+          "kind": "word-of-year",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "source": "woty-cambridge-2026",
+          "url": "https://www.cambridgeenglish.org/news/view/human-is-the-cambridge-dictionary-word-of-the-year-2026/",
+          "date": "2026-11-18",
+          "eventYear": 2026,
+          "award": "Новое словарное включение2026, НЕ победитель",
+          "kind": "word-of-year",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "source": "woty-macquarie-2024",
+          "url": "https://www.macquariedictionary.com.au/wp-content/uploads/2024/11/WOTY_2024_longlist_FINAL.pdf",
+          "date": null,
+          "eventYear": 2024,
+          "award": "Тематический лонг-лист2024",
+          "kind": "word-of-year",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "relevanceEvidence": [
+        {
+          "kind": "word-of-year",
+          "date": "2026-10-25",
+          "eventYear": 2026,
+          "url": "https://www.dictionary.com/articles/word-of-the-year-2026",
+          "note": "Семейство maxxing в статье о победителе2026"
+        },
+        {
+          "kind": "word-of-year",
+          "date": "2026-11-18",
+          "eventYear": 2026,
+          "url": "https://www.cambridgeenglish.org/news/view/human-is-the-cambridge-dictionary-word-of-the-year-2026/",
+          "note": "Новое словарное включение2026, НЕ победитель"
+        }
+      ]
+    },
+    {
+      "slug": "nonna-maxxing",
+      "evidence": [
+        {
+          "source": "woty-dictionary-2026",
+          "url": "https://www.dictionary.com/articles/word-of-the-year-2026",
+          "date": "2026-10-25",
+          "eventYear": 2026,
+          "award": "Семейство maxxing в статье о победителе2026",
+          "kind": "word-of-year",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "relevanceEvidence": [
+        {
+          "kind": "word-of-year",
+          "date": "2026-10-25",
+          "eventYear": 2026,
+          "url": "https://www.dictionary.com/articles/word-of-the-year-2026",
+          "note": "Семейство maxxing в статье о победителе2026"
+        }
+      ]
+    },
+    {
+      "slug": "six-seven",
+      "evidence": [
+        {
+          "source": "woty-dictionary-2025",
+          "url": "https://www.dictionary.com/articles/word-of-the-year-2025",
+          "date": "2025-10-28",
+          "eventYear": 2025,
+          "award": "Победитель2025",
+          "kind": "word-of-year",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "source": "woty-macquarie-2025",
+          "url": "https://www.macquariedictionary.com.au/wp-content/uploads/2025/11/WOTY_2025_longlist.pdf",
+          "date": null,
+          "eventYear": 2025,
+          "award": "Тематический лонг-лист2025",
+          "kind": "word-of-year",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "source": "woty-ads-archive",
+          "url": "https://americandialect.org/woty/all-of-the-words-of-the-year-1990-to-present/",
+          "date": "2026-01-09",
+          "eventYear": 2025,
+          "award": "Результаты ADS2025; победитель либо номинант специальной категории, см. реестр",
+          "kind": "word-of-year",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "relevanceEvidence": [
+        {
+          "kind": "word-of-year",
+          "date": "2025-10-28",
+          "eventYear": 2025,
+          "url": "https://www.dictionary.com/articles/word-of-the-year-2025",
+          "note": "Победитель2025"
+        },
+        {
+          "kind": "word-of-year",
+          "date": "2026-01-09",
+          "eventYear": 2025,
+          "url": "https://americandialect.org/woty/all-of-the-words-of-the-year-1990-to-present/",
+          "note": "Результаты ADS2025; победитель либо номинант специальной категории, см. реестр"
+        }
+      ]
+    },
+    {
+      "slug": "aura-farming",
+      "evidence": [
+        {
+          "source": "woty-dictionary-2025",
+          "url": "https://www.dictionary.com/articles/word-of-the-year-2025",
+          "date": "2025-10-28",
+          "eventYear": 2025,
+          "award": "Финалист2025",
+          "kind": "word-of-year",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "source": "woty-cambridge-2026",
+          "url": "https://www.cambridgeenglish.org/news/view/human-is-the-cambridge-dictionary-word-of-the-year-2026/",
+          "date": "2026-11-18",
+          "eventYear": 2026,
+          "award": "Новое словарное включение2026, НЕ победитель",
+          "kind": "word-of-year",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "relevanceEvidence": [
+        {
+          "kind": "word-of-year",
+          "date": "2025-10-28",
+          "eventYear": 2025,
+          "url": "https://www.dictionary.com/articles/word-of-the-year-2025",
+          "note": "Финалист2025"
+        },
+        {
+          "kind": "word-of-year",
+          "date": "2026-11-18",
+          "eventYear": 2026,
+          "url": "https://www.cambridgeenglish.org/news/view/human-is-the-cambridge-dictionary-word-of-the-year-2026/",
+          "note": "Новое словарное включение2026, НЕ победитель"
+        }
+      ]
+    },
+    {
+      "slug": "clanker",
+      "evidence": [
+        {
+          "source": "woty-dictionary-2025",
+          "url": "https://www.dictionary.com/articles/word-of-the-year-2025",
+          "date": "2025-10-28",
+          "eventYear": 2025,
+          "award": "Финалист2025",
+          "kind": "word-of-year",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "source": "woty-macquarie-2025",
+          "url": "https://www.macquariedictionary.com.au/wp-content/uploads/2025/11/WOTY_2025_longlist.pdf",
+          "date": null,
+          "eventYear": 2025,
+          "award": "Тематический лонг-лист2025",
+          "kind": "word-of-year",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "source": "woty-ads-archive",
+          "url": "https://americandialect.org/woty/all-of-the-words-of-the-year-1990-to-present/",
+          "date": "2026-01-09",
+          "eventYear": 2025,
+          "award": "Результаты ADS2025; победитель либо номинант специальной категории, см. реестр",
+          "kind": "word-of-year",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "relevanceEvidence": [
+        {
+          "kind": "word-of-year",
+          "date": "2025-10-28",
+          "eventYear": 2025,
+          "url": "https://www.dictionary.com/articles/word-of-the-year-2025",
+          "note": "Финалист2025"
+        },
+        {
+          "kind": "word-of-year",
+          "date": "2026-01-09",
+          "eventYear": 2025,
+          "url": "https://americandialect.org/woty/all-of-the-words-of-the-year-1990-to-present/",
+          "note": "Результаты ADS2025; победитель либо номинант специальной категории, см. реестр"
+        }
+      ]
+    },
+    {
+      "slug": "mogging",
+      "evidence": [
+        {
+          "source": "woty-collins-2026",
+          "url": "https://blog.collinsdictionary.com/language-lovers/collins-word-of-the-year-2026-a-year-of-being-outdone/",
+          "date": "2026-11-03",
+          "eventYear": 2026,
+          "award": "Победитель2026",
+          "kind": "word-of-year",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "source": "woty-macquarie-2024",
+          "url": "https://www.macquariedictionary.com.au/wp-content/uploads/2024/11/WOTY_2024_longlist_FINAL.pdf",
+          "date": null,
+          "eventYear": 2024,
+          "award": "Тематический лонг-лист2024",
+          "kind": "word-of-year",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "source": "woty-ads-archive",
+          "url": "https://americandialect.org/woty/all-of-the-words-of-the-year-1990-to-present/",
+          "date": "2025-01-10",
+          "eventYear": 2024,
+          "award": "Результаты ADS2024; победитель либо номинант специальной категории, см. реестр",
+          "kind": "word-of-year",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "relevanceEvidence": [
+        {
+          "kind": "word-of-year",
+          "date": "2026-11-03",
+          "eventYear": 2026,
+          "url": "https://blog.collinsdictionary.com/language-lovers/collins-word-of-the-year-2026-a-year-of-being-outdone/",
+          "note": "Победитель2026"
+        },
+        {
+          "kind": "word-of-year",
+          "date": "2025-01-10",
+          "eventYear": 2024,
+          "url": "https://americandialect.org/woty/all-of-the-words-of-the-year-1990-to-present/",
+          "note": "Результаты ADS2024; победитель либо номинант специальной категории, см. реестр"
+        }
+      ]
+    },
+    {
+      "slug": "parasocial",
+      "evidence": [
+        {
+          "source": "woty-cambridge-2025",
+          "url": "https://www.cambridge.org/elt/blog/2025/11/18/parasocial-classroom-ideas-exploring-the-cambridge-dictionary-word-of-the-year-2025/",
+          "date": "2025-11-18",
+          "eventYear": 2025,
+          "award": "Победитель2025",
+          "kind": "word-of-year",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "relevanceEvidence": [
+        {
+          "kind": "word-of-year",
+          "date": "2025-11-18",
+          "eventYear": 2025,
+          "url": "https://www.cambridge.org/elt/blog/2025/11/18/parasocial-classroom-ideas-exploring-the-cambridge-dictionary-word-of-the-year-2025/",
+          "note": "Победитель2025"
+        }
+      ]
+    },
+    {
+      "slug": "rizz",
+      "evidence": [
+        {
+          "source": "woty-oxford-2023",
+          "url": "https://corp.oup.com/news/rizz-crowned-oxford-word-of-the-year-2023/",
+          "date": "2023-12-04",
+          "eventYear": 2023,
+          "award": "Победитель2023",
+          "kind": "word-of-year",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "source": "woty-macquarie-2023",
+          "url": "https://media-macquarie-wspdigitalproduction-com.s3.amazonaws.com/media/hosted_files/WOTY_2023_longlist.pdf",
+          "date": null,
+          "eventYear": 2023,
+          "award": "Тематический лонг-лист2023",
+          "kind": "word-of-year",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "relevanceEvidence": [
+        {
+          "kind": "word-of-year",
+          "date": "2023-12-04",
+          "eventYear": 2023,
+          "url": "https://corp.oup.com/news/rizz-crowned-oxford-word-of-the-year-2023/",
+          "note": "Победитель2023"
+        }
+      ]
+    },
+    {
+      "slug": "situationship",
+      "evidence": [
+        {
+          "source": "woty-oxford-2023",
+          "url": "https://corp.oup.com/news/rizz-crowned-oxford-word-of-the-year-2023/",
+          "date": "2023-12-04",
+          "eventYear": 2023,
+          "award": "Финалист2023",
+          "kind": "word-of-year",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "relevanceEvidence": [
+        {
+          "kind": "word-of-year",
+          "date": "2023-12-04",
+          "eventYear": 2023,
+          "url": "https://corp.oup.com/news/rizz-crowned-oxford-word-of-the-year-2023/",
+          "note": "Финалист2023"
+        }
+      ]
+    },
+    {
+      "slug": "lor",
+      "evidence": [
+        {
+          "source": "woty-oxford-2024",
+          "url": "https://corp.oup.com/news/voting-opens-for-oxford-word-of-the-year-2024/",
+          "date": "2024-11-14",
+          "eventYear": 2024,
+          "award": "Шорт-лист2024",
+          "kind": "word-of-year",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "relevanceEvidence": [
+        {
+          "kind": "word-of-year",
+          "date": "2024-11-14",
+          "eventYear": 2024,
+          "url": "https://corp.oup.com/news/voting-opens-for-oxford-word-of-the-year-2024/",
+          "note": "Шорт-лист2024"
+        }
+      ]
+    },
+    {
+      "slug": "delulu",
+      "evidence": [
+        {
+          "source": "woty-macquarie-2023",
+          "url": "https://media-macquarie-wspdigitalproduction-com.s3.amazonaws.com/media/hosted_files/WOTY_2023_longlist.pdf",
+          "date": null,
+          "eventYear": 2023,
+          "award": "Тематический лонг-лист2023",
+          "kind": "word-of-year",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "relevanceEvidence": []
+    },
+    {
+      "slug": "clean-girl",
+      "evidence": [
+        {
+          "source": "woty-macquarie-2024",
+          "url": "https://www.macquariedictionary.com.au/wp-content/uploads/2024/11/WOTY_2024_longlist_FINAL.pdf",
+          "date": null,
+          "eventYear": 2024,
+          "award": "Тематический лонг-лист2024",
+          "kind": "word-of-year",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "relevanceEvidence": []
+    },
+    {
+      "slug": "rawdogging",
+      "evidence": [
+        {
+          "source": "woty-macquarie-2024",
+          "url": "https://www.macquariedictionary.com.au/wp-content/uploads/2024/11/WOTY_2024_longlist_FINAL.pdf",
+          "date": null,
+          "eventYear": 2024,
+          "award": "Тематический лонг-лист2024",
+          "kind": "word-of-year",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "source": "woty-ads-archive",
+          "url": "https://americandialect.org/woty/all-of-the-words-of-the-year-1990-to-present/",
+          "date": "2025-01-10",
+          "eventYear": 2024,
+          "award": "Результаты ADS2024; победитель либо номинант специальной категории, см. реестр",
+          "kind": "word-of-year",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "relevanceEvidence": [
+        {
+          "kind": "word-of-year",
+          "date": "2025-01-10",
+          "eventYear": 2024,
+          "url": "https://americandialect.org/woty/all-of-the-words-of-the-year-1990-to-present/",
+          "note": "Результаты ADS2024; победитель либо номинант специальной категории, см. реестр"
+        }
+      ]
+    },
+    {
+      "slug": "ragebait",
+      "evidence": [
+        {
+          "source": "woty-macquarie-2024",
+          "url": "https://www.macquariedictionary.com.au/wp-content/uploads/2024/11/WOTY_2024_longlist_FINAL.pdf",
+          "date": null,
+          "eventYear": 2024,
+          "award": "Тематический лонг-лист2024",
+          "kind": "word-of-year",
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "source": "woty-ads-archive",
+          "url": "https://americandialect.org/woty/all-of-the-words-of-the-year-1990-to-present/",
+          "date": "2026-01-09",
+          "eventYear": 2025,
+          "award": "Результаты ADS2025; победитель либо номинант специальной категории, см. реестр",
+          "kind": "word-of-year",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "relevanceEvidence": [
+        {
+          "kind": "word-of-year",
+          "date": "2026-01-09",
+          "eventYear": 2025,
+          "url": "https://americandialect.org/woty/all-of-the-words-of-the-year-1990-to-present/",
+          "note": "Результаты ADS2025; победитель либо номинант специальной категории, см. реестр"
+        }
+      ]
+    },
+    {
+      "slug": "bathroom-camping",
+      "evidence": [
+        {
+          "source": "woty-macquarie-2025",
+          "url": "https://www.macquariedictionary.com.au/wp-content/uploads/2025/11/WOTY_2025_longlist.pdf",
+          "date": null,
+          "eventYear": 2025,
+          "award": "Тематический лонг-лист2025",
+          "kind": "word-of-year",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "relevanceEvidence": []
+    },
+    {
+      "slug": "choppelganger",
+      "evidence": [
+        {
+          "source": "woty-macquarie-2026",
+          "url": "https://www.macquariedictionary.com.au/wp-content/uploads/2026/11/WOTY_2026_longlist.pdf",
+          "date": null,
+          "eventYear": 2026,
+          "award": "Тематический лонг-лист2026",
+          "kind": "word-of-year",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "relevanceEvidence": []
+    },
+    {
+      "slug": "larpit",
+      "evidence": [
+        {
+          "source": "woty-macquarie-2026",
+          "url": "https://www.macquariedictionary.com.au/wp-content/uploads/2026/11/WOTY_2026_longlist.pdf",
+          "date": null,
+          "eventYear": 2026,
+          "award": "Тематический лонг-лист2026",
+          "kind": "word-of-year",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "relevanceEvidence": []
+    },
+    {
+      "slug": "analog-bag",
+      "evidence": [
+        {
+          "source": "woty-macquarie-2026",
+          "url": "https://www.macquariedictionary.com.au/wp-content/uploads/2026/11/WOTY_2026_longlist.pdf",
+          "date": null,
+          "eventYear": 2026,
+          "award": "Тематический лонг-лист2026",
+          "kind": "word-of-year",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "relevanceEvidence": []
+    },
+    {
+      "slug": "era",
+      "evidence": [
+        {
+          "source": "woty-ads-archive",
+          "url": "https://americandialect.org/woty/all-of-the-words-of-the-year-1990-to-present/",
+          "date": "2024-01-05",
+          "eventYear": 2023,
+          "award": "Результаты ADS2023; победитель либо номинант специальной категории, см. реестр",
+          "kind": "word-of-year",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "relevanceEvidence": [
+        {
+          "kind": "word-of-year",
+          "date": "2024-01-05",
+          "eventYear": 2023,
+          "url": "https://americandialect.org/woty/all-of-the-words-of-the-year-1990-to-present/",
+          "note": "Результаты ADS2023; победитель либо номинант специальной категории, см. реестр"
+        }
+      ]
+    },
+    {
+      "slug": "millennial-pause",
+      "evidence": [
+        {
+          "source": "woty-ads-archive",
+          "url": "https://americandialect.org/woty/all-of-the-words-of-the-year-1990-to-present/",
+          "date": "2024-01-05",
+          "eventYear": 2023,
+          "award": "Результаты ADS2023; победитель либо номинант специальной категории, см. реестр",
+          "kind": "word-of-year",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "relevanceEvidence": [
+        {
+          "kind": "word-of-year",
+          "date": "2024-01-05",
+          "eventYear": 2023,
+          "url": "https://americandialect.org/woty/all-of-the-words-of-the-year-1990-to-present/",
+          "note": "Результаты ADS2023; победитель либо номинант специальной категории, см. реестр"
+        }
+      ]
+    },
+    {
+      "slug": "aura",
+      "evidence": [
+        {
+          "source": "woty-ads-archive",
+          "url": "https://americandialect.org/woty/all-of-the-words-of-the-year-1990-to-present/",
+          "date": "2025-01-10",
+          "eventYear": 2024,
+          "award": "Результаты ADS2024; победитель либо номинант специальной категории, см. реестр",
+          "kind": "word-of-year",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "relevanceEvidence": [
+        {
+          "kind": "word-of-year",
+          "date": "2025-01-10",
+          "eventYear": 2024,
+          "url": "https://americandialect.org/woty/all-of-the-words-of-the-year-1990-to-present/",
+          "note": "Результаты ADS2024; победитель либо номинант специальной категории, см. реестр"
+        }
+      ]
+    },
+    {
+      "slug": "mewing",
+      "evidence": [
+        {
+          "source": "woty-ads-archive",
+          "url": "https://americandialect.org/woty/all-of-the-words-of-the-year-1990-to-present/",
+          "date": "2025-01-10",
+          "eventYear": 2024,
+          "award": "Результаты ADS2024; победитель либо номинант специальной категории, см. реестр",
+          "kind": "word-of-year",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "relevanceEvidence": [
+        {
+          "kind": "word-of-year",
+          "date": "2025-01-10",
+          "eventYear": 2024,
+          "url": "https://americandialect.org/woty/all-of-the-words-of-the-year-1990-to-present/",
+          "note": "Результаты ADS2024; победитель либо номинант специальной категории, см. реестр"
+        }
+      ]
+    },
+    {
+      "slug": "bed-rotting",
+      "evidence": [
+        {
+          "source": "woty-ads-archive",
+          "url": "https://americandialect.org/woty/all-of-the-words-of-the-year-1990-to-present/",
+          "date": "2025-01-10",
+          "eventYear": 2024,
+          "award": "Результаты ADS2024; победитель либо номинант специальной категории, см. реестр",
+          "kind": "word-of-year",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "relevanceEvidence": [
+        {
+          "kind": "word-of-year",
+          "date": "2025-01-10",
+          "eventYear": 2024,
+          "url": "https://americandialect.org/woty/all-of-the-words-of-the-year-1990-to-present/",
+          "note": "Результаты ADS2024; победитель либо номинант специальной категории, см. реестр"
+        }
+      ]
+    },
+    {
+      "slug": "italian-brainrot",
+      "evidence": [
+        {
+          "source": "woty-ads-archive",
+          "url": "https://americandialect.org/woty/all-of-the-words-of-the-year-1990-to-present/",
+          "date": "2026-01-09",
+          "eventYear": 2025,
+          "award": "Результаты ADS2025; победитель либо номинант специальной категории, см. реестр",
+          "kind": "word-of-year",
+          "checkedAt": "2026-12-13"
+        }
+      ],
+      "relevanceEvidence": [
+        {
+          "kind": "word-of-year",
+          "date": "2026-01-09",
+          "eventYear": 2025,
+          "url": "https://americandialect.org/woty/all-of-the-words-of-the-year-1990-to-present/",
+          "note": "Результаты ADS2025; победитель либо номинант специальной категории, см. реестр"
+        }
+      ]
+    },
+    {
+      "slug": "upyachka",
+      "epoch": "Интернет-сленг 2000-х",
+      "epochEvidence": {
+        "source": "tj-old",
+        "url": "https://t-j.ru/short/boomer-slang/",
+        "date": "2024-04-23",
+        "checkedAt": "2026-12-13",
+        "note": "Статья прямо относит подборку к интернету нулевых; не утверждает полного исчезновения всех слов."
+      }
+    },
+    {
+      "slug": "batthert",
+      "epoch": "Интернет-сленг 2000-х",
+      "epochEvidence": {
+        "source": "tj-old",
+        "url": "https://t-j.ru/short/boomer-slang/",
+        "date": "2024-04-23",
+        "checkedAt": "2026-12-13",
+        "note": "Статья прямо относит подборку к интернету нулевых; не утверждает полного исчезновения всех слов."
+      }
+    },
+    {
+      "slug": "olbanskiy",
+      "epoch": "Интернет-сленг 2000-х",
+      "epochEvidence": {
+        "source": "tj-old",
+        "url": "https://t-j.ru/short/boomer-slang/",
+        "date": "2024-04-23",
+        "checkedAt": "2026-12-13",
+        "note": "Статья прямо относит подборку к интернету нулевых; не утверждает полного исчезновения всех слов."
+      }
+    },
+    {
+      "slug": "bamp",
+      "epoch": "Интернет-сленг 2000-х",
+      "epochEvidence": {
+        "source": "tj-old",
+        "url": "https://t-j.ru/short/boomer-slang/",
+        "date": "2024-04-23",
+        "checkedAt": "2026-12-13",
+        "note": "Статья прямо относит подборку к интернету нулевых; не утверждает полного исчезновения всех слов."
+      }
+    },
+    {
+      "slug": "sabzh",
+      "epoch": "Интернет-сленг 2000-х",
+      "epochEvidence": {
+        "source": "tj-old",
+        "url": "https://t-j.ru/short/boomer-slang/",
+        "date": "2024-04-23",
+        "checkedAt": "2026-12-13",
+        "note": "Статья прямо относит подборку к интернету нулевых; не утверждает полного исчезновения всех слов."
+      }
+    },
+    {
+      "slug": "topikstarter",
+      "epoch": "Интернет-сленг 2000-х",
+      "epochEvidence": {
+        "source": "tj-old",
+        "url": "https://t-j.ru/short/boomer-slang/",
+        "date": "2024-04-23",
+        "checkedAt": "2026-12-13",
+        "note": "Статья прямо относит подборку к интернету нулевых; не утверждает полного исчезновения всех слов."
+      }
+    },
+    {
+      "slug": "shestiznak",
+      "epoch": "Интернет-сленг 2000-х",
+      "epochEvidence": {
+        "source": "tj-old",
+        "url": "https://t-j.ru/short/boomer-slang/",
+        "date": "2024-04-23",
+        "checkedAt": "2026-12-13",
+        "note": "Статья прямо относит подборку к интернету нулевых; не утверждает полного исчезновения всех слов."
+      }
+    },
+    {
+      "slug": "lytdybr",
+      "epoch": "Интернет-сленг 2000-х",
+      "epochEvidence": {
+        "source": "tj-old",
+        "url": "https://t-j.ru/short/boomer-slang/",
+        "date": "2024-04-23",
+        "checkedAt": "2026-12-13",
+        "note": "Статья прямо относит подборку к интернету нулевых; не утверждает полного исчезновения всех слов."
+      }
+    },
+    {
+      "slug": "dialup",
+      "epoch": "Интернет-сленг 2000-х",
+      "epochEvidence": {
+        "source": "tj-old",
+        "url": "https://t-j.ru/short/boomer-slang/",
+        "date": "2024-04-23",
+        "checkedAt": "2026-12-13",
+        "note": "Статья прямо относит подборку к интернету нулевых; не утверждает полного исчезновения всех слов."
+      }
+    },
+    {
+      "slug": "imho",
+      "epoch": "Интернет-сленг 2000-х",
+      "epochEvidence": {
+        "source": "tj-old",
+        "url": "https://t-j.ru/short/boomer-slang/",
+        "date": "2024-04-23",
+        "checkedAt": "2026-12-13",
+        "note": "Статья прямо относит подборку к интернету нулевых; не утверждает полного исчезновения всех слов."
+      }
+    },
+    {
+      "slug": "askat",
+      "epoch": "Сленг 1980-х",
+      "epochEvidence": {
+        "source": "food-past",
+        "url": "https://food.ru/articles/17432-kak-razgovarivali-shkolniki-1980-h-i-2020-h",
+        "date": "2025-08-26",
+        "checkedAt": "2026-12-13",
+        "note": "Слово перечислено под заголовком «1980-е годы»."
+      }
+    },
+    {
+      "slug": "vpisat",
+      "epoch": "Сленг 1980-х",
+      "epochEvidence": {
+        "source": "food-past",
+        "url": "https://food.ru/articles/17432-kak-razgovarivali-shkolniki-1980-h-i-2020-h",
+        "date": "2025-08-26",
+        "checkedAt": "2026-12-13",
+        "note": "Слово перечислено под заголовком «1980-е годы»."
+      }
+    },
+    {
+      "slug": "grabli",
+      "epoch": "Сленг 1980-х",
+      "epochEvidence": {
+        "source": "food-past",
+        "url": "https://food.ru/articles/17432-kak-razgovarivali-shkolniki-1980-h-i-2020-h",
+        "date": "2025-08-26",
+        "checkedAt": "2026-12-13",
+        "note": "Слово перечислено под заголовком «1980-е годы»."
+      }
+    },
+    {
+      "slug": "ezdit-po-usham",
+      "epoch": "Сленг 1980-х",
+      "epochEvidence": {
+        "source": "food-past",
+        "url": "https://food.ru/articles/17432-kak-razgovarivali-shkolniki-1980-h-i-2020-h",
+        "date": "2025-08-26",
+        "checkedAt": "2026-12-13",
+        "note": "Слово перечислено под заголовком «1980-е годы»."
+      }
+    },
+    {
+      "slug": "kapusta",
+      "epoch": "Сленг 1980-х",
+      "epochEvidence": {
+        "source": "food-past",
+        "url": "https://food.ru/articles/17432-kak-razgovarivali-shkolniki-1980-h-i-2020-h",
+        "date": "2025-08-26",
+        "checkedAt": "2026-12-13",
+        "note": "Слово перечислено под заголовком «1980-е годы»."
+      }
+    },
+    {
+      "slug": "mahach",
+      "epoch": "Сленг 1980-х",
+      "epochEvidence": {
+        "source": "food-past",
+        "url": "https://food.ru/articles/17432-kak-razgovarivali-shkolniki-1980-h-i-2020-h",
+        "date": "2025-08-26",
+        "checkedAt": "2026-12-13",
+        "note": "Слово перечислено под заголовком «1980-е годы»."
+      }
+    },
+    {
+      "slug": "seyshn",
+      "epoch": "Сленг 1980-х",
+      "epochEvidence": {
+        "source": "food-past",
+        "url": "https://food.ru/articles/17432-kak-razgovarivali-shkolniki-1980-h-i-2020-h",
+        "date": "2025-08-26",
+        "checkedAt": "2026-12-13",
+        "note": "Слово перечислено под заголовком «1980-е годы»."
+      }
+    },
+    {
+      "slug": "hare",
+      "epoch": "Сленг 1980-х",
+      "epochEvidence": {
+        "source": "food-past",
+        "url": "https://food.ru/articles/17432-kak-razgovarivali-shkolniki-1980-h-i-2020-h",
+        "date": "2025-08-26",
+        "checkedAt": "2026-12-13",
+        "note": "Слово перечислено под заголовком «1980-е годы»."
+      }
+    },
+    {
+      "slug": "cherepa",
+      "epoch": "Сленг 1980-х",
+      "epochEvidence": {
+        "source": "food-past",
+        "url": "https://food.ru/articles/17432-kak-razgovarivali-shkolniki-1980-h-i-2020-h",
+        "date": "2025-08-26",
+        "checkedAt": "2026-12-13",
+        "note": "Слово перечислено под заголовком «1980-е годы»."
+      }
+    },
+    {
+      "slug": "shuher",
+      "epoch": "Сленг 1980-х",
+      "epochEvidence": {
+        "source": "food-past",
+        "url": "https://food.ru/articles/17432-kak-razgovarivali-shkolniki-1980-h-i-2020-h",
+        "date": "2025-08-26",
+        "checkedAt": "2026-12-13",
+        "note": "Слово перечислено под заголовком «1980-е годы»."
+      }
+    }
+  ],
+  "coverage": []
+}
