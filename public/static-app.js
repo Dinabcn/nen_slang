@@ -1,4 +1,4 @@
-import {home,catalog,catalogResults,esc,href} from './modules/views.mjs';
+import {home,catalog,catalogResults,esc,href,teaser} from './modules/views.mjs';
 import {allConcepts,search} from './modules/catalog-data.mjs';
 import {currentPool} from './modules/relevance.mjs';
 let pending;
@@ -14,7 +14,7 @@ function bindSearch(data){
   }
   if(!q){box.hidden=true;box.replaceChildren();return;}
   const found=search(data,{q});box.hidden=false;
-  box.innerHTML=found.length?found.slice(0,6).map(c=>`<a href="${href('/term/'+c.slug)}"><strong>${esc(c.title)}</strong><small><span data-nosnippet>${esc(c.definition)}</span></small></a>`).join('')+`<a class="text-link" href="${href('/catalog')}?q=${encodeURIComponent(q)}">Все результаты (${found.length})</a>`:'<p>Пока не нашли. Попробуйте другое слово или короткую фразу.</p>';
+  box.innerHTML=found.length?found.slice(0,6).map(c=>`<a href="${href('/term/'+c.slug)}"><strong>${esc(c.title)}</strong>${teaser(c)?`<small><span data-nosnippet>${esc(teaser(c))}</span></small>`:''}</a>`).join('')+`<a class="text-link" href="${href('/catalog')}?q=${encodeURIComponent(q)}">Все результаты (${found.length})</a>`:'<p>Пока не нашли. Попробуйте другое слово или короткую фразу.</p>';
  }
  input.addEventListener('input',()=>{clearTimeout(timer);timer=setTimeout(update,140);});
  input.addEventListener('keydown',e=>{if(e.key==='Escape'){clearTimeout(timer);box.hidden=true;}});

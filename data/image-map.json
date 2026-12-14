@@ -175,26 +175,241 @@
     "vertical": "images/cover-vertical.png"
   },
   "concepts": {
-    "gosting": "images/ghost.webp",
-    "crush": "images/phone-heart.webp",
-    "book-retreat": "images/books.webp",
-    "healing-fiction": "images/books.webp",
-    "aura": "images/flame.webp",
-    "aura-farming": "images/flame.webp",
-    "auramaxxing": "images/flame.webp",
-    "katka": "images/gamepad.webp",
-    "letsplay": "images/gamepad.webp",
-    "noob": "images/gamepad.webp",
-    "cheater": "images/gamepad.webp",
-    "kpop": "images/headphones.webp",
-    "besti": "images/friends.webp",
-    "friendflation": "images/friends.webp",
-    "friendfluence": "images/friends.webp",
-    "bed-rotting": "images/sleep.webp",
-    "touch-grass": "images/plant.webp",
-    "digital-detox": "images/plant.webp",
-    "looksmaxxing": "images/clothes.webp",
-    "fandom": "images/pixel-heart.webp"
+    "au": "images/concepts/au.svg",
+    "fomo": "images/concepts/fomo.svg",
+    "npc": "images/concepts/npc.svg",
+    "ooc": "images/concepts/ooc.svg",
+    "romo": "images/concepts/romo.svg",
+    "siuuu": "images/concepts/siuuu.svg",
+    "agritsya": "images/concepts/agritsya.svg",
+    "idol": "images/concepts/idol.svg",
+    "altushka": "images/concepts/altushka.svg",
+    "analog-bag": "images/concepts/analog-bag.svg",
+    "unboxing": "images/concepts/unboxing.svg",
+    "anemoia": "images/concepts/anemoia.svg",
+    "unc": "images/concepts/unc.svg",
+    "askat": "images/concepts/askat.svg",
+    "aura": "images/concepts/aura.webp",
+    "aura-battle": "images/concepts/aura-battle.svg",
+    "aura-farming": "images/concepts/aura-farming.svg",
+    "auramaxxing": "images/concepts/auramaxxing.svg",
+    "aerogrilniy": "images/concepts/aerogrilniy.svg",
+    "baza": "images/concepts/baza.svg",
+    "baitit": "images/concepts/baitit.svg",
+    "ballerina-cappuccina": "images/concepts/ballerina-cappuccina.svg",
+    "bamp": "images/concepts/bamp.svg",
+    "ban": "images/concepts/ban.svg",
+    "batthert": "images/concepts/batthert.svg",
+    "bed-rotting": "images/concepts/bed-rotting.webp",
+    "besti": "images/concepts/besti.webp",
+    "beta-reader": "images/concepts/beta-reader.svg",
+    "bias": "images/concepts/bias.svg",
+    "bombardiro": "images/concepts/bombardiro.svg",
+    "brdysh": "images/concepts/brdysh.svg",
+    "brainrot": "images/concepts/brainrot.svg",
+    "bro": "images/concepts/bro.svg",
+    "backburner": "images/concepts/backburner.svg",
+    "vibe": "images/concepts/vibe.svg",
+    "vibecoding": "images/concepts/vibecoding.svg",
+    "viper": "images/concepts/viper.svg",
+    "vanilno": "images/concepts/vanilno.svg",
+    "vaporwave": "images/concepts/vaporwave.svg",
+    "vinishko-tyan": "images/concepts/vinishko-tyan.svg",
+    "vozdukhan": "images/concepts/vozdukhan.svg",
+    "vpisat": "images/concepts/vpisat.svg",
+    "generit": "images/concepts/generit.svg",
+    "geek": "images/concepts/geek.svg",
+    "glow-up": "images/concepts/glow-up.svg",
+    "glubokiy-lor": "images/concepts/glubokiy-lor.svg",
+    "go": "images/concepts/go.svg",
+    "goblincore": "images/concepts/goblincore.svg",
+    "gosting": "images/concepts/gosting.webp",
+    "grabli": "images/concepts/grabli.svg",
+    "grinflag": "images/concepts/grinflag.svg",
+    "grannycore": "images/concepts/grannycore.svg",
+    "gatsbing": "images/concepts/gatsbing.svg",
+    "dumbphone": "images/concepts/dumbphone.svg",
+    "dead-inside": "images/concepts/dead-inside.svg",
+    "delulu": "images/concepts/delulu.svg",
+    "demure": "images/concepts/demure.svg",
+    "dialup": "images/concepts/dialup.svg",
+    "dnokly": "images/concepts/dnokly.svg",
+    "dofaminovy": "images/concepts/dofaminovy.svg",
+    "drabble": "images/concepts/drabble.svg",
+    "dratuti": "images/concepts/dratuti.svg",
+    "dropnut-lor": "images/concepts/dropnut-lor.svg",
+    "ezdit-po-usham": "images/concepts/ezdit-po-usham.svg",
+    "zalutat": "images/concepts/zalutat.svg",
+    "zumer": "images/concepts/zumer.svg",
+    "igrok": "images/concepts/igrok.svg",
+    "izi": "images/concepts/izi.svg",
+    "iishka": "images/concepts/iishka.svg",
+    "imba": "images/concepts/imba.svg",
+    "imho": "images/concepts/imho.svg",
+    "investitsiya-v-lor": "images/concepts/investitsiya-v-lor.svg",
+    "italian-brainrot": "images/concepts/italian-brainrot.svg",
+    "coverdance": "images/concepts/coverdance.svg",
+    "kamchatka": "images/concepts/kamchatka.svg",
+    "canon": "images/concepts/canon.svg",
+    "kapusta": "images/concepts/kapusta.svg",
+    "kpop-card": "images/concepts/kpop-card.svg",
+    "katka": "images/concepts/katka.webp",
+    "kpop": "images/concepts/kpop.webp",
+    "kidcore": "images/concepts/kidcore.svg",
+    "kinn-list": "images/concepts/kinn-list.svg",
+    "kinnit": "images/concepts/kinnit.svg",
+    "keyboard-smash": "images/concepts/keyboard-smash.svg",
+    "clanker": "images/concepts/clanker.svg",
+    "klassuha": "images/concepts/klassuha.svg",
+    "clean-girl": "images/concepts/clean-girl.svg",
+    "cleantok": "images/concepts/cleantok.svg",
+    "komfortik": "images/concepts/komfortik.svg",
+    "cottagecore": "images/concepts/cottagecore.svg",
+    "crush": "images/concepts/crush.webp",
+    "cringe": "images/concepts/cringe.svg",
+    "creepy": "images/concepts/creepy.svg",
+    "crossover": "images/concepts/crossover.svg",
+    "kun": "images/concepts/kun.svg",
+    "catfishing": "images/concepts/catfishing.svg",
+    "lightstick": "images/concepts/lightstick.svg",
+    "larpit": "images/concepts/larpit.svg",
+    "flip-phone-summer": "images/concepts/flip-phone-summer.svg",
+    "letsplay": "images/concepts/letsplay.svg",
+    "limb": "images/concepts/limb.svg",
+    "lirili-larila": "images/concepts/lirili-larila.svg",
+    "lol": "images/concepts/lol.svg",
+    "lor": "images/concepts/lor.svg",
+    "looksmaxxing": "images/concepts/looksmaxxing.webp",
+    "lytdybr": "images/concepts/lytdybr.svg",
+    "mb": "images/concepts/mb.svg",
+    "maknae": "images/concepts/maknae.svg",
+    "maxxing": "images/concepts/maxxing.svg",
+    "sidequest-maxxing": "images/concepts/sidequest-maxxing.svg",
+    "manifest": "images/concepts/manifest.svg",
+    "mahach": "images/concepts/mahach.svg",
+    "merch": "images/concepts/merch.svg",
+    "mid": "images/concepts/mid.svg",
+    "micro-retirement": "images/concepts/micro-retirement.svg",
+    "millennial-pause": "images/concepts/millennial-pause.svg",
+    "minus-vibe": "images/concepts/minus-vibe.svg",
+    "mogging": "images/concepts/mogging.svg",
+    "mood": "images/concepts/mood.svg",
+    "mewing": "images/concepts/mewing.svg",
+    "nisheviy": "images/concepts/nisheviy.svg",
+    "nonna-maxxing": "images/concepts/nonna-maxxing.svg",
+    "normis": "images/concepts/normis.svg",
+    "no-cap": "images/concepts/no-cap.svg",
+    "noob": "images/concepts/noob.svg",
+    "oversharing": "images/concepts/oversharing.svg",
+    "okak": "images/concepts/okak.svg",
+    "olbanskiy": "images/concepts/olbanskiy.svg",
+    "orbiting": "images/concepts/orbiting.svg",
+    "original": "images/concepts/original.svg",
+    "oru": "images/concepts/oru.svg",
+    "ohaeshechki": "images/concepts/ohaeshechki.svg",
+    "pal": "images/concepts/pal.svg",
+    "parasocial": "images/concepts/parasocial.svg",
+    "pickme": "images/concepts/pickme.svg",
+    "plus-vibe": "images/concepts/plus-vibe.svg",
+    "side-quest": "images/concepts/side-quest.svg",
+    "pov": "images/concepts/pov.svg",
+    "pon": "images/concepts/pon.svg",
+    "postironiya": "images/concepts/postironiya.svg",
+    "touch-grass": "images/concepts/touch-grass.webp",
+    "poetcore": "images/concepts/poetcore.svg",
+    "prime": "images/concepts/prime.svg",
+    "prank": "images/concepts/prank.svg",
+    "prompt": "images/concepts/prompt.svg",
+    "proof": "images/concepts/proof.svg",
+    "pupupu": "images/concepts/pupupu.svg",
+    "redflag": "images/concepts/redflag.svg",
+    "ragebait": "images/concepts/ragebait.svg",
+    "rizz": "images/concepts/rizz.svg",
+    "roman-empire": "images/concepts/roman-empire.svg",
+    "romantasy": "images/concepts/romantasy.svg",
+    "rawdogging": "images/concepts/rawdogging.svg",
+    "rofl": "images/concepts/rofl.svg",
+    "sabzh": "images/concepts/sabzh.svg",
+    "seyshn": "images/concepts/seyshn.svg",
+    "semga": "images/concepts/semga.svg",
+    "sigma": "images/concepts/sigma.svg",
+    "sigma-face": "images/concepts/sigma-face.svg",
+    "six-seven": "images/concepts/six-seven.svg",
+    "situationship": "images/concepts/situationship.svg",
+    "skill": "images/concepts/skill.svg",
+    "skuf": "images/concepts/skuf.svg",
+    "slop": "images/concepts/slop.svg",
+    "slay": "images/concepts/slay.svg",
+    "smellmaxxing": "images/concepts/smellmaxxing.svg",
+    "solo-maxxing": "images/concepts/solo-maxxing.svg",
+    "soft-grunge": "images/concepts/soft-grunge.svg",
+    "softmaxxing": "images/concepts/softmaxxing.svg",
+    "steklo": "images/concepts/steklo.svg",
+    "tashcher": "images/concepts/tashcher.svg",
+    "brick": "images/concepts/brick.svg",
+    "dark-academia": "images/concepts/dark-academia.svg",
+    "tilt": "images/concepts/tilt.svg",
+    "topikstarter": "images/concepts/topikstarter.svg",
+    "tralalero": "images/concepts/tralalero.svg",
+    "trevozhnik": "images/concepts/trevozhnik.svg",
+    "trainee": "images/concepts/trainee.svg",
+    "bathroom-camping": "images/concepts/bathroom-camping.svg",
+    "tung-sahur": "images/concepts/tung-sahur.svg",
+    "tyan": "images/concepts/tyan.svg",
+    "upyachka": "images/concepts/upyachka.svg",
+    "fandom": "images/concepts/fandom.webp",
+    "fancam": "images/concepts/fancam.svg",
+    "fanfic": "images/concepts/fanfic.svg",
+    "fanchant": "images/concepts/fanchant.svg",
+    "fairycore": "images/concepts/fairycore.svg",
+    "facepalm": "images/concepts/facepalm.svg",
+    "friendfluence": "images/concepts/friendfluence.svg",
+    "friendflation": "images/concepts/friendflation.svg",
+    "hardmaxxing": "images/concepts/hardmaxxing.svg",
+    "hare": "images/concepts/hare.svg",
+    "digital-detox": "images/concepts/digital-detox.svg",
+    "check": "images/concepts/check.svg",
+    "cheremsha": "images/concepts/cheremsha.svg",
+    "cherepa": "images/concepts/cherepa.svg",
+    "chill": "images/concepts/chill.svg",
+    "chinazes": "images/concepts/chinazes.svg",
+    "cheater": "images/concepts/cheater.svg",
+    "choppelganger": "images/concepts/choppelganger.svg",
+    "shestiznak": "images/concepts/shestiznak.svg",
+    "shipperit": "images/concepts/shipperit.svg",
+    "shneyne": "images/concepts/shneyne.svg",
+    "shuher": "images/concepts/shuher.svg",
+    "era": "images/concepts/era.svg",
+    "emoji-moon": "images/concepts/emoji-moon.svg",
+    "emoji-eyes": "images/concepts/emoji-eyes.svg",
+    "emoji-surprise": "images/concepts/emoji-surprise.svg",
+    "emoji-skull": "images/concepts/emoji-skull.svg",
+    "emoji-nails": "images/concepts/emoji-nails.svg",
+    "emoji-moai": "images/concepts/emoji-moai.svg",
+    "emoji-cry": "images/concepts/emoji-cry.svg",
+    "emoji-upside": "images/concepts/emoji-upside.svg",
+    "emoji-clown": "images/concepts/emoji-clown.svg",
+    "emoji-shy": "images/concepts/emoji-shy.svg",
+    "emoji-melting": "images/concepts/emoji-melting.svg",
+    "emoji-cap": "images/concepts/emoji-cap.svg",
+    "emoji-thumb": "images/concepts/emoji-thumb.svg",
+    "emoji-sparkles": "images/concepts/emoji-sparkles.svg",
+    "emoji-standing": "images/concepts/emoji-standing.svg",
+    "emoji-rose": "images/concepts/emoji-rose.svg",
+    "emoji-chair": "images/concepts/emoji-chair.svg",
+    "emoji-flag": "images/concepts/emoji-flag.svg",
+    "emoji-pleading": "images/concepts/emoji-pleading.svg",
+    "emoji-heart": "images/concepts/emoji-heart.svg",
+    "book-retreat": "images/concepts/book-retreat.webp",
+    "anxiety-bag": "images/concepts/anxiety-bag.svg",
+    "healing-fiction": "images/concepts/healing-fiction.svg",
+    "new-2016": "images/concepts/new-2016.svg",
+    "swag": "images/concepts/swag.svg",
+    "young-forty": "images/concepts/young-forty.svg",
+    "core": "images/concepts/core.svg",
+    "balletcore": "images/concepts/balletcore.svg",
+    "bikercore": "images/concepts/bikercore.svg",
+    "barbiecore": "images/concepts/barbiecore.svg"
   },
   "editorial": {
     "cleantok": {
@@ -364,6 +579,2653 @@
       "credit": "Коллаж с фото: Roman Samborskyi | Shutterstock | Fotodom",
       "articleUrl": "https://n-e-n.ru/luksmaksing-praym-i-investicii-v-lor-novyy-urok-podrostkovogo-yazyka/",
       "originalUrl": "https://n-e-n.ru/images/2026-12-01/6b0e54e60506c_1460x1095.jpg"
+    }
+  },
+  "individualArtwork": [
+    {
+      "slug": "au",
+      "path": "images/concepts/au.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "book",
+        "planet",
+        "portal"
+      ],
+      "sha256": "4da2ff4f662030946d378d8bd718d2d9d11f693ad95e556b50708b1627b84031"
+    },
+    {
+      "slug": "fomo",
+      "path": "images/concepts/fomo.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "person",
+        "phone",
+        "clock"
+      ],
+      "sha256": "cd88b49cfd82365088d8235725e49efa9896ded08f51507615ae91ffe704b5b4"
+    },
+    {
+      "slug": "npc",
+      "path": "images/concepts/npc.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "person",
+        "diamond",
+        "game"
+      ],
+      "sha256": "4a36121edc3e30b5f333de059f61c54e24ada8e946c1f58bd51401908c615f4d"
+    },
+    {
+      "slug": "ooc",
+      "path": "images/concepts/ooc.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "book",
+        "mask",
+        "turn"
+      ],
+      "sha256": "fb525c3395b5a6e391d09eff91e31a58ef9fb0eb0d9f5299c4689b5dd55b8d7b"
+    },
+    {
+      "slug": "romo",
+      "path": "images/concepts/romo.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "chair",
+        "house",
+        "moon"
+      ],
+      "sha256": "8099049642a0dfd9f40cab4de75fe84efcb82f9c478bb5acea43b085e6c5cf2b"
+    },
+    {
+      "slug": "siuuu",
+      "path": "images/concepts/siuuu.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "jump",
+        "ball",
+        "spark"
+      ],
+      "sha256": "511c762c86ecfb51403d7f81a5d4a6ca90a76cacd28c47af8ba8f5254c32f2e7"
+    },
+    {
+      "slug": "agritsya",
+      "path": "images/concepts/agritsya.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "angry",
+        "lightning",
+        "chat"
+      ],
+      "sha256": "25c4c235e9bb45ca7a925b2d7ad0c7705cfa9647e842eb1337590ca6ea16cce7"
+    },
+    {
+      "slug": "idol",
+      "path": "images/concepts/idol.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "person",
+        "mic",
+        "star"
+      ],
+      "sha256": "922fa63432e9a7e880d5279a5dc374aeaaa474c69921c8fa7552f1e718640444"
+    },
+    {
+      "slug": "altushka",
+      "path": "images/concepts/altushka.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "boot",
+        "heart",
+        "headphones"
+      ],
+      "sha256": "8dd4abcf027be7fccf468bbaee84aa85feda9e4caf8900f818c643bd3969c6f6"
+    },
+    {
+      "slug": "analog-bag",
+      "path": "images/concepts/analog-bag.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "bag",
+        "book",
+        "camera"
+      ],
+      "sha256": "3f801e7b7e85da8638b406bedf4f96fac3c631a00108c799a9e049d91974d554"
+    },
+    {
+      "slug": "unboxing",
+      "path": "images/concepts/unboxing.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "box",
+        "hand",
+        "spark"
+      ],
+      "sha256": "394d4f4782e0537847b12ee815e086f013cfa939b046d8b538d15719ef5779c8"
+    },
+    {
+      "slug": "anemoia",
+      "path": "images/concepts/anemoia.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "camera",
+        "clock",
+        "cloud"
+      ],
+      "sha256": "6960b035da6170cdc97f83d2a37325afe21680c8b89041066c0c51c99efe214e"
+    },
+    {
+      "slug": "unc",
+      "path": "images/concepts/unc.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "person",
+        "cap",
+        "clock"
+      ],
+      "sha256": "547f71ceb05feebc24cb8966e45607b71cd230258c8deee73533800516e529bd"
+    },
+    {
+      "slug": "askat",
+      "path": "images/concepts/askat.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "chat",
+        "question",
+        "phone"
+      ],
+      "sha256": "334f2e0cfce6aad54bbf27652bb39292148b208f31829dde71f8ec7d8c397e94"
+    },
+    {
+      "slug": "aura",
+      "path": "images/concepts/aura.webp",
+      "origin": "supplied-drawing",
+      "motifs": [
+        "flame"
+      ],
+      "sha256": "579c0b4ca3d93f58f569a3a3f927fba2ffa0383fa76865810217bba2ce765360"
+    },
+    {
+      "slug": "aura-battle",
+      "path": "images/concepts/aura-battle.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "person",
+        "person",
+        "lightning"
+      ],
+      "sha256": "6993e34c5c2a158b3c0c796139871ad0c926ff87a8ab0eb72cc4f2134c6c6448"
+    },
+    {
+      "slug": "aura-farming",
+      "path": "images/concepts/aura-farming.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "person",
+        "sun",
+        "seed"
+      ],
+      "sha256": "3067b46d64d6190cf44316527aa26be8790ef93544e60cc26e3ce62cbebd1b2a"
+    },
+    {
+      "slug": "auramaxxing",
+      "path": "images/concepts/auramaxxing.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "person",
+        "spark",
+        "arrow"
+      ],
+      "sha256": "94297486ebc22bc27e2aa79ed2d50ade54a1b8ea8cc9b6d362fb2e6b75955e8b"
+    },
+    {
+      "slug": "aerogrilniy",
+      "path": "images/concepts/aerogrilniy.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "oven",
+        "heart",
+        "cloud"
+      ],
+      "sha256": "294690ee5f106ef159c27b41b3298b12039c3a3598409d19a296ed71dea5c035"
+    },
+    {
+      "slug": "baza",
+      "path": "images/concepts/baza.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "blocks",
+        "check",
+        "chat"
+      ],
+      "sha256": "18fa97b7354c7ea42621e25afaa41a89a249a7eef960d5fb7d19b3d3057002ff"
+    },
+    {
+      "slug": "baitit",
+      "path": "images/concepts/baitit.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "hook",
+        "chat",
+        "eye"
+      ],
+      "sha256": "23fbe80dce716ae10975830053da811b5d5e273740908749bddef1efb5343c9a"
+    },
+    {
+      "slug": "ballerina-cappuccina",
+      "path": "images/concepts/ballerina-cappuccina.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "cup",
+        "tutu",
+        "shoe"
+      ],
+      "sha256": "c62ca8de186f15083462c6197934a4ad11eb5913995439a251c0addf382f247e"
+    },
+    {
+      "slug": "bamp",
+      "path": "images/concepts/bamp.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "chat",
+        "arrow",
+        "hand"
+      ],
+      "sha256": "7c937f09e386927320e0260fb6118cd55a8c2fe447013eb057e0ce6bc38d826f"
+    },
+    {
+      "slug": "ban",
+      "path": "images/concepts/ban.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "door",
+        "stop",
+        "phone"
+      ],
+      "sha256": "215afd27ff07392347a4a0e8a55ab40916b38d2e3f45d23637a7b2bf37fb53a7"
+    },
+    {
+      "slug": "batthert",
+      "path": "images/concepts/batthert.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "chair",
+        "flame",
+        "angry"
+      ],
+      "sha256": "ce2d86ccee679a1430b39daf3b7d5de9d5d5550b9e6f186982de605df69c7de6"
+    },
+    {
+      "slug": "bed-rotting",
+      "path": "images/concepts/bed-rotting.webp",
+      "origin": "supplied-drawing",
+      "motifs": [
+        "sleep"
+      ],
+      "sha256": "6d5d83b24616d45fee3f896ec273b6635c87feda7684f448769f7055419adb06"
+    },
+    {
+      "slug": "besti",
+      "path": "images/concepts/besti.webp",
+      "origin": "supplied-drawing",
+      "motifs": [
+        "friends"
+      ],
+      "sha256": "0832789de20393f23138f70bfa1186676256393459d429a6ecd8d0a351139032"
+    },
+    {
+      "slug": "beta-reader",
+      "path": "images/concepts/beta-reader.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "book",
+        "pencil",
+        "eye"
+      ],
+      "sha256": "93069e03c8393b7f9bc8e70bb49987055366fd05949d0fa5e8399cae9bc95a41"
+    },
+    {
+      "slug": "bias",
+      "path": "images/concepts/bias.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "portraits",
+        "heart",
+        "star"
+      ],
+      "sha256": "7ac3990c2248d6adfa4e1e3989bf5d817a65aafae16a7b5d398f2396de58b72b"
+    },
+    {
+      "slug": "bombardiro",
+      "path": "images/concepts/bombardiro.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "croc",
+        "plane",
+        "cloud"
+      ],
+      "sha256": "558d0faee1b12b4ac3d3f4f80c3a68841efa40e911939fd9d0d17637f5bdb4c6"
+    },
+    {
+      "slug": "brdysh",
+      "path": "images/concepts/brdysh.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "burst",
+        "drum",
+        "lightning"
+      ],
+      "sha256": "86199fe2ec1d53bd5c36001f935a42bdefa40883aa4439277397405f8e747eb2"
+    },
+    {
+      "slug": "brainrot",
+      "path": "images/concepts/brainrot.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "brain",
+        "phone",
+        "spiral"
+      ],
+      "sha256": "1ed554dcfea9e1c43d29f1b72e7bd1b53db6b416a2156d97e43939f88a0e51be"
+    },
+    {
+      "slug": "bro",
+      "path": "images/concepts/bro.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "fist",
+        "fist",
+        "heart"
+      ],
+      "sha256": "0ea21dd1301f24b7d550f9f69aada0c54a19d229abe2526a288a925191e06c6a"
+    },
+    {
+      "slug": "backburner",
+      "path": "images/concepts/backburner.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "stove",
+        "heart",
+        "clock"
+      ],
+      "sha256": "0b45a4ce9e63db5f252e1e95cccfe11781681e61316de116c671790ebcb6fdb9"
+    },
+    {
+      "slug": "vibe",
+      "path": "images/concepts/vibe.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "wave",
+        "headphones",
+        "sun"
+      ],
+      "sha256": "01139bb218045b4c34b9c03ca08480a497162c73bc96fd55975fd2bfed0e3b7e"
+    },
+    {
+      "slug": "vibecoding",
+      "path": "images/concepts/vibecoding.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "laptop",
+        "music",
+        "spark"
+      ],
+      "sha256": "be5844b6842404d732908a3788e37745cc5b27f05a1681835efeba06842940e8"
+    },
+    {
+      "slug": "viper",
+      "path": "images/concepts/viper.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "vape",
+        "cloud",
+        "skull"
+      ],
+      "sha256": "c883f222b26faaa959ff474fd4068c6f647c2c28b2903a8b3cbcda1103587e3a"
+    },
+    {
+      "slug": "vanilno",
+      "path": "images/concepts/vanilno.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "flower",
+        "cup",
+        "heart"
+      ],
+      "sha256": "699c2938951a584cda0f0395ad8f42cad789e0dca5262dea4ac5d78366dbb2ed"
+    },
+    {
+      "slug": "vaporwave",
+      "path": "images/concepts/vaporwave.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "bust",
+        "laptop",
+        "palm"
+      ],
+      "sha256": "23621d86d84172ab2eca9bc6bea6bd5f9b29329821e3ac5992e6887ceaa09a47"
+    },
+    {
+      "slug": "vinishko-tyan",
+      "path": "images/concepts/vinishko-tyan.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "glasses",
+        "book",
+        "wine"
+      ],
+      "sha256": "65ae6463fe45dfa7b8ca956abdbc8d6d37b669f096c4e497c2675a0cb819463a"
+    },
+    {
+      "slug": "vozdukhan",
+      "path": "images/concepts/vozdukhan.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "balloon",
+        "chat",
+        "hole"
+      ],
+      "sha256": "b6201f509c7e6f86c3fa5ef225f6f77703fb578cb6a4c066729500389d4a27da"
+    },
+    {
+      "slug": "vpisat",
+      "path": "images/concepts/vpisat.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "house",
+        "key",
+        "person"
+      ],
+      "sha256": "ff9a9ada7a446572d5ed822eb1023856c4507f326944d72d3e43238366ecf0a5"
+    },
+    {
+      "slug": "generit",
+      "path": "images/concepts/generit.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "wand",
+        "laptop",
+        "star"
+      ],
+      "sha256": "a10b565ab4d983a375c0d3632cd7e3d3b5c3f3366def96c7be13d032f5eb602a"
+    },
+    {
+      "slug": "geek",
+      "path": "images/concepts/geek.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "glasses",
+        "game",
+        "planet"
+      ],
+      "sha256": "e67aab240a18d6f6052322161177998ef16e93118817a7774ab4911f77dc7dba"
+    },
+    {
+      "slug": "glow-up",
+      "path": "images/concepts/glow-up.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "mirror",
+        "butterfly",
+        "spark"
+      ],
+      "sha256": "5ab8842f7d8f13284e77f96d36eaa0f0e27e00f9368402df8f1c1d88529cd1d5"
+    },
+    {
+      "slug": "glubokiy-lor",
+      "path": "images/concepts/glubokiy-lor.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "scroll",
+        "roots",
+        "book"
+      ],
+      "sha256": "b8d2cb99747b2f16d0fba3f6aae3a6ca26b32b932babd0ec9c6efa00f041cfb6"
+    },
+    {
+      "slug": "go",
+      "path": "images/concepts/go.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "shoe",
+        "arrow",
+        "person"
+      ],
+      "sha256": "874a74d76df3bd67cda486bb642aad2530c376f5c3fd21892ddf986ca6d9e880"
+    },
+    {
+      "slug": "goblincore",
+      "path": "images/concepts/goblincore.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "mushroom",
+        "frog",
+        "stone"
+      ],
+      "sha256": "6dc10b05adee56d8414f29a02bbdf535950c11685665702f635f2d38eec22b7c"
+    },
+    {
+      "slug": "gosting",
+      "path": "images/concepts/gosting.webp",
+      "origin": "supplied-drawing",
+      "motifs": [
+        "ghost"
+      ],
+      "sha256": "3b49ee7ba65154349f1c499866ee2f328a4965606a42b9f7e9daedef906b8ece"
+    },
+    {
+      "slug": "grabli",
+      "path": "images/concepts/grabli.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "hand",
+        "hand",
+        "leaf"
+      ],
+      "sha256": "b9ab3b33a66ce7295c803e23fc0c1a56fec4a6b76b147b6e4e52738532f0adea"
+    },
+    {
+      "slug": "grinflag",
+      "path": "images/concepts/grinflag.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "flag",
+        "check",
+        "heart"
+      ],
+      "sha256": "a12aa3f01f06230862d9eb86ea0875ad3e2cbbacd57d38d098ed70a25d36fc1c"
+    },
+    {
+      "slug": "grannycore",
+      "path": "images/concepts/grannycore.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "yarn",
+        "chair",
+        "cup"
+      ],
+      "sha256": "75c2d10a56abbf78d680b2040eea6ee343ab4af8f44808d18034cc4d4e6672d1"
+    },
+    {
+      "slug": "gatsbing",
+      "path": "images/concepts/gatsbing.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "phone",
+        "heart",
+        "eye"
+      ],
+      "sha256": "3ee53b78ce3a245b0d152779e2641501778b21c7887bc3c01603d6314d8b009a"
+    },
+    {
+      "slug": "dumbphone",
+      "path": "images/concepts/dumbphone.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "keyphone",
+        "leaf",
+        "clock"
+      ],
+      "sha256": "aa0574e2a5b051ac4fd4e3016b8e5853ec83d0231e0ddc51442a57a7c09255b8"
+    },
+    {
+      "slug": "dead-inside",
+      "path": "images/concepts/dead-inside.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "heart",
+        "ice",
+        "person"
+      ],
+      "sha256": "71e69d6d40a5d90328b45da806a7f6e5a0f4b293f6b81724280359ea55e78f58"
+    },
+    {
+      "slug": "delulu",
+      "path": "images/concepts/delulu.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "cloud",
+        "castle",
+        "heart"
+      ],
+      "sha256": "f42ae7ced91931be31f3a56e0a1426bb4954d2799e8eb77d7c3a41a99cda4370"
+    },
+    {
+      "slug": "demure",
+      "path": "images/concepts/demure.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "person",
+        "flower",
+        "fan"
+      ],
+      "sha256": "7e2c0a9c5011d38e408d504d450d5fe121e11c4dfa3731b2eca48f8b9768cda6"
+    },
+    {
+      "slug": "dialup",
+      "path": "images/concepts/dialup.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "keyphone",
+        "wire",
+        "laptop"
+      ],
+      "sha256": "dbe87efb7317e9458cb2ce448212c550d0aed5dd0f8d27268678cca189f6ef37"
+    },
+    {
+      "slug": "dnokly",
+      "path": "images/concepts/dnokly.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "shoe",
+        "shoe",
+        "hole"
+      ],
+      "sha256": "a7115f0c93ef67b250ab8f460d8e18e63db1fc2ca11dd8edf8399250871d0691"
+    },
+    {
+      "slug": "dofaminovy",
+      "path": "images/concepts/dofaminovy.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "shirt",
+        "sun",
+        "confetti"
+      ],
+      "sha256": "a1a3273612f66f5e4db21c30b79ae7e67559ecb97ffbfcc2acd8939a11a5cd2a"
+    },
+    {
+      "slug": "drabble",
+      "path": "images/concepts/drabble.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "paper",
+        "pencil",
+        "feather"
+      ],
+      "sha256": "3ebf0973c98b396c7c83f9b74ef20c4c0a4d9610b7d3ebb2a06f9ab032ce323c"
+    },
+    {
+      "slug": "dratuti",
+      "path": "images/concepts/dratuti.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "door",
+        "hand",
+        "smile"
+      ],
+      "sha256": "d05f6a95a7cf51d70a297c4decd45d5acbe6ecf59e861c1c9a27b74a88250ccf"
+    },
+    {
+      "slug": "dropnut-lor",
+      "path": "images/concepts/dropnut-lor.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "book",
+        "chat",
+        "arrow"
+      ],
+      "sha256": "ca9facfbacbb855bc9b9721c944b065f761ac8d5c6362e352c8bbc3f26758604"
+    },
+    {
+      "slug": "ezdit-po-usham",
+      "path": "images/concepts/ezdit-po-usham.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "ear",
+        "wheel",
+        "chat"
+      ],
+      "sha256": "510339f43240acbac4f1fda8567e4fa2e2d0bbb8a2fa267e9655298382357495"
+    },
+    {
+      "slug": "zalutat",
+      "path": "images/concepts/zalutat.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "chest",
+        "gem",
+        "hand"
+      ],
+      "sha256": "c936b194e67625a7079364f7f8b521c634468784a7e291299a16418d49f88b90"
+    },
+    {
+      "slug": "zumer",
+      "path": "images/concepts/zumer.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "phone",
+        "headphones",
+        "cap"
+      ],
+      "sha256": "60e01e811b1e8693cb2beca614d3eba225df2e357fbd01856b58f0a8fad5fdcb"
+    },
+    {
+      "slug": "igrok",
+      "path": "images/concepts/igrok.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "game",
+        "person",
+        "diamond"
+      ],
+      "sha256": "dc7a5cae99655e748e906ffd4b37f1ced5e61290d9aef3ec9f4f906797e80710"
+    },
+    {
+      "slug": "izi",
+      "path": "images/concepts/izi.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "feather",
+        "check",
+        "game"
+      ],
+      "sha256": "d9945815aa447be6d4baa7e316553e757d19e72e35d178b7b7c13367e7467b24"
+    },
+    {
+      "slug": "iishka",
+      "path": "images/concepts/iishka.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "robot",
+        "chat",
+        "spark"
+      ],
+      "sha256": "bb59326afc3a12dd406841a18016485d9a8f7e767be89b9fe573c1aee8110ca9"
+    },
+    {
+      "slug": "imba",
+      "path": "images/concepts/imba.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "sword",
+        "crown",
+        "game"
+      ],
+      "sha256": "cdbc9e9afeb66e4024b93c7e3e0dfaebe048c07a98c2043fe30d3875929fbcc2"
+    },
+    {
+      "slug": "imho",
+      "path": "images/concepts/imho.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "chat",
+        "person",
+        "feather"
+      ],
+      "sha256": "27f46a1baaca9e30bf3f4d7b1dff75220b131b94bc4272fe9207d2b99ffeaaf3"
+    },
+    {
+      "slug": "investitsiya-v-lor",
+      "path": "images/concepts/investitsiya-v-lor.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "book",
+        "coin",
+        "compass"
+      ],
+      "sha256": "6f22972de7bcc93b00eba7201de29a100528b29bc67675c697b733704ad39ffb"
+    },
+    {
+      "slug": "italian-brainrot",
+      "path": "images/concepts/italian-brainrot.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "boot",
+        "brain",
+        "spiral"
+      ],
+      "sha256": "aee52477cca086de22a15a731f32f30089962894f9c2c043cbe51377371e5ab2"
+    },
+    {
+      "slug": "coverdance",
+      "path": "images/concepts/coverdance.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "jump",
+        "mirror",
+        "music"
+      ],
+      "sha256": "f43aaf3d6365f6987052678b74f15b438d59cdbc351d3e9dd8ea9291dd52a237"
+    },
+    {
+      "slug": "kamchatka",
+      "path": "images/concepts/kamchatka.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "desk",
+        "chair",
+        "mountain"
+      ],
+      "sha256": "b30061deb25fd2ec9eba88ee2a6301455fb1ccfc2080146ea0bc70ee2a03ad04"
+    },
+    {
+      "slug": "canon",
+      "path": "images/concepts/canon.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "book",
+        "seal",
+        "check"
+      ],
+      "sha256": "cd4a5e13b0873fdb9e7c62d369fe953f70de03941f059cd18bfa7c79c1b53b2b"
+    },
+    {
+      "slug": "kapusta",
+      "path": "images/concepts/kapusta.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "cabbage",
+        "coin",
+        "wallet"
+      ],
+      "sha256": "ae396eef37527dcdddc520e5cb9d92717a6c0786a22dbea56f90e9034c1c90ef"
+    },
+    {
+      "slug": "kpop-card",
+      "path": "images/concepts/kpop-card.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "portrait",
+        "heart",
+        "frame"
+      ],
+      "sha256": "5d5d78e6e566477e310c52e1f0ed9992fdf6970e85d528fafd69f6ecfc89d32f"
+    },
+    {
+      "slug": "katka",
+      "path": "images/concepts/katka.webp",
+      "origin": "supplied-drawing",
+      "motifs": [
+        "gamepad"
+      ],
+      "sha256": "c7a8a921b19982b77d37af6a981847206b83c40cc844cf28aa2836b3fbf30ffa"
+    },
+    {
+      "slug": "kpop",
+      "path": "images/concepts/kpop.webp",
+      "origin": "supplied-drawing",
+      "motifs": [
+        "headphones"
+      ],
+      "sha256": "cab6e10808f37431f32349e0e979e041ba2b4f1563edd1167449355cf73a5d85"
+    },
+    {
+      "slug": "kidcore",
+      "path": "images/concepts/kidcore.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "blocks",
+        "teddy",
+        "balloon"
+      ],
+      "sha256": "69c3465b4e7043b5e5ec9c5c4594f1e97f68d005ca94883ac76a236909f42729"
+    },
+    {
+      "slug": "kinn-list",
+      "path": "images/concepts/kinn-list.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "portraits",
+        "mirror",
+        "check"
+      ],
+      "sha256": "9c1bdd2e2b39874bf4b5245a18aef62b959d2da152cdffd160576c634aeaff72"
+    },
+    {
+      "slug": "kinnit",
+      "path": "images/concepts/kinnit.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "portrait",
+        "mirror",
+        "person"
+      ],
+      "sha256": "c798b8153c146d86b1caea9b3bed214f7547a3864ae275e1e8fc579b3b6bcb5e"
+    },
+    {
+      "slug": "keyboard-smash",
+      "path": "images/concepts/keyboard-smash.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "keyboard",
+        "laugh",
+        "burst"
+      ],
+      "sha256": "7e58f777a872e6b1b63920996600540f132581ac16191859ec186d232da85e9f"
+    },
+    {
+      "slug": "clanker",
+      "path": "images/concepts/clanker.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "robot",
+        "bolt",
+        "gear"
+      ],
+      "sha256": "faa8316664dead8380c71cae7656439297780caa17514093d25225168ed4c76e"
+    },
+    {
+      "slug": "klassuha",
+      "path": "images/concepts/klassuha.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "person",
+        "board",
+        "book"
+      ],
+      "sha256": "2dd4fcf1d7fe6ed6de6ea075733590a40f9ce3762971b35599211d0524849fff"
+    },
+    {
+      "slug": "clean-girl",
+      "path": "images/concepts/clean-girl.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "comb",
+        "bottle",
+        "leaf"
+      ],
+      "sha256": "14c686357638335cf9366dce01287c418bb9158d9f293b9bdae26aa4eaca2f58"
+    },
+    {
+      "slug": "cleantok",
+      "path": "images/concepts/cleantok.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "broom",
+        "phone",
+        "spark"
+      ],
+      "sha256": "54f23edd93176075d14e2e15600fb5beba71a94dec2c51eef379c7f6257bf741"
+    },
+    {
+      "slug": "komfortik",
+      "path": "images/concepts/komfortik.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "blanket",
+        "heart",
+        "cup"
+      ],
+      "sha256": "1c33ddb3d8563c6aa25da4033a8f1fff18d9b8ddb4a2ec5d119e6227518dcc23"
+    },
+    {
+      "slug": "cottagecore",
+      "path": "images/concepts/cottagecore.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "house",
+        "flower",
+        "basket"
+      ],
+      "sha256": "74785daed24de810ae4f7d3e2730cf552d49a143b4999a0f25f58e75d8242f0c"
+    },
+    {
+      "slug": "crush",
+      "path": "images/concepts/crush.webp",
+      "origin": "supplied-drawing",
+      "motifs": [
+        "phone-heart"
+      ],
+      "sha256": "4e3a09671db35dd7980781e5f9f226c876d74fb248d9f0dbd3af9c42c5fe895e"
+    },
+    {
+      "slug": "cringe",
+      "path": "images/concepts/cringe.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "grimace",
+        "eye",
+        "spiral"
+      ],
+      "sha256": "79c04284fe43145192a2f6f167fe8a790b984ddf9d117292e37a1e72758b1beb"
+    },
+    {
+      "slug": "creepy",
+      "path": "images/concepts/creepy.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "door",
+        "eye",
+        "moon"
+      ],
+      "sha256": "c0b35499f3fa250e3c881bebdb750f85b6a587534a9abee7c7d8a11af87229b4"
+    },
+    {
+      "slug": "crossover",
+      "path": "images/concepts/crossover.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "book",
+        "book",
+        "bridge"
+      ],
+      "sha256": "a760f1b39c037fe4f9a747db0f57b58e7df2aca6165140102bd9005dfca07fc0"
+    },
+    {
+      "slug": "kun",
+      "path": "images/concepts/kun.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "person",
+        "flower",
+        "chat"
+      ],
+      "sha256": "ed63d1259760d73ccd683bf041876082d9b64b357cbb67d6b65622ab694d0d8f"
+    },
+    {
+      "slug": "catfishing",
+      "path": "images/concepts/catfishing.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "phone",
+        "mask",
+        "hook"
+      ],
+      "sha256": "9e03eca167a8fd4c17baddf9e9611fe9e3e68d30422485bb68592e08d0f520d8"
+    },
+    {
+      "slug": "lightstick",
+      "path": "images/concepts/lightstick.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "lightstick",
+        "star",
+        "hand"
+      ],
+      "sha256": "1335b7b6748bd627c549a3ad33e2f5bfa6baf2f59dab0e944bea8047bb826e6e"
+    },
+    {
+      "slug": "larpit",
+      "path": "images/concepts/larpit.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "mask",
+        "sword",
+        "person"
+      ],
+      "sha256": "ea618fea9d7623ad05c2a329a2468d417cf328756d35c89cf2c92dd4c2cc36d5"
+    },
+    {
+      "slug": "flip-phone-summer",
+      "path": "images/concepts/flip-phone-summer.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "flipphone",
+        "sun",
+        "shell"
+      ],
+      "sha256": "39b5a6adfea407618a684b09542a7acb955b8e2a3beb44b68d09374bda4d8557"
+    },
+    {
+      "slug": "letsplay",
+      "path": "images/concepts/letsplay.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "game",
+        "mic",
+        "screen"
+      ],
+      "sha256": "681bf2a338a5833d4ac98b251a2398bdb5134bf528e5c4956af039c5fe4a609e"
+    },
+    {
+      "slug": "limb",
+      "path": "images/concepts/limb.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "door",
+        "cloud",
+        "clock"
+      ],
+      "sha256": "ec686bf65accfe796bc7c59775f206a19efffe3a623daa53d08e23ad9955d3de"
+    },
+    {
+      "slug": "lirili-larila",
+      "path": "images/concepts/lirili-larila.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "elephant",
+        "cactus",
+        "sandal"
+      ],
+      "sha256": "d86ea7b7ca28f8d242090691dcd3ee9a03ec8c9578ff2367dbc6a9d2420adb79"
+    },
+    {
+      "slug": "lol",
+      "path": "images/concepts/lol.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "laugh",
+        "chat",
+        "spark"
+      ],
+      "sha256": "629848bd170988a94fafd63bdbb406f4a9c95c1122585c9fc1f296c48b5dcde4"
+    },
+    {
+      "slug": "lor",
+      "path": "images/concepts/lor.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "book",
+        "scroll",
+        "key"
+      ],
+      "sha256": "e944f30f829f4054b5a05582bd512f8d5a90a0f73a84224666293d670fcfe19d"
+    },
+    {
+      "slug": "looksmaxxing",
+      "path": "images/concepts/looksmaxxing.webp",
+      "origin": "supplied-drawing",
+      "motifs": [
+        "clothes"
+      ],
+      "sha256": "9066e7ee30f9017c9a58fdc7adb08cf9bdafc84c551333a68664b768334b836e"
+    },
+    {
+      "slug": "lytdybr",
+      "path": "images/concepts/lytdybr.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "notebook",
+        "cup",
+        "moon"
+      ],
+      "sha256": "10950566a9a1d2f4fc5bc58fd7e1f15ea0147be7531f09a561d8c8184349caf3"
+    },
+    {
+      "slug": "mb",
+      "path": "images/concepts/mb.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "question",
+        "cloud",
+        "chat"
+      ],
+      "sha256": "6ed6d32eb1afcf73277f0d6bfd12caf22af6ff7e6badae2d237798e7e579f80f"
+    },
+    {
+      "slug": "maknae",
+      "path": "images/concepts/maknae.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "portraits",
+        "sprout",
+        "mic"
+      ],
+      "sha256": "21853be58be41f8bdf706de24c67a01a90f78800bef6154dcdb0e59db1b43ca8"
+    },
+    {
+      "slug": "maxxing",
+      "path": "images/concepts/maxxing.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "arrow",
+        "gear",
+        "spark"
+      ],
+      "sha256": "ddc8bb16852b05bd089729581ef67126b83e3dfb13924cb8d55430f221488d97"
+    },
+    {
+      "slug": "sidequest-maxxing",
+      "path": "images/concepts/sidequest-maxxing.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "map",
+        "compass",
+        "star"
+      ],
+      "sha256": "d94220506228b3da0f06aeb404e038a6d0a080eb256b4aa1f69d6f9f45e1f9f5"
+    },
+    {
+      "slug": "manifest",
+      "path": "images/concepts/manifest.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "cloud",
+        "star",
+        "hand"
+      ],
+      "sha256": "1b8e3478c67bc3ffd3813ad2c29e215cbe7331c7bbe074e4e52799d3046a0361"
+    },
+    {
+      "slug": "mahach",
+      "path": "images/concepts/mahach.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "fist",
+        "burst",
+        "fist"
+      ],
+      "sha256": "3b8a64c9599bcdc1b6a8351266039894cc4254c75e58daa99f599ba9eadc23b7"
+    },
+    {
+      "slug": "merch",
+      "path": "images/concepts/merch.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "shirt",
+        "bag",
+        "star"
+      ],
+      "sha256": "07f865724a85379ee68666706fc2361b1eb13419eda2d9b57e3811d38305dc88"
+    },
+    {
+      "slug": "mid",
+      "path": "images/concepts/mid.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "scale",
+        "stone",
+        "feather"
+      ],
+      "sha256": "2b71aa5e0ec439eb7c79582f51a899a702e46355765d05450e1c13a2f6edaf06"
+    },
+    {
+      "slug": "micro-retirement",
+      "path": "images/concepts/micro-retirement.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "chair",
+        "briefcase",
+        "sun"
+      ],
+      "sha256": "35a1fcdfb0f2833f5bccc51bbf9526ebc34f313e8f5b1bdb483dc3a1b6d76cf8"
+    },
+    {
+      "slug": "millennial-pause",
+      "path": "images/concepts/millennial-pause.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "camera",
+        "hourglass",
+        "person"
+      ],
+      "sha256": "1967b4a41cb96325f70860555869da02bb6ac02cf978988a35a84d77cc0b5726"
+    },
+    {
+      "slug": "minus-vibe",
+      "path": "images/concepts/minus-vibe.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "cloud",
+        "rain",
+        "headphones"
+      ],
+      "sha256": "d4552be40c3d974c8dbee1251b1f9396e8c91df79031ce1fdc4c349fea69031e"
+    },
+    {
+      "slug": "mogging",
+      "path": "images/concepts/mogging.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "person",
+        "mirror",
+        "crown"
+      ],
+      "sha256": "06e8aa02c1c5580d39f79652311b486e015daa41ce5a3638e8b593225d3704ee"
+    },
+    {
+      "slug": "mood",
+      "path": "images/concepts/mood.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "face",
+        "cloud",
+        "wave"
+      ],
+      "sha256": "6db3d1cdc0a73c644c5bb508edc08dcd37a105b16739e0694d24806f60098176"
+    },
+    {
+      "slug": "mewing",
+      "path": "images/concepts/mewing.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "jaw",
+        "hand",
+        "mirror"
+      ],
+      "sha256": "c4ba630e07838d22143c211d342d98f2fb24ca4b3d222ad4924770a07eaac239"
+    },
+    {
+      "slug": "nisheviy",
+      "path": "images/concepts/nisheviy.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "key",
+        "box",
+        "gem"
+      ],
+      "sha256": "b9ce29eea821aa7d77c40eb6ea800b4e07147b7d646dedfa8f062b533ed30612"
+    },
+    {
+      "slug": "nonna-maxxing",
+      "path": "images/concepts/nonna-maxxing.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "pot",
+        "tomato",
+        "yarn"
+      ],
+      "sha256": "f5b0744360338fb0272cd9bdac26943290c4c8a346330b6dba719279bd8acfce"
+    },
+    {
+      "slug": "normis",
+      "path": "images/concepts/normis.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "shirt",
+        "cup",
+        "person"
+      ],
+      "sha256": "d0d068ad3444b46551018288c0a220f22a8f3d3c04decb0311d231cd974c30e5"
+    },
+    {
+      "slug": "no-cap",
+      "path": "images/concepts/no-cap.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "cap",
+        "stop",
+        "check"
+      ],
+      "sha256": "712c609a4390bf50cbea453e718d1042c93bf073d1cdd41b77ad002ced6d4598"
+    },
+    {
+      "slug": "noob",
+      "path": "images/concepts/noob.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "game",
+        "sprout",
+        "question"
+      ],
+      "sha256": "34cf447ff53a4262e69ec107a82aca5db420b8b0f54991af29493ab58c4ad1c3"
+    },
+    {
+      "slug": "oversharing",
+      "path": "images/concepts/oversharing.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "chat",
+        "diary",
+        "water"
+      ],
+      "sha256": "141fbafa558e69cc35e76d8774c95f910f0e9dfa95244f78fc5f804460d42ba6"
+    },
+    {
+      "slug": "okak",
+      "path": "images/concepts/okak.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "surprise",
+        "cat",
+        "hood"
+      ],
+      "sha256": "5a6ac16c97d8086e44cadc64ba0fc3aecc3d17f6a7ea0d2a289f68eb45322635"
+    },
+    {
+      "slug": "olbanskiy",
+      "path": "images/concepts/olbanskiy.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "keyboard",
+        "spiral",
+        "chat"
+      ],
+      "sha256": "e44788790d23639a007173fe792fe55c40a808aae2f9e8fbca00a08b6fe8fa60"
+    },
+    {
+      "slug": "orbiting",
+      "path": "images/concepts/orbiting.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "phone",
+        "orbit",
+        "eye"
+      ],
+      "sha256": "20c3353289b627323999baaa076dbd08fef9e63070b29c6c47fb11ec8d5d33d3"
+    },
+    {
+      "slug": "original",
+      "path": "images/concepts/original.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "book",
+        "seed",
+        "wand"
+      ],
+      "sha256": "c88ad629cb522dc14b52ece7d5cf050e61dde1cc882d6fd52bc113a00b5e8f9f"
+    },
+    {
+      "slug": "oru",
+      "path": "images/concepts/oru.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "mouth",
+        "burst",
+        "laugh"
+      ],
+      "sha256": "a1216df24c16c8d47ee59ca5c6fef4dad239dc1c90fbeabe76567f1c8e515c0a"
+    },
+    {
+      "slug": "ohaeshechki",
+      "path": "images/concepts/ohaeshechki.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "cat",
+        "hand",
+        "flower"
+      ],
+      "sha256": "318611df4847f0894a49a3e4cd2535309a2b11a339a1d3f031f3611f41135de6"
+    },
+    {
+      "slug": "pal",
+      "path": "images/concepts/pal.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "shoe",
+        "mask",
+        "tag"
+      ],
+      "sha256": "e459bc05924a5abfeb943b4b4a335b0ebfe585cc105be18e243f8ace5d347dee"
+    },
+    {
+      "slug": "parasocial",
+      "path": "images/concepts/parasocial.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "screen",
+        "heart",
+        "person"
+      ],
+      "sha256": "c8095dc3fb53ff46a87654d9d8d2bfdeaab191486853c412b9f8e25f22fed9cb"
+    },
+    {
+      "slug": "pickme",
+      "path": "images/concepts/pickme.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "hand",
+        "star",
+        "portraits"
+      ],
+      "sha256": "4da036a8c084fa7e03a550c18fed54d0d723ad4c812535c9f400d71dd9cd901e"
+    },
+    {
+      "slug": "plus-vibe",
+      "path": "images/concepts/plus-vibe.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "sun",
+        "music",
+        "heart"
+      ],
+      "sha256": "1962b40552b2d000d4321d54f761b5ffa739ce1dfa45f763761b1ebd38f5ea13"
+    },
+    {
+      "slug": "side-quest",
+      "path": "images/concepts/side-quest.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "map",
+        "turn",
+        "shoe"
+      ],
+      "sha256": "a2f76486be1a241e71a9bb2f1bbfd52f0c474f69bf5bb9a7506a732c7707c79b"
+    },
+    {
+      "slug": "pov",
+      "path": "images/concepts/pov.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "eye",
+        "frame",
+        "person"
+      ],
+      "sha256": "4ee865c8632ff157e9fae5ace52fb97eeb5eef9d31bd53e1a5692dfab3fdf460"
+    },
+    {
+      "slug": "pon",
+      "path": "images/concepts/pon.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "chat",
+        "check",
+        "lightbulb"
+      ],
+      "sha256": "668392b42b07bdd3f516f394b0be3d00fb8278efd3db7837cb52f8e04f9b0ec9"
+    },
+    {
+      "slug": "postironiya",
+      "path": "images/concepts/postironiya.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "mask",
+        "mirror",
+        "spiral"
+      ],
+      "sha256": "1b641643221ca82ed88852578d7431740649d0a7dc8fec27c33d3819963ebd0f"
+    },
+    {
+      "slug": "touch-grass",
+      "path": "images/concepts/touch-grass.webp",
+      "origin": "supplied-drawing",
+      "motifs": [
+        "plant"
+      ],
+      "sha256": "ff0a01867a2ba5da207d3971e211c2332c97b340f95872d4dfd26d52202923a6"
+    },
+    {
+      "slug": "poetcore",
+      "path": "images/concepts/poetcore.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "feather",
+        "notebook",
+        "scarf"
+      ],
+      "sha256": "4a4df0ada237fad680b5f1db813ebe47a979bdbb3bc05e56d604cbf20732d864"
+    },
+    {
+      "slug": "prime",
+      "path": "images/concepts/prime.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "mountain",
+        "sun",
+        "person"
+      ],
+      "sha256": "cca57f0d2e8b9afb8608aad1d8dae20209481fcb515bc11833c87e181d61fc13"
+    },
+    {
+      "slug": "prank",
+      "path": "images/concepts/prank.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "box",
+        "confetti",
+        "smile"
+      ],
+      "sha256": "14a0c7a4d813f1de33deddbb6111897a2ed9a2f7ec6428704488324970cd43c8"
+    },
+    {
+      "slug": "prompt",
+      "path": "images/concepts/prompt.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "paper",
+        "robot",
+        "pencil"
+      ],
+      "sha256": "03cc958af5f6752559cd2b4d50de2f0c17b93b71fa13b0b3adf4d0fbef58a493"
+    },
+    {
+      "slug": "proof",
+      "path": "images/concepts/proof.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "magnifier",
+        "paper",
+        "check"
+      ],
+      "sha256": "caf231115155cf9c582a36085c269f621883c6748e95267248a28db1b4fa9b1b"
+    },
+    {
+      "slug": "pupupu",
+      "path": "images/concepts/pupupu.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "sigh",
+        "cup",
+        "rain"
+      ],
+      "sha256": "a22cb99c596de7811d6773a25df36cf88e9b02a59809b35f8a9f92359e3abbda"
+    },
+    {
+      "slug": "redflag",
+      "path": "images/concepts/redflag.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "redflag",
+        "heart",
+        "warning"
+      ],
+      "sha256": "852331f6fc1c785df8115147e1a32a93121eb7de3a8f591e4a76a53aa0cb137b"
+    },
+    {
+      "slug": "ragebait",
+      "path": "images/concepts/ragebait.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "hook",
+        "angry",
+        "flame"
+      ],
+      "sha256": "b5bdc0442992a6ea2a35800e7e5f702659caaec782232755e653888f79c0703d"
+    },
+    {
+      "slug": "rizz",
+      "path": "images/concepts/rizz.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "person",
+        "heart",
+        "flower"
+      ],
+      "sha256": "4bb4a8646cf1567b7622a2d6c4265c1c439845c7ef7921a640bea541792c20f3"
+    },
+    {
+      "slug": "roman-empire",
+      "path": "images/concepts/roman-empire.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "column",
+        "helmet",
+        "brain"
+      ],
+      "sha256": "5050b1562c1a9e1536b463cc4ebf527aad45ba988e362952fd053108a051c20b"
+    },
+    {
+      "slug": "romantasy",
+      "path": "images/concepts/romantasy.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "book",
+        "dragon",
+        "heart"
+      ],
+      "sha256": "247583ea27aacb78aa37bc0aa7370a7ecec1a9627d4bc71dec5469adddd85340"
+    },
+    {
+      "slug": "rawdogging",
+      "path": "images/concepts/rawdogging.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "train",
+        "eye",
+        "cloud"
+      ],
+      "sha256": "6092976bea492abb31f18b0ec9c8dce82b6a8c5a3a1212727a206d36f92eea97"
+    },
+    {
+      "slug": "rofl",
+      "path": "images/concepts/rofl.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "laugh",
+        "wheel",
+        "chat"
+      ],
+      "sha256": "0a2963615ea3b5ad926ead581b829e070fa0002d3ec9a9bb4e73951de337b1fe"
+    },
+    {
+      "slug": "sabzh",
+      "path": "images/concepts/sabzh.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "chat",
+        "paper",
+        "pin"
+      ],
+      "sha256": "a41e70f399db5b4013a60f64832c20e7743d92a3daf158521b6eb58d792839b3"
+    },
+    {
+      "slug": "seyshn",
+      "path": "images/concepts/seyshn.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "guitar",
+        "mic",
+        "moon"
+      ],
+      "sha256": "8d55dc82d9395ef715fa187ccf26c3cf67c6458d613582dcc1f8545a44ac9cde"
+    },
+    {
+      "slug": "semga",
+      "path": "images/concepts/semga.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "fish",
+        "game",
+        "star"
+      ],
+      "sha256": "4ab87b6bcf6bd156d3e3193282cdcc4afed255cecf8cced7d98037881a054387"
+    },
+    {
+      "slug": "sigma",
+      "path": "images/concepts/sigma.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "wolf",
+        "moon",
+        "person"
+      ],
+      "sha256": "27ed18059014d5ba86791ac7806eb45fef87c98c2c65ffb6e9f82678b7471774"
+    },
+    {
+      "slug": "sigma-face",
+      "path": "images/concepts/sigma-face.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "jaw",
+        "eyebrow",
+        "mirror"
+      ],
+      "sha256": "ad8d03ef8700bc0499cab79978a8abbc03169ef6e3455265508e0446dcb6e8af"
+    },
+    {
+      "slug": "six-seven",
+      "path": "images/concepts/six-seven.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "hand",
+        "hand",
+        "wave"
+      ],
+      "sha256": "6604ef100b1afe69491eb58614bef39b8df9a8ff6b9558d81355f3d9a945a797"
+    },
+    {
+      "slug": "situationship",
+      "path": "images/concepts/situationship.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "heart",
+        "knot",
+        "question"
+      ],
+      "sha256": "faa4e8f934aa16795eb9eac51f408f3df9787258c40a2a3d92d9b32a83b59a22"
+    },
+    {
+      "slug": "skill",
+      "path": "images/concepts/skill.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "target",
+        "tool",
+        "star"
+      ],
+      "sha256": "ab2da60218931cda13441d1c0c59c4d56f778147fc8a64f3974a31ce8c2115ff"
+    },
+    {
+      "slug": "skuf",
+      "path": "images/concepts/skuf.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "chair",
+        "belly",
+        "mug"
+      ],
+      "sha256": "6cddfa3b27322e2564fdea8fcf860a3c69251ad73849b3f1a34cfb6ffa33a22b"
+    },
+    {
+      "slug": "slop",
+      "path": "images/concepts/slop.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "robot",
+        "bucket",
+        "paper"
+      ],
+      "sha256": "d23c9eb48e3fbaf42d4b4147ad4e97b91e494ce36b77e2fca5a231cb2a13f163"
+    },
+    {
+      "slug": "slay",
+      "path": "images/concepts/slay.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "crown",
+        "shoe",
+        "spark"
+      ],
+      "sha256": "3e64dbf4f67a90bde752493ccbbd7ca0b7235b7e9b9a3c6d2f0d854325282210"
+    },
+    {
+      "slug": "smellmaxxing",
+      "path": "images/concepts/smellmaxxing.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "perfume",
+        "flower",
+        "wave"
+      ],
+      "sha256": "443ed579f63456a8f301c24f9452db7288a3a2ca6fddaf290f90719ad60f3871"
+    },
+    {
+      "slug": "solo-maxxing",
+      "path": "images/concepts/solo-maxxing.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "chair",
+        "book",
+        "person"
+      ],
+      "sha256": "d7a4784505f7c2edc6807c4fc95490f62edc51843b83c1bf450c30c0342ed2bf"
+    },
+    {
+      "slug": "soft-grunge",
+      "path": "images/concepts/soft-grunge.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "boot",
+        "shirt",
+        "flower"
+      ],
+      "sha256": "6da3ef479d079e626d7cfe4bd8476a30fcb19b7d991bdce5cc99b9ce5489ca1e"
+    },
+    {
+      "slug": "softmaxxing",
+      "path": "images/concepts/softmaxxing.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "mirror",
+        "comb",
+        "bottle"
+      ],
+      "sha256": "7d8aff8d15e8a8b0d4e107c360cde7de2f0c3f7613f59a810e4220da8151dccc"
+    },
+    {
+      "slug": "steklo",
+      "path": "images/concepts/steklo.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "glass",
+        "heart",
+        "rain"
+      ],
+      "sha256": "f4bcda7803f7de9fd60603605d35dd00503266c65a557944c649958c743a607b"
+    },
+    {
+      "slug": "tashcher",
+      "path": "images/concepts/tashcher.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "person",
+        "weight",
+        "game"
+      ],
+      "sha256": "0ada017ce55136b4b056af48366826d4a743cf407bd039be1d9cfcd07daa5803"
+    },
+    {
+      "slug": "brick",
+      "path": "images/concepts/brick.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "phone",
+        "brick",
+        "lock"
+      ],
+      "sha256": "c703fb8126a41d5d37db3033029da06c4ed56876cdf2c8d91d18fe0ebffb651d"
+    },
+    {
+      "slug": "dark-academia",
+      "path": "images/concepts/dark-academia.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "book",
+        "candle",
+        "column"
+      ],
+      "sha256": "6b7c4f0fa741fb4d97f7598f04ca33447d50497db2cb2300084f82ff43a4fd58"
+    },
+    {
+      "slug": "tilt",
+      "path": "images/concepts/tilt.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "game",
+        "angry",
+        "spiral"
+      ],
+      "sha256": "6b7dcfaf1b53ce9e9acbe338989c8646c002a9151f979eea6942da5873ed699e"
+    },
+    {
+      "slug": "topikstarter",
+      "path": "images/concepts/topikstarter.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "chat",
+        "seed",
+        "flag"
+      ],
+      "sha256": "338a94cbae9da05ddce873ed91733c9ce8e262ba018c65d39f39aa774a67301e"
+    },
+    {
+      "slug": "tralalero",
+      "path": "images/concepts/tralalero.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "shark",
+        "shoe",
+        "wave"
+      ],
+      "sha256": "dc899b3e6551237f38c8fae7df3900392c4f4dc3ac28c62cc71ee5186384f165"
+    },
+    {
+      "slug": "trevozhnik",
+      "path": "images/concepts/trevozhnik.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "brain",
+        "knot",
+        "rain"
+      ],
+      "sha256": "bd43d5998d2838e696ac1f068b8929f6c248e62e2e87e2eb9ed383cc82edc7af"
+    },
+    {
+      "slug": "trainee",
+      "path": "images/concepts/trainee.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "mirror",
+        "mic",
+        "shoe"
+      ],
+      "sha256": "a9281f64bcd5d50dbdd78e44dde084ccb76d3fd18a3e85f5db97c37f08c7e50b"
+    },
+    {
+      "slug": "bathroom-camping",
+      "path": "images/concepts/bathroom-camping.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "toilet",
+        "phone",
+        "door"
+      ],
+      "sha256": "44726d0b5783fa0c981219b94c23ee95e5f0e708d19205389ccde837ee58eceb"
+    },
+    {
+      "slug": "tung-sahur",
+      "path": "images/concepts/tung-sahur.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "log",
+        "bat",
+        "moon"
+      ],
+      "sha256": "05ce61bef384e444bf5492fb640eeb8cdd455fbfa1f8c14c4694fba4790e14ea"
+    },
+    {
+      "slug": "tyan",
+      "path": "images/concepts/tyan.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "person",
+        "bow",
+        "flower"
+      ],
+      "sha256": "c2a10ecfb653e9b59f84b5c4308840096e8134838019bedee4b883a9297fb301"
+    },
+    {
+      "slug": "upyachka",
+      "path": "images/concepts/upyachka.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "spiral",
+        "eye",
+        "burst"
+      ],
+      "sha256": "6818f693980656a32b1831b8c288960bdea3d32e641f308cd9d8249d7317df59"
+    },
+    {
+      "slug": "fandom",
+      "path": "images/concepts/fandom.webp",
+      "origin": "supplied-drawing",
+      "motifs": [
+        "pixel-heart"
+      ],
+      "sha256": "3f66b5f79721f9911765cb331521f955252eeae50633927ab46936659c7dce2f"
+    },
+    {
+      "slug": "fancam",
+      "path": "images/concepts/fancam.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "camera",
+        "person",
+        "mic"
+      ],
+      "sha256": "b2ea059bf5b052f4210d898bea01f6626eeeab73f77715841ef277c2fd03b30a"
+    },
+    {
+      "slug": "fanfic",
+      "path": "images/concepts/fanfic.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "book",
+        "feather",
+        "heart"
+      ],
+      "sha256": "b7468be6e500b27a60d347452943cba4b4fe767f560429d1453f80f02795d9dc"
+    },
+    {
+      "slug": "fanchant",
+      "path": "images/concepts/fanchant.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "crowd",
+        "mic",
+        "music"
+      ],
+      "sha256": "4487ff562b89edd41f371ca236220e728b679fb79868923b477863487e62c46c"
+    },
+    {
+      "slug": "fairycore",
+      "path": "images/concepts/fairycore.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "butterfly",
+        "mushroom",
+        "wand"
+      ],
+      "sha256": "37bfe82d9dae45b4859dd85d94adfb578d1017b038755798dd6b0310d90fffd2"
+    },
+    {
+      "slug": "facepalm",
+      "path": "images/concepts/facepalm.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "face",
+        "hand",
+        "cloud"
+      ],
+      "sha256": "4442f655d10f8e8225aa41edeb6c3d371cd9edad874905869507f7249ce4cd6d"
+    },
+    {
+      "slug": "friendfluence",
+      "path": "images/concepts/friendfluence.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "friends",
+        "phone",
+        "chat"
+      ],
+      "sha256": "f89e5ab9cf8ee84a36b37a0248dc3b3abdb4126ada4fc6824812e85fd58fc4a8"
+    },
+    {
+      "slug": "friendflation",
+      "path": "images/concepts/friendflation.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "cups",
+        "wallet",
+        "tag"
+      ],
+      "sha256": "83a204b914c4758f007c2df0cf4d2ff108969e40ac5647b91d0fdbe1dbaddfc1"
+    },
+    {
+      "slug": "hardmaxxing",
+      "path": "images/concepts/hardmaxxing.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "jaw",
+        "tool",
+        "mirror"
+      ],
+      "sha256": "26fae5394b2bf38874bfbc0d1ce8576d185be23b7a2d9c604daed1343ba82507"
+    },
+    {
+      "slug": "hare",
+      "path": "images/concepts/hare.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "hand",
+        "stop",
+        "chat"
+      ],
+      "sha256": "49f8a5275f1ec28cfe5f5ef9d8aca70ceded698002733b334ad9f08d5c9229dd"
+    },
+    {
+      "slug": "digital-detox",
+      "path": "images/concepts/digital-detox.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "phone",
+        "leaf",
+        "lock"
+      ],
+      "sha256": "27f5023e2ec4f3cae7c870c74c9c5e93f045db57883743bfc2b0be667a747fe1"
+    },
+    {
+      "slug": "check",
+      "path": "images/concepts/check.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "eye",
+        "check",
+        "phone"
+      ],
+      "sha256": "b536aa2ee046b681d02d2cf1d4beb6c7a55ade6d8b73d28c6255520911ab65eb"
+    },
+    {
+      "slug": "cheremsha",
+      "path": "images/concepts/cheremsha.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "leaf",
+        "person",
+        "clock"
+      ],
+      "sha256": "4c35de07ec073d0185ddee66c7b559f3efc02ea1afaeea2f4f8792b21f175899"
+    },
+    {
+      "slug": "cherepa",
+      "path": "images/concepts/cherepa.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "skull",
+        "skull",
+        "house"
+      ],
+      "sha256": "47975b36d20ed9f174df13a442218c9f08a9813e469b82790901d11da6fd5925"
+    },
+    {
+      "slug": "chill",
+      "path": "images/concepts/chill.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "chair",
+        "palm",
+        "cup"
+      ],
+      "sha256": "d5fb12d35471eb53b92da4896094be124ff2f39ae40ecf56972043920583fd7f"
+    },
+    {
+      "slug": "chinazes",
+      "path": "images/concepts/chinazes.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "sun",
+        "hand",
+        "spark"
+      ],
+      "sha256": "8bd9e343c48b5d55e24c748ad6c886081ede8348ba4cfba0f130747d408aa7b9"
+    },
+    {
+      "slug": "cheater",
+      "path": "images/concepts/cheater.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "game",
+        "key",
+        "mask"
+      ],
+      "sha256": "3a3df13b474fdaaf9d7e030b00ec047216c43ecd70020f178773bc85d9ea249f"
+    },
+    {
+      "slug": "choppelganger",
+      "path": "images/concepts/choppelganger.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "portraits",
+        "mirror",
+        "mask"
+      ],
+      "sha256": "459cc5aab47366a62672466e668e8cfc8bd3a0883d0fc0de2ec9cc709d94b2ec"
+    },
+    {
+      "slug": "shestiznak",
+      "path": "images/concepts/shestiznak.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "keyboard",
+        "lock",
+        "gem"
+      ],
+      "sha256": "96b80993e1f85f3f22302164f8856172c0bd608644ff4b2e0644e95fef0300d2"
+    },
+    {
+      "slug": "shipperit",
+      "path": "images/concepts/shipperit.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "friends",
+        "heart",
+        "bridge"
+      ],
+      "sha256": "b4c5f665914479f2b68c105e05a722ddc8b1b431101926964d9e9e7f937f44e9"
+    },
+    {
+      "slug": "shneyne",
+      "path": "images/concepts/shneyne.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "mic",
+        "wave",
+        "spiral"
+      ],
+      "sha256": "5f5de37ae52c64d8eb64e39d78e5e6356cf9379cdad21e02d4846247c19a7c1c"
+    },
+    {
+      "slug": "shuher",
+      "path": "images/concepts/shuher.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "bell",
+        "eye",
+        "lightning"
+      ],
+      "sha256": "99e0085fb5ed49af0959d2e605108147b4536708714624388440271e72ea03fb"
+    },
+    {
+      "slug": "era",
+      "path": "images/concepts/era.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "calendar",
+        "leaf",
+        "moon"
+      ],
+      "sha256": "641d7cbeec3350918e587a71827b03e29c670e6098f7d61de0b2b66b4e285d87"
+    },
+    {
+      "slug": "emoji-moon",
+      "path": "images/concepts/emoji-moon.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "moonface",
+        "cloud",
+        "eye"
+      ],
+      "sha256": "8d8085627a2ebd8e53ff6394ab70258e032b8e3483fd3bd4a326a4e180e7563a"
+    },
+    {
+      "slug": "emoji-eyes",
+      "path": "images/concepts/emoji-eyes.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "eyes",
+        "magnifier",
+        "chat"
+      ],
+      "sha256": "932579cd1537624b7f58292d74ae932e855830b53d0ce29355133f77acb76e0a"
+    },
+    {
+      "slug": "emoji-surprise",
+      "path": "images/concepts/emoji-surprise.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "eyes",
+        "mouth",
+        "burst"
+      ],
+      "sha256": "4cea81dda27dc060863cda77a10c1edd85f39d4b150e540e03a8f33ed0edff41"
+    },
+    {
+      "slug": "emoji-skull",
+      "path": "images/concepts/emoji-skull.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "skull",
+        "laugh",
+        "spark"
+      ],
+      "sha256": "8c3f1d708948e0ab47966340bf7533dfd3d2a1e51b0d4000116e7968a34e9c13"
+    },
+    {
+      "slug": "emoji-nails",
+      "path": "images/concepts/emoji-nails.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "hand",
+        "polish",
+        "spark"
+      ],
+      "sha256": "773eb232bf651e642af32a1bdf7b9596069183a13a994fc7fac9d1dc3f51e1f4"
+    },
+    {
+      "slug": "emoji-moai",
+      "path": "images/concepts/emoji-moai.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "bust",
+        "stone",
+        "wave"
+      ],
+      "sha256": "6d6194cf92b234aa6db0559495209acdbee0432b57a6150ce8541eeb3d9b5d5d"
+    },
+    {
+      "slug": "emoji-cry",
+      "path": "images/concepts/emoji-cry.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "cry",
+        "water",
+        "cloud"
+      ],
+      "sha256": "e4fd5635e510876eae3ff542db6bd0b565f56efa0a4fa7d4b4e679e82d309bc2"
+    },
+    {
+      "slug": "emoji-upside",
+      "path": "images/concepts/emoji-upside.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "upside",
+        "chat",
+        "spiral"
+      ],
+      "sha256": "811581289b50c4b1c309f11875a45638d0ff84161032b1231d7dd6bb87df38a8"
+    },
+    {
+      "slug": "emoji-clown",
+      "path": "images/concepts/emoji-clown.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "clown",
+        "mirror",
+        "confetti"
+      ],
+      "sha256": "e85958de3a2fc9b59dc16e5bce6df027ea33fba2ad43b596326b754d9b866ede"
+    },
+    {
+      "slug": "emoji-shy",
+      "path": "images/concepts/emoji-shy.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "shy",
+        "hands",
+        "heart"
+      ],
+      "sha256": "1e8f7bcb3a197b1fd1b039fe71465d566dfe67db80beb705d8d0d2e26e8ff614"
+    },
+    {
+      "slug": "emoji-melting",
+      "path": "images/concepts/emoji-melting.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "melt",
+        "sun",
+        "water"
+      ],
+      "sha256": "a8cea0fc83e394e369a99e072ec96cdb9ac219b27f83838616b62b69c7caf8d7"
+    },
+    {
+      "slug": "emoji-cap",
+      "path": "images/concepts/emoji-cap.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "cap",
+        "chat",
+        "mask"
+      ],
+      "sha256": "49c932adcbb7c0315a29c95ac84914e95536e5d4a429ca71053e3c553d1e0846"
+    },
+    {
+      "slug": "emoji-thumb",
+      "path": "images/concepts/emoji-thumb.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "thumb",
+        "chat",
+        "check"
+      ],
+      "sha256": "709d17890488ba86ad8cc97798dcb6a719f88cd6c8662f65b86e11198e2e582d"
+    },
+    {
+      "slug": "emoji-sparkles",
+      "path": "images/concepts/emoji-sparkles.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "spark",
+        "wand",
+        "frame"
+      ],
+      "sha256": "594dff78271a8fb06f201850800c9c23f22fdfe70e44df96f045ba136a6ff7ca"
+    },
+    {
+      "slug": "emoji-standing",
+      "path": "images/concepts/emoji-standing.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "person",
+        "shoe",
+        "cloud"
+      ],
+      "sha256": "f8787e733d7ccfb3adc33ce05236527eb1378fd06302b8b84113fd6d5b38ff7b"
+    },
+    {
+      "slug": "emoji-rose",
+      "path": "images/concepts/emoji-rose.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "rose",
+        "rain",
+        "heart"
+      ],
+      "sha256": "051d6174a05eb9368afca3c9d63a2aa6879ba385e46aac07922306bb54c52444"
+    },
+    {
+      "slug": "emoji-chair",
+      "path": "images/concepts/emoji-chair.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "chair",
+        "laugh",
+        "phone"
+      ],
+      "sha256": "6637490dfee175d83470dcb007da0ab6155aaf06fb93918ce574a76046910f67"
+    },
+    {
+      "slug": "emoji-flag",
+      "path": "images/concepts/emoji-flag.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "redflag",
+        "eye",
+        "chat"
+      ],
+      "sha256": "a7936e4dbaf160a853ee488c008fe3242c63eeee37e5067e18977b8e67a7801e"
+    },
+    {
+      "slug": "emoji-pleading",
+      "path": "images/concepts/emoji-pleading.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "pleading",
+        "heart",
+        "hand"
+      ],
+      "sha256": "e6bfc517af9165e24c46e273941709320936c5bf29164b69f7f93e43ae4cdf7c"
+    },
+    {
+      "slug": "emoji-heart",
+      "path": "images/concepts/emoji-heart.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "heart",
+        "envelope",
+        "flower"
+      ],
+      "sha256": "589fd53593a72229672cb07405cc7f955ea1d1ad0a68d39c349856619fd2b21f"
+    },
+    {
+      "slug": "book-retreat",
+      "path": "images/concepts/book-retreat.webp",
+      "origin": "supplied-drawing",
+      "motifs": [
+        "books"
+      ],
+      "sha256": "676ca61df04a26eaf9169a297fd1de5279c0dd873437a7d7ac082a9fd108b011"
+    },
+    {
+      "slug": "anxiety-bag",
+      "path": "images/concepts/anxiety-bag.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "bag",
+        "headphones",
+        "teddy"
+      ],
+      "sha256": "b9b45e1e9e99d0e47b3cadb1ecffb3b2a98ad8b49478938b7daa003afd40a127"
+    },
+    {
+      "slug": "healing-fiction",
+      "path": "images/concepts/healing-fiction.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "book",
+        "bandage",
+        "leaf"
+      ],
+      "sha256": "fd6f9f2080c8aaa7dfc503924f287278e5c0c7da9689d36d4853e639b80c34a6"
+    },
+    {
+      "slug": "new-2016",
+      "path": "images/concepts/new-2016.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "calendar",
+        "camera",
+        "rewind"
+      ],
+      "sha256": "0331aad9dd592e4c191e000d6492fb2d52a1e31a97b576ab0957fd419ca4c7ee"
+    },
+    {
+      "slug": "swag",
+      "path": "images/concepts/swag.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "cap",
+        "shoe",
+        "glasses"
+      ],
+      "sha256": "c2b96ae6811e41531c0cd055da3ad62f6021fa51ec88414f72e6a67c90256af7"
+    },
+    {
+      "slug": "young-forty",
+      "path": "images/concepts/young-forty.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "shirt",
+        "skate",
+        "clock"
+      ],
+      "sha256": "3aac795cb07a6d320453e14627de56e2224e256154c214a6225e5a277dafdcb9"
+    },
+    {
+      "slug": "core",
+      "path": "images/concepts/core.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "shirt",
+        "frame",
+        "star"
+      ],
+      "sha256": "a2a80f4de544b5d5e885bed62719c1d2be309558856cc2e6734764fad9bca80b"
+    },
+    {
+      "slug": "balletcore",
+      "path": "images/concepts/balletcore.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "tutu",
+        "bow",
+        "slipper"
+      ],
+      "sha256": "8dd9bfe10278965b8ce61d6620da34de7d9e6393d502362cb4ea4552d406e2cd"
+    },
+    {
+      "slug": "bikercore",
+      "path": "images/concepts/bikercore.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "helmet",
+        "boot",
+        "wheel"
+      ],
+      "sha256": "1a0f5954dacc78db53570fd8f62c1b3806be61287ed3182562785e0a6fff48f0"
+    },
+    {
+      "slug": "barbiecore",
+      "path": "images/concepts/barbiecore.svg",
+      "origin": "original-vector-composition",
+      "motifs": [
+        "heel",
+        "bag",
+        "bow"
+      ],
+      "sha256": "bbd2f07f24c989cc90822460180c44e558b6c8c7179998f887c3dee22513b683"
+    }
+  ],
+  "collectionCovers": {
+    "maxxing": {
+      "path": "images/editorial/glossary-0.jpg",
+      "credit": "Коллаж с фото: Roman Samborskyi | Shutterstock | Fotodom",
+      "articleUrl": "https://n-e-n.ru/luksmaksing-praym-i-investicii-v-lor-novyy-urok-podrostkovogo-yazyka/",
+      "originalUrl": "https://n-e-n.ru/images/2026-12-01/6b0e54e60506c_1460x1095.jpg"
+    },
+    "offline": {
+      "path": "images/editorial/nen-phone-free-0.jpg",
+      "credit": "Иллюстрация Насти Железняк",
+      "articleUrl": "https://n-e-n.ru/leto-bez-telefona-noviy-trend/",
+      "originalUrl": "https://n-e-n.ru/images/2025-06-25/685b99ab0811a_1460x1095.jpg"
+    },
+    "relationships": {
+      "path": "images/editorial/friends-0.jpg",
+      "credit": "Коллаж с фото: VH-studio | Shutterstock | Fotodom",
+      "articleUrl": "https://n-e-n.ru/friendflation-pochemu-zumeram-trudno-druzhit/",
+      "originalUrl": "https://n-e-n.ru/images/2025-10-08/68e62be1c7396_1460x1095.jpg"
+    },
+    "aura": {
+      "path": "images/flame.webp",
+      "credit": null
+    },
+    "gaming": {
+      "path": "images/editorial/nen-sidequests-0.jpg",
+      "credit": "Коллаж с фото: myteamart | mooremedia | Shutterstock | Fotodom",
+      "articleUrl": "https://n-e-n.ru/glavnyy-kvest-vyzhit-pobochnye-pozhit-novyy-trend-zumerov/",
+      "originalUrl": "https://n-e-n.ru/images/2026-12-02/6b1043714eba7_1460x1095.jpg"
+    },
+    "school": {
+      "path": "images/editorial/nen-yazyk-0.jpg",
+      "credit": "Иллюстрация Насти Железняк",
+      "articleUrl": "https://n-e-n.ru/yazyk-podrostkov/",
+      "originalUrl": "https://n-e-n.ru/images/2024-07-22/669e0bc05f714_1460x1095.jpg"
+    },
+    "money": {
+      "path": "images/flask.webp",
+      "credit": null
+    },
+    "style": {
+      "path": "images/cap.webp",
+      "credit": null
+    },
+    "fandom": {
+      "path": "images/pixel-heart.webp",
+      "credit": null
+    },
+    "emoji": {
+      "path": "images/heart-hands.webp",
+      "credit": null
+    },
+    "viral-memes": {
+      "path": "images/cool-cat.webp",
+      "credit": null
+    },
+    "brainrot-world": {
+      "path": "images/planet.webp",
+      "credit": null
+    },
+    "viral-gestures": {
+      "path": "images/peace-hand.webp",
+      "credit": null
+    },
+    "social-types": {
+      "path": "images/editorial/nen-generation-culture-0.jpg",
+      "credit": "Иллюстрация Марии Кондратьевой",
+      "articleUrl": "https://n-e-n.ru/millenialy-protiv-zumerov-borba-memov-i-cennostey/",
+      "originalUrl": "https://n-e-n.ru/images/2025-06-04/683ff4529bfca_1460x1095.jpg"
+    },
+    "kpop": {
+      "path": "images/headphones.webp",
+      "credit": null
+    },
+    "start-here": {
+      "path": "images/books.webp",
+      "credit": null
+    },
+    "words-of-year": {
+      "path": "images/world-fire.webp",
+      "credit": null
     }
   }
 }

@@ -5,8 +5,8 @@ import {search} from '../src/catalog-data.mjs';
 import {phraseMatches} from '../src/phrasebook.mjs';
 const read=p=>fs.readFileSync(new URL('../'+p,import.meta.url),'utf8');
 const d=JSON.parse(read('data/catalog.json')),pub=JSON.parse(read('dist/assets/catalog.json'));
-test('editorial v8 unchanged; all IDs and relations remain valid',()=>{
- const expected=JSON.parse(read('NEN_catalog_editorial_v8.json'));expected.concepts.find(c=>c.slug==='mewing').definition=expected.concepts.find(c=>c.slug==='mewing').definition.replace('Мьюинг — практика','Практика');assert.deepEqual(d,expected);
+test('editorial v11 applied without loss of existing fields; all IDs and relations remain valid',()=>{
+ const expected=JSON.parse(read('NEN_catalog_editorial_v8.json')),v11=JSON.parse(read('NEN_catalog_editorial_v11.json'));for(const c of expected.concepts){const n=v11.concepts.find(n=>n.id===c.id&&n.slug===c.slug);assert.ok(n);c.definition=n.definition;if(n.examples)c.examples=n.examples;if(n.exampleKind)c.exampleKind=n.exampleKind;}expected.concepts.find(c=>c.slug==='kapusta').searchPhrases=['деньги'];assert.deepEqual(d,expected);
  assert.equal(d.concepts.length,235);assert.equal(d.phraseHints.length,135);assert.equal(d.generationPairs.length,67);assert.equal(d.taxonomy.collections.length,17);
  const ids=new Set(d.concepts.map(c=>c.id)),slugs=new Set(d.concepts.map(c=>c.slug));assert.equal(ids.size,235);assert.equal(slugs.size,235);
  for(const c of d.concepts){for(const id of c.related||[])assert.ok(slugs.has(id),c.slug+' related '+id);for(const id of c.topics)assert.ok(d.taxonomy.collections.some(t=>t.id===id));for(const id of c.sources)assert.ok(d.sources.some(s=>s.id===id));}
