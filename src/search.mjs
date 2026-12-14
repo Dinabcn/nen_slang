@@ -5,7 +5,7 @@ const stop=new Set('я ты мы вы он она оно они мне меня 
 const tokens=s=>normalize(s).split(' ').filter(t=>t&&!stop.has(t));
 export const semanticQuery=q=>q;
 export function distance(a,b){if(Math.abs(a.length-b.length)>2)return 3;let row=Array.from({length:b.length+1},(_,i)=>i);for(let i=1;i<=a.length;i++){const next=[i];for(let j=1;j<=b.length;j++)next[j]=Math.min(next[j-1]+1,row[j]+1,row[j-1]+(a[i-1]!==b[j-1]));row=next;}return row[b.length];}
-const stem=s=>s.length>=6?s.slice(0,-2):s;
+const stem=s=>s.length>=6?s.replace(/(ыми|ами|ого|ому|ый|ая|ое|ые|ях|ах|ов|ей|ом|ем)$/u,""):s;
 function wordsMatch(text,q){const wanted=tokens(q),words=tokens(text);return wanted.length&&wanted.every(t=>words.some(w=>w===t||(t.length>=4&&w.startsWith(stem(t)))));}
 export function nameScore(c,query){const q=normalize(query);if(!q)return 0;const tq=transliterate(q),names=[c.title,...c.aliases].map(normalize);
  if(names.includes(q))return 200;
