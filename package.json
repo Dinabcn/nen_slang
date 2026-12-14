@@ -10,7 +10,7 @@
     "build": "node scripts/build-static.mjs",
     "start": "node scripts/serve-static.mjs",
     "dev": "node scripts/build-static.mjs && node scripts/serve-static.mjs",
-    "test": "node --test test/static.test.mjs",
-    "check": "node scripts/build-static.mjs && node --test test/static.test.mjs"
+    "test": "node --test test/static.test.mjs test/editorial-v5.test.mjs",
+    "check": "node scripts/build-static.mjs && node --test test/static.test.mjs test/editorial-v5.test.mjs"
   }
 }

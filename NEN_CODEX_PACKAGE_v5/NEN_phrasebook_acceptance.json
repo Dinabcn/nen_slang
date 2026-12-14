@@ -1,0 +1,88 @@
+[
+  {
+    "query": "Он внезапно исчез и больше не отвечает",
+    "expectedSlugs": [
+      "gosting"
+    ]
+  },
+  {
+    "query": "Она молчит, но продолжает смотреть мои истории",
+    "expectedSlugs": [
+      "orbiting"
+    ]
+  },
+  {
+    "query": "Парень обещает горы, но ничего не делает",
+    "expectedSlugs": [
+      "vozdukhan"
+    ]
+  },
+  {
+    "query": "Хочу, чтобы эти герои встречались",
+    "expectedSlugs": [
+      "shipperit"
+    ]
+  },
+  {
+    "query": "После проигрыша психую и играю еще хуже",
+    "expectedSlugs": [
+      "tilt"
+    ]
+  },
+  {
+    "query": "Все время прокручиваю в голове одну историю",
+    "expectedSlugs": [
+      "roman-empire"
+    ]
+  },
+  {
+    "query": "Стал гораздо красивее за лето",
+    "expectedSlugs": [
+      "glow-up"
+    ]
+  },
+  {
+    "query": "Как назвать ролик, который специально бесит зрителей?",
+    "expectedSlugs": [
+      "ragebait"
+    ]
+  },
+  {
+    "query": "Мне нужен перерыв от людей",
+    "expectedSlugs": []
+  },
+  {
+    "query": "Где купить билет на поезд?",
+    "expectedSlugs": []
+  },
+  {
+    "query": "Мне не нравится этот парень",
+    "expectedSlugs": []
+  },
+  {
+    "query": "Мне нужно забрать ребенка из школы",
+    "expectedSlugs": []
+  },
+  {
+    "query": "Я не влюблена",
+    "expectedSlugs": []
+  },
+  {
+    "query": "Он держит меня как запасной вариант",
+    "expectedSlugs": [
+      "backburner"
+    ]
+  },
+  {
+    "query": "Она притворяется другой ради внимания парней",
+    "expectedSlugs": [
+      "pickme"
+    ]
+  },
+  {
+    "query": "Хочу на время отказаться от соцсетей",
+    "expectedSlugs": [
+      "digital-detox"
+    ]
+  }
+]

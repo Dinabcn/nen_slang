@@ -4,7 +4,9 @@ import {fileURLToPath} from 'node:url';
 const root=resolve(dirname(fileURLToPath(import.meta.url)),'..'),out=resolve(root,'dist');
 // dist is exclusively generated output inside this project.
 if(dirname(out)!==root)throw Error('Invalid output directory');
-const data=JSON.parse(readFileSync(resolve(root,'data/catalog.json'),'utf8'));
+const editorial=JSON.parse(readFileSync(resolve(root,'data/catalog.json'),'utf8'));
+const {publicCatalog}=await import('../src/public-catalog.mjs');
+const data=publicCatalog(editorial);
 const ids=new Set(),slugs=new Set(),sourceIds=new Set(data.sources.map(s=>s.id));
 for(const c of data.concepts){
  if(!c.id||ids.has(c.id)||slugs.has(c.slug)||! /^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(c.slug)||!c.definition)throw Error('Invalid card '+c.id);

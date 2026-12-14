@@ -1,0 +1,33 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import {search} from '../src/catalog-data.mjs';
+import {phraseMatches} from '../src/phrasebook.mjs';
+const read=p=>fs.readFileSync(new URL('../'+p,import.meta.url),'utf8');
+const d=JSON.parse(read('data/catalog.json')),pub=JSON.parse(read('dist/assets/catalog.json'));
+test('editorial v5 unchanged; all IDs and relations remain valid',()=>{
+ assert.deepEqual(d,JSON.parse(read('NEN_CODEX_PACKAGE_v5/NEN_catalog_final_v5.json')));
+ assert.equal(d.concepts.length,235);assert.equal(d.phraseHints.length,135);assert.equal(d.generationPairs.length,38);assert.equal(d.taxonomy.collections.length,17);
+ const ids=new Set(d.concepts.map(c=>c.id)),slugs=new Set(d.concepts.map(c=>c.slug));assert.equal(ids.size,235);assert.equal(slugs.size,235);
+ for(const c of d.concepts){for(const id of c.related||[])assert.ok(slugs.has(id),c.slug+' related '+id);for(const id of c.topics)assert.ok(d.taxonomy.collections.some(t=>t.id===id));for(const id of c.sources)assert.ok(d.sources.some(s=>s.id===id));}
+ for(const h of d.phraseHints)for(const id of h.slugs)assert.ok(slugs.has(id),id);
+ for(const p of d.generationPairs){assert.ok(slugs.has(p.now));if(p.past)assert.ok(slugs.has(p.past));}
+});
+test('public export contains only explicitly permitted NEN sources',()=>{
+ assert.equal(pub.concepts.length,235);
+ for(const c of pub.concepts){assert.ok(!('evidence'in c));assert.ok(!('epochEvidence'in c));assert.ok(!('relevanceEvidence'in c));const original=d.concepts.find(x=>x.id===c.id);assert.equal(c.definition,original.definition);for(const id of c.sources)assert.ok(original.publicSourceIds.includes(id));const html=read('dist/term/'+c.slug+'.html');assert.ok(!html.includes('Примеры составлены'));if(!c.examples?.length)assert.ok(!html.includes('Как это звучит'));if(!c.warning)assert.ok(!html.includes('Важен контекст'));
+ for(const href of [...html.matchAll(/href="(https?:[^\"]+)"/g)].map(m=>m[1]))assert.ok(['n-e-n.ru','www.n-e-n.ru'].includes(new URL(href).hostname),href);
+ }
+ for(const s of pub.sources)assert.ok(['n-e-n.ru','www.n-e-n.ru'].includes(new URL(s.url).hostname));
+});
+test('new collections, home order, pairs and hidden phrasebook',()=>{
+ const home=read('dist/index.html');const order=['nisheviy','cringe','aura','brainrot','crush','sigma','skuf','lor','looksmaxxing','gosting','pickme','six-seven','emoji-skull','emoji-cry'];const section=home.split('<h2>С чего начать?</h2>')[1].split('</section>')[0];let prev=-1;for(const slug of order){const pos=section.indexOf('/term/'+slug+'"');assert.ok(pos>prev,slug);prev=pos;}
+ for(const t of d.taxonomy.collections)assert.ok(read('dist/collections/'+t.id+'.html').includes(t.title));
+ const pairs=read('dist/category/past.html');assert.equal((pairs.match(/class="pair-card"/g)||[]).length,38);assert.ok(pairs.includes('на душе пусто'));
+ assert.ok(!home.includes('href="/translate"'));assert.ok(!read('dist/translate.html').includes('id="phrasebook"'));
+ assert.equal(search(pub,{q:'  НИШЕВЫЙ  '})[0].slug,'nisheviy');assert.equal(search(pub,{q:'brainrot'})[0].slug,'brainrot');assert.equal(search(pub,{q:'krash'})[0].slug,'crush');assert.ok(search(pub,{q:'капуст'}).some(c=>c.slug==='kapusta'));
+});
+test('fallback topics are links, not translations; negation preserved',()=>{
+ for(const [q,id]of [['Мне хочется побыть одной','offline'],['Поссорилась с подругой','relationships']]){const r=phraseMatches(pub,q);assert.equal(r.items.length,0);assert.ok(r.links.some(l=>l.url==='/collections/'+id));}
+ for(const q of ['Мне не нравится этот парень','Я не влюблена','Мне нужен перерыв от людей','мне всё равно'])assert.equal(phraseMatches(pub,q).items.length,0);
+});
