@@ -18,7 +18,7 @@ test('search, aliases, category filters and pagination work with JSON',()=>{
  assert.equal(search(data,{q:'лор'})[0].slug,'lor');assert.equal(search(data,{q:'crush'})[0].slug,'crush');
  assert.ok(search(data,{category:'past'}).every(c=>c.categories.includes('past')));
  assert.equal(search(data,{q:'  КРАШ  ',category:'past'})[0].slug,'crush');assert.equal(search(data,{q:'krash'})[0].slug,'crush');assert.ok(search(data,{q:'лор'}).length>=4);assert.ok(search(data,{q:'kapus'}).some(c=>c.slug==='kapusta'));assert.ok(search(data,{q:'деньги'}).some(c=>c.slug==='kapusta'));
- assert.equal(data.generationPairs.length,38);const past=catalog(data,new URL('https://example.test/category/past'),'','past');assert.ok(past.includes('pair-card'));assert.ok(!past.includes('<form'));
+ assert.equal(data.generationPairs.length,67);const past=catalog(data,new URL('https://example.test/category/past'),'','past');assert.ok(past.includes('pair-card'));assert.ok(!past.includes('<form'));
  const cringe=catalog(data,new URL('https://example.test/category/cringe'),'','cringe');assert.ok(!cringe.includes('<select'));assert.ok(!cringe.includes('Применить'));
  const html=catalog(data,new URL('https://example.test/catalog?q=лор'));assert.ok(html.includes('/term/lor'));
  assert.ok(catalog(data,new URL('https://example.test/catalog?page=2')).includes('aria-current="page"'));

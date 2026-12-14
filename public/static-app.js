@@ -14,7 +14,7 @@ function bindSearch(data){
   }
   if(!q){box.hidden=true;box.replaceChildren();return;}
   const found=search(data,{q});box.hidden=false;
-  box.innerHTML=found.length?found.slice(0,6).map(c=>`<a href="${href('/term/'+c.slug)}"><strong>${esc(c.title)}</strong><small>${esc(c.definition.slice(0,100))}${c.definition.length>100?'…':''}</small></a>`).join('')+`<a class="text-link" href="${href('/catalog')}?q=${encodeURIComponent(q)}">Все результаты (${found.length})</a>`:'<p>Пока не нашли. Попробуйте другое слово или короткую фразу.</p>';
+  box.innerHTML=found.length?found.slice(0,6).map(c=>`<a href="${href('/term/'+c.slug)}"><strong>${esc(c.title)}</strong><small><span data-nosnippet>${esc(c.definition)}</span></small></a>`).join('')+`<a class="text-link" href="${href('/catalog')}?q=${encodeURIComponent(q)}">Все результаты (${found.length})</a>`:'<p>Пока не нашли. Попробуйте другое слово или короткую фразу.</p>';
  }
  input.addEventListener('input',()=>{clearTimeout(timer);timer=setTimeout(update,140);});
  input.addEventListener('keydown',e=>{if(e.key==='Escape'){clearTimeout(timer);box.hidden=true;}});
@@ -33,6 +33,8 @@ async function randomWord(){const data=await loadCatalog(),pool=currentPool(allC
 document.addEventListener('click',async ev=>{
  const link=ev.target.closest('a[href="/random"]');
  if(link&&!ev.ctrlKey&&!ev.metaKey&&!ev.shiftKey&&ev.button===0){ev.preventDefault();try{await randomWord();}catch(err){error(err);}return;}
+ const native=ev.target.closest('[data-share]');
+ if(native){try{await navigator.share({title:document.querySelector('.detail h1').textContent,url:document.querySelector('link[rel=canonical]').href});}catch(err){if(err.name!=='AbortError')document.getElementById('copy-status').textContent='Используйте копирование ссылки.';}return;}
  const button=ev.target.closest('[data-copy]');if(!button)return;
  const status=document.getElementById('copy-status');try{await navigator.clipboard.writeText(new URL(button.dataset.copy,location.origin).href);status.textContent='Ссылка скопирована';}catch{status.textContent='Скопируйте адрес страницы из строки браузера.';}
 });
@@ -43,3 +45,5 @@ window.addEventListener('popstate',()=>loadCatalog().then(render).catch(error));
 // Refresh the daily word only when the UTC date has actually changed.
 let day=new Date().toISOString().slice(0,10);
 if(path==='/')document.addEventListener('visibilitychange',()=>{const now=new Date().toISOString().slice(0,10);if(!document.hidden&&now!==day){day=now;loadCatalog().then(render).catch(error);}});
+
+if(navigator.share)document.querySelectorAll('[data-share]').forEach(button=>button.hidden=false);
