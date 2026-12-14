@@ -19,7 +19,7 @@ rmSync(out,{recursive:true,force:true});mkdirSync(out,{recursive:true});
 const write=(name,body)=>{const file=resolve(out,name);if(!file.startsWith(out+'/')&&!file.startsWith(out+'\\'))throw Error('Invalid output path');mkdirSync(dirname(file),{recursive:true});writeFileSync(file,body);};
 const page=(path,body)=>write(path==='/'?'index.html':path.slice(1)+'.html',body);
 page('/',home(data));page('/catalog',catalog(data,new URL('https://catalog.local/catalog')));
-page('/collections',collectionsPage(data));page('/about',about());page('/translate',translatePage());page('/privacy',privacyPage());
+page('/collections',collectionsPage(data));page('/about',about());page('/translate',translatePage(data));page('/privacy',privacyPage());
 page('/random',layout('Случайное слово','<section class="wrap section"><h1>Выбираем слово…</h1><p role="status" id="random-status">Сейчас откроется случайная карточка.</p><noscript>Включите JavaScript или <a href="/catalog">откройте каталог</a>.</noscript></section>',{path:'/random'}));
 for(const t of data.taxonomy.categories)page('/category/'+t.id,catalog(data,new URL('https://catalog.local/category/'+t.id),'',t.id));
 for(const t of data.taxonomy.collections)page('/collections/'+t.id,catalog(data,new URL('https://catalog.local/collections/'+t.id),t.id));
