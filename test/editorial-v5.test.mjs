@@ -6,8 +6,8 @@ import {phraseMatches} from '../src/phrasebook.mjs';
 const read=p=>fs.readFileSync(new URL('../'+p,import.meta.url),'utf8');
 const d=JSON.parse(read('data/catalog.json')),pub=JSON.parse(read('dist/assets/catalog.json'));
 test('editorial v12 applied without loss of existing fields; all IDs and relations remain valid',()=>{
- const input=JSON.parse(read('NEN_catalog_editorial_v12.json'));for(const c of d.concepts){const n=input.concepts.find(n=>n.id===c.id&&n.slug===c.slug);assert.ok(n);for(const field of ['definition','teaser','examples'])assert.deepEqual(c[field],n[field]);}for(const p of input.generationPairs){const actual=d.generationPairs.find(a=>a.now===p.now);for(const [k,v]of Object.entries(p))assert.deepEqual(actual[k],v);}
- assert.equal(d.concepts.length,235);assert.equal(d.phraseHints.length,135);assert.equal(d.generationPairs.length,67);assert.equal(d.taxonomy.collections.length,17);
+ const input=JSON.parse(read('NEN_catalog_editorial_v12.json'));for(const c of d.concepts){const n=input.concepts.find(n=>n.id===c.id&&n.slug===c.slug);assert.ok(n);for(const field of ['definition','teaser','examples'])assert.deepEqual(c[field],n[field]);}for(const p of input.generationPairs.map(p=>({...p,...JSON.parse(read('data/patch-v14.json')).generationPairsUpsert.find(x=>x.now===p.now)}))){const actual=d.generationPairs.find(a=>a.now===p.now);for(const [k,v]of Object.entries(p))assert.deepEqual(actual[k],v);}
+ assert.equal(d.concepts.length,235);assert.equal(d.phraseHints.length,135);assert.equal(d.generationPairs.length,68);assert.equal(d.taxonomy.collections.length,17);
  const ids=new Set(d.concepts.map(c=>c.id)),slugs=new Set(d.concepts.map(c=>c.slug));assert.equal(ids.size,235);assert.equal(slugs.size,235);
  for(const c of d.concepts){for(const id of c.related||[])assert.ok(slugs.has(id),c.slug+' related '+id);for(const id of c.topics)assert.ok(d.taxonomy.collections.some(t=>t.id===id));for(const id of c.sources)assert.ok(d.sources.some(s=>s.id===id));}
  for(const h of d.phraseHints)for(const id of h.slugs)assert.ok(slugs.has(id),id);
@@ -23,7 +23,7 @@ test('public export contains only explicitly permitted NEN sources',()=>{
 test('new collections, home order, pairs and hidden phrasebook',()=>{
  const home=read('dist/index.html');const order=['nisheviy','cringe','aura','brainrot','crush','sigma','skuf','lor','looksmaxxing','gosting','pickme','six-seven','emoji-skull','emoji-cry'];const section=read('dist/collections/start-here.html');let prev=-1;for(const slug of order){const pos=section.indexOf('/term/'+slug+'"');assert.ok(pos>prev,slug);prev=pos;}
  for(const t of d.taxonomy.collections)assert.ok(read('dist/collections/'+t.id+'.html').includes(t.title));
- const pairs=read('dist/category/past.html');assert.equal((pairs.match(/class="pair-card"/g)||[]).length,67);assert.ok(pairs.includes('на душе пусто'));
+ const pairs=read('dist/category/past.html');assert.equal((pairs.match(/class="pair-card"/g)||[]).length,68);assert.ok(pairs.includes('на душе пусто'));
  assert.ok(!home.includes('nav-brand'));const positions=['aria-label="Разделы энциклопедии"','<h2>С чего начать?</h2>','<h2>В наше время…</h2>','Слово дня','<h2>Слова года: самое актуальное</h2>'].map(s=>home.indexOf(s));assert.ok(positions.every((p,i)=>p>=0&&(!i||p>positions[i-1])));for(const id of ['slang','memes','trends','gestures','aesthetics','people'])assert.ok(home.includes('/category/'+id));assert.ok(!home.includes('href="/translate"'));assert.ok(!read('dist/translate.html').includes('id="phrasebook"'));
  assert.equal(search(pub,{q:'  НИШЕВЫЙ  '})[0].slug,'nisheviy');assert.equal(search(pub,{q:'brainrot'})[0].slug,'brainrot');assert.equal(search(pub,{q:'krash'})[0].slug,'crush');assert.ok(search(pub,{q:'капуст'}).some(c=>c.slug==='kapusta'));
 });
