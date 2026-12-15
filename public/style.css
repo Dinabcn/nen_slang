@@ -42,3 +42,7 @@ strong{font-weight:600}h1{font-weight:700}h2{font-size:32px;line-height:40px;fon
 
 .collection-cover:not(.drawn-cover) img{width:auto;max-width:100%;height:auto;max-height:340px}
 @media(max-width:767px){.collection-cover:not(.drawn-cover) img{max-height:260px}}
+
+/* v13: supplied compact covers and editorial teasers. */
+.section-cover{width:352px;max-width:100%;margin:16px 0 24px}.section-cover img{display:block;width:100%;height:auto;border-radius:10px}.card>.concept-art,.related .card>.concept-art{width:80px;height:80px}.card>.read{position:relative;z-index:1}.search-suggestions .card{padding:12px 4px}.search-suggestions .card a{padding:0}.search-suggestions .card p{padding:0}.search-suggestions .card h3{font-size:22px;line-height:28px}.pair-words .concept-art{float:right;width:80px;height:80px;margin:0 0 8px 8px}.pair-teaser{font-size:16px;line-height:24px}.pair-words .read{font-size:14px;line-height:20px}.home-day .card{border:0;margin:0;padding-bottom:0}
+@media(max-width:767px){.pair-words{grid-template-columns:1fr}.pair-words>div+div{border-left:0;border-top:1px solid var(--divider);padding:12px 0 0}.section-cover{margin-bottom:20px}}

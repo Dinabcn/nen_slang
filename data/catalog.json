@@ -41,7 +41,8 @@
         "герои в другой вселенной",
         "фанфик с измененным миром"
       ],
-      "publicSourceIds": []
+      "publicSourceIds": [],
+      "teaser": "Что, если знакомые герои окажутся в совершенно другом мире?"
     },
     {
       "id": "nen-fomo",
@@ -99,7 +100,8 @@
       "publicSourceIds": [
         "nen-romo"
       ],
-      "exampleKind": "illustrative"
+      "exampleKind": "illustrative",
+      "teaser": "Почему так трудно отложить телефон, когда друзья что-то обсуждают без тебя?"
     },
     {
       "id": "nen-npc",
@@ -149,7 +151,8 @@
       "publicSourceIds": [
         "glossary"
       ],
-      "exampleKind": "illustrative"
+      "exampleKind": "illustrative",
+      "teaser": "Как название второстепенного игрового персонажа превратилось в обидное прозвище."
     },
     {
       "id": "nen-ooc",
@@ -189,7 +192,8 @@
         "герой ведет себя не как в оригинале",
         "нехарактерное поведение персонажа"
       ],
-      "publicSourceIds": []
+      "publicSourceIds": [],
+      "teaser": "Что предупреждает читателя фанфика о неожиданном поведении любимого героя."
     },
     {
       "id": "nen-romo",
@@ -248,7 +252,8 @@
       "publicSourceIds": [
         "nen-romo"
       ],
-      "exampleKind": "illustrative"
+      "exampleKind": "illustrative",
+      "teaser": "Иногда пропущенная вечеринка приносит настоящее облегчение."
     },
     {
       "id": "nen-siuuu",
@@ -296,7 +301,8 @@
         "крик роналду",
         "празднование гола",
         "сиу"
-      ]
+      ],
+      "teaser": "Знаменитый футбольный возглас, который давно вышел за пределы стадиона."
     },
     {
       "id": "nen-agritsya",
@@ -347,7 +353,8 @@
         "меня все бесит"
       ],
       "publicSourceIds": [],
-      "exampleKind": "illustrative"
+      "exampleKind": "illustrative",
+      "teaser": "Что общего у раздраженного собеседника и противника в видеоигре."
     },
     {
       "id": "nen-idol",
@@ -388,7 +395,8 @@
         "корейская поп звезда",
         "артист кей поп"
       ],
-      "publicSourceIds": []
+      "publicSourceIds": [],
+      "teaser": "Как называют звезд корейской поп-музыки и чему их учат до первого выступления."
     },
     {
       "id": "nen-altushka",
@@ -434,7 +442,8 @@
       ],
       "publicSourceIds": [
         "nen-yazyk"
-      ]
+      ],
+      "teaser": "Неформальный стиль, яркие волосы и прозвище с неоднозначным оттенком."
     },
     {
       "id": "nen-analog-bag",
@@ -495,7 +504,8 @@
       ],
       "publicSourceIds": [
         "analog"
-      ]
+      ],
+      "teaser": "Что положить в сумку, чтобы в дороге меньше смотреть в телефон."
     },
     {
       "id": "nen-unboxing",
@@ -541,7 +551,8 @@
         "видео распаковки покупки"
       ],
       "publicSourceIds": [],
-      "exampleKind": "illustrative"
+      "exampleKind": "illustrative",
+      "teaser": "Почему зрителям интересно наблюдать, как кто-то открывает посылку."
     },
     {
       "id": "nen-anemoia",
@@ -581,7 +592,8 @@
       ],
       "publicSourceIds": [
         "granny"
-      ]
+      ],
+      "teaser": "Можно ли скучать по эпохе, в которой никогда не жил?"
     },
     {
       "id": "nen-unc",
@@ -671,7 +683,8 @@
       "publicSourceIds": [
         "memes"
       ],
-      "exampleKind": "illustrative"
+      "exampleKind": "illustrative",
+      "teaser": "Как подростки подшучивают над теми, кто кажется им слишком взрослым."
     },
     {
       "id": "nen-askat",
@@ -715,7 +728,8 @@
         "checkedAt": "2026-12-13",
         "note": "Слово перечислено под заголовком «1980-е годы»."
       },
-      "publicSourceIds": []
+      "publicSourceIds": [],
+      "teaser": "Как в старых молодежных компаниях называли просьбу о деньгах на улице."
     },
     {
       "id": "nen-aura",
@@ -786,7 +800,8 @@
       "publicSourceIds": [
         "aura"
       ],
-      "exampleKind": "illustrative"
+      "exampleKind": "illustrative",
+      "teaser": "За что подростки начисляют друг другу воображаемые очки крутости."
     },
     {
       "id": "nen-aura-battle",
@@ -830,7 +845,8 @@
       ],
       "publicSourceIds": [
         "aura"
-      ]
+      ],
+      "teaser": "Соревнование, в котором особенно важно сохранять невозмутимый вид."
     },
     {
       "id": "nen-aura-farming",
@@ -920,7 +936,8 @@
       "publicSourceIds": [
         "aura"
       ],
-      "exampleKind": "illustrative"
+      "exampleKind": "illustrative",
+      "teaser": "Как эффектным поступком заработать воображаемые очки ауры."
     },
     {
       "id": "nen-auramaxxing",
@@ -963,7 +980,8 @@
       ],
       "publicSourceIds": [
         "maxxing"
-      ]
+      ],
+      "teaser": "Что значит прокачивать собственную харизму до максимума."
     },
     {
       "id": "nen-aerogrilniy",
@@ -1005,7 +1023,8 @@
       ],
       "publicSourceIds": [
         "words"
-      ]
+      ],
+      "teaser": "Как аэрогриль стал поводом для шуток о вкусах и бытовых привычках."
     },
     {
       "id": "nen-baza",
@@ -1050,7 +1069,8 @@
         "верно подмечено"
       ],
       "publicSourceIds": [],
-      "exampleKind": "illustrative"
+      "exampleKind": "illustrative",
+      "teaser": "Одно короткое слово, которым можно выразить полное согласие."
     },
     {
       "id": "nen-baitit",
@@ -1100,7 +1120,8 @@
         "вызвать реакцию"
       ],
       "publicSourceIds": [],
-      "exampleKind": "illustrative"
+      "exampleKind": "illustrative",
+      "teaser": "Как намеренно вызвать у собеседника или соперника нужную реакцию."
     },
     {
       "id": "nen-ballerina-cappuccina",
@@ -1150,7 +1171,8 @@
       "searchPhrases": [
         "балерина с чашкой вместо головы",
         "балерина капучино"
-      ]
+      ],
+      "teaser": "Танцовщица с чашкой кофе вместо головы: знакомимся с героиней брейнрота."
     },
     {
       "id": "nen-bamp",
@@ -1189,7 +1211,8 @@
         "checkedAt": "2026-12-13",
         "note": "Статья прямо относит подборку к интернету нулевых; не утверждает полного исчезновения всех слов."
       },
-      "publicSourceIds": []
+      "publicSourceIds": [],
+      "teaser": "Как пользователи старых форумов возвращали забытые обсуждения наверх."
     },
     {
       "id": "nen-ban",
@@ -1236,7 +1259,8 @@
         "ограничили доступ"
       ],
       "publicSourceIds": [],
-      "exampleKind": "illustrative"
+      "exampleKind": "illustrative",
+      "teaser": "Что происходит, когда пользователя лишают доступа к игре или чату."
     },
     {
       "id": "nen-batthert",
@@ -1281,7 +1305,8 @@
         "взбесился из за критики",
         "болезненная реакция на насмешку"
       ],
-      "publicSourceIds": []
+      "publicSourceIds": [],
+      "teaser": "Как в интернете называют бурную реакцию на обидную шутку."
     },
     {
       "id": "nen-bed-rotting",
@@ -1356,7 +1381,8 @@
       "publicSourceIds": [
         "nen-camping"
       ],
-      "exampleKind": "illustrative"
+      "exampleKind": "illustrative",
+      "teaser": "День под одеялом с телефоном и сериалами тоже получил свое название."
     },
     {
       "id": "nen-besti",
@@ -1405,7 +1431,8 @@
         "лучшая подруга"
       ],
       "publicSourceIds": [],
-      "exampleKind": "illustrative"
+      "exampleKind": "illustrative",
+      "teaser": "Ласковое обращение, которое можно услышать даже от новой знакомой."
     },
     {
       "id": "nen-beta-reader",
@@ -1451,7 +1478,8 @@
         "помощник автора с правками"
       ],
       "publicSourceIds": [],
-      "exampleKind": "illustrative"
+      "exampleKind": "illustrative",
+      "teaser": "Кто помогает автору заметить слабые места истории до публикации."
     },
     {
       "id": "nen-bias",
@@ -1497,7 +1525,8 @@
         "фаворит в корейской группе"
       ],
       "publicSourceIds": [],
-      "exampleKind": "illustrative"
+      "exampleKind": "illustrative",
+      "teaser": "Как поклонники кей-попа называют своего любимчика в группе."
     },
     {
       "id": "nen-bombardiro",
@@ -1547,7 +1576,8 @@
       "searchPhrases": [
         "крокодил самолет",
         "летающий крокодил"
-      ]
+      ],
+      "teaser": "Крокодил-бомбардировщик и другие странности итальянского брейнрота."
     },
     {
       "id": "nen-brdysh",
@@ -1587,7 +1617,8 @@
       ],
       "searchPhrases": [
         "рыба с собачьей головой"
-      ]
+      ],
+      "teaser": "Рыба с собачьей головой из абсурдной мемной вселенной."
     },
     {
       "id": "nen-brainrot",
@@ -1716,7 +1747,8 @@
       "publicSourceIds": [
         "brain"
       ],
-      "exampleKind": "illustrative"
+      "exampleKind": "illustrative",
+      "teaser": "Почему бесконечные абсурдные ролики и навязчивые мемы называют брейнротом."
     },
     {
       "id": "nen-bro",
@@ -1765,7 +1797,8 @@
         "дружище"
       ],
       "publicSourceIds": [],
-      "exampleKind": "illustrative"
+      "exampleKind": "illustrative",
+      "teaser": "Дружеское обращение, знакомое любителям англоязычного сленга."
     },
     {
       "id": "nen-backburner",
@@ -1817,7 +1850,8 @@
       "publicSourceIds": [
         "nen-backburner"
       ],
-      "exampleKind": "illustrative"
+      "exampleKind": "illustrative",
+      "teaser": "Что происходит, когда знакомого держат в романтическом запасе."
     },
     {
       "id": "nen-vibe",
@@ -1877,7 +1911,8 @@
         "приятное ощущение"
       ],
       "publicSourceIds": [],
-      "exampleKind": "illustrative"
+      "exampleKind": "illustrative",
+      "teaser": "Как одним словом описать атмосферу вечеринки или впечатление от человека."
     },
     {
       "id": "nen-vibecoding",
@@ -1978,7 +2013,8 @@
         "создавать код по текстовому запросу"
       ],
       "publicSourceIds": [],
-      "exampleKind": "illustrative"
+      "exampleKind": "illustrative",
+      "teaser": "Можно ли создать программу, объяснив нейросети свою задумку обычными словами?"
     },
     {
       "id": "nen-viper",
@@ -2019,7 +2055,8 @@
       "searchPhrases": [
         "фанат кай энджел",
         "фанат 9mice"
-      ]
+      ],
+      "teaser": "Как называют поклонников Kai Angel и 9mice и чем выделяется их стиль."
     },
     {
       "id": "nen-vanilno",
@@ -2061,7 +2098,8 @@
         "description": "Интервью 12.09.2025: филолог прямо называет употребление редеющим."
       },
       "addedAt": "2026-12-12",
-      "publicSourceIds": []
+      "publicSourceIds": [],
+      "teaser": "Когда романтика кажется чересчур сладкой."
     },
     {
       "id": "nen-vaporwave",
@@ -2103,7 +2141,8 @@
       "searchPhrases": [
         "ретро эстетика",
         "неон и старые компьютеры"
-      ]
+      ],
+      "teaser": "Неон, старые компьютеры и ностальгия по цифровому прошлому."
     },
     {
       "id": "nen-vinishko-tyan",
@@ -2143,7 +2182,8 @@
       "addedAt": "2026-12-12",
       "publicSourceIds": [
         "nen-poetcore"
-      ]
+      ],
+      "teaser": "Узнаваемый интернет-типаж второй половины 2010-х."
     },
     {
       "id": "nen-vozdukhan",
@@ -2212,7 +2252,8 @@
       "publicSourceIds": [
         "words"
       ],
-      "exampleKind": "illustrative"
+      "exampleKind": "illustrative",
+      "teaser": "Как называют любителя громких обещаний, за которыми мало дела."
     },
     {
       "id": "nen-vpisat",
@@ -2249,7 +2290,8 @@
         "checkedAt": "2026-12-13",
         "note": "Слово перечислено под заголовком «1980-е годы»."
       },
-      "publicSourceIds": []
+      "publicSourceIds": [],
+      "teaser": "Как раньше просили приютить на ночь в молодежной компании."
     },
     {
       "id": "nen-generit",
@@ -2314,7 +2356,8 @@
         "создать изображение с помощью ии"
       ],
       "publicSourceIds": [],
-      "exampleKind": "illustrative"
+      "exampleKind": "illustrative",
+      "teaser": "Что сегодня генерят с помощью нейросетей и без них."
     },
     {
       "id": "nen-geek",
@@ -2362,7 +2405,8 @@
         "знаток игр"
       ],
       "publicSourceIds": [],
-      "exampleKind": "illustrative"
+      "exampleKind": "illustrative",
+      "teaser": "Как называют людей, которые могут часами говорить о любимом увлечении."
     },
     {
       "id": "nen-glow-up",
@@ -2412,7 +2456,8 @@
         "похорошел"
       ],
       "publicSourceIds": [],
-      "exampleKind": "illustrative"
+      "exampleKind": "illustrative",
+      "teaser": "Как подростки обсуждают заметные преображения на фотографиях."
     },
     {
       "id": "nen-glubokiy-lor",
@@ -2457,7 +2502,8 @@
       "publicSourceIds": [
         "glossary"
       ],
-      "exampleKind": "illustrative"
+      "exampleKind": "illustrative",
+      "teaser": "Когда у истории человека или персонажа обнаруживается обширная предыстория."
     },
     {
       "id": "nen-go",
@@ -2507,7 +2553,8 @@
         "пойдем вместе"
       ],
       "publicSourceIds": [],
-      "exampleKind": "illustrative"
+      "exampleKind": "illustrative",
+      "teaser": "Короткое приглашение, после которого можно сразу отправляться гулять или играть."
     },
     {
       "id": "nen-goblincore",
@@ -2548,7 +2595,8 @@
         "эстетика грибов и мха",
         "люблю лесные находки"
       ],
-      "publicSourceIds": []
+      "publicSourceIds": [],
+      "teaser": "Мох, грибы и лесные находки как источник вдохновения для целой эстетики."
     },
     {
       "id": "nen-gosting",
@@ -2603,7 +2651,8 @@
         "игнорирует переписку"
       ],
       "publicSourceIds": [],
-      "exampleKind": "illustrative"
+      "exampleKind": "illustrative",
+      "teaser": "Почему человек может внезапно исчезнуть из переписки без объяснений."
     },
     {
       "id": "nen-grabli",
@@ -2642,7 +2691,8 @@
         "checkedAt": "2026-12-13",
         "note": "Слово перечислено под заголовком «1980-е годы»."
       },
-      "publicSourceIds": []
+      "publicSourceIds": [],
+      "teaser": "Как в шутку называли собственные неуклюжие руки."
     },
     {
       "id": "nen-grinflag",
@@ -2692,7 +2742,8 @@
         "хороший сигнал в отношениях"
       ],
       "publicSourceIds": [],
-      "exampleKind": "illustrative"
+      "exampleKind": "illustrative",
+      "teaser": "Какие поступки человека дают повод доверять ему больше."
     },
     {
       "id": "nen-grannycore",
@@ -2743,7 +2794,8 @@
       ],
       "publicSourceIds": [
         "granny"
-      ]
+      ],
+      "teaser": "Почему рукоделие, выпечка и садоводство стали частью молодежной эстетики."
     },
     {
       "id": "nen-gatsbing",
@@ -2786,7 +2838,8 @@
         "сторис для того кто нравится",
         "хочу чтобы краш увидел фотографию"
       ],
-      "publicSourceIds": []
+      "publicSourceIds": [],
+      "teaser": "Пост в соцсетях, который на самом деле предназначен одному человеку."
     },
     {
       "id": "nen-dumbphone",
@@ -2836,7 +2889,8 @@
       "publicSourceIds": [
         "nen-brick"
       ],
-      "exampleKind": "illustrative"
+      "exampleKind": "illustrative",
+      "teaser": "Зачем некоторые молодые люди меняют смартфон на простой телефон."
     },
     {
       "id": "nen-dead-inside",
@@ -2876,7 +2930,8 @@
       ],
       "publicSourceIds": [
         "memes"
-      ]
+      ],
+      "teaser": "Как шутливо описывают ощущение внутренней опустошенности."
     },
     {
       "id": "nen-delulu",
@@ -2937,7 +2992,8 @@
       "publicSourceIds": [
         "nen-yazyk"
       ],
-      "exampleKind": "illustrative"
+      "exampleKind": "illustrative",
+      "teaser": "Когда романтические фантазии начинают жить собственной жизнью."
     },
     {
       "id": "nen-demure",
@@ -3009,7 +3065,8 @@
         "сдержанно и аккуратно",
         "нарочитая скромность"
       ],
-      "publicSourceIds": []
+      "publicSourceIds": [],
+      "teaser": "Как подчеркнутая скромность превратилась в интернет-мем."
     },
     {
       "id": "nen-dialup",
@@ -3048,7 +3105,8 @@
         "checkedAt": "2026-12-13",
         "note": "Статья прямо относит подборку к интернету нулевых; не утверждает полного исчезновения всех слов."
       },
-      "publicSourceIds": []
+      "publicSourceIds": [],
+      "teaser": "Почему когда-то интернет и домашний телефон не могли работать одновременно."
     },
     {
       "id": "nen-dnokly",
@@ -3087,7 +3145,8 @@
         "Дноклы уже скинули домашку в чат."
       ],
       "publicSourceIds": [],
-      "exampleKind": "illustrative"
+      "exampleKind": "illustrative",
+      "teaser": "Как школьники сокращают слово «одноклассники»."
     },
     {
       "id": "nen-dofaminovy",
@@ -3150,7 +3209,8 @@
         "одежда поднимающая настроение"
       ],
       "publicSourceIds": [],
-      "exampleKind": "illustrative"
+      "exampleKind": "illustrative",
+      "teaser": "Почему яркие наряды и интерьеры стали называть дофаминовыми."
     },
     {
       "id": "nen-drabble",
@@ -3191,7 +3251,8 @@
         "короткий фанфик",
         "маленькая зарисовка про героев"
       ],
-      "publicSourceIds": []
+      "publicSourceIds": [],
+      "teaser": "Сколько слов нужно, чтобы написать крошечную историю для фандома?"
     },
     {
       "id": "nen-dratuti",
@@ -3220,7 +3281,8 @@
       ],
       "quizEligible": true,
       "addedAt": "2026-12-12",
-      "publicSourceIds": []
+      "publicSourceIds": [],
+      "teaser": "Приветствие из эпохи мемов 2010-х, которое трудно произнести серьезно."
     },
     {
       "id": "nen-dropnut-lor",
@@ -3265,7 +3327,8 @@
       "publicSourceIds": [
         "glossary"
       ],
-      "exampleKind": "illustrative"
+      "exampleKind": "illustrative",
+      "teaser": "Как называют неожиданное признание о собственном прошлом."
     },
     {
       "id": "nen-ezdit-po-usham",
@@ -3302,7 +3365,8 @@
         "checkedAt": "2026-12-13",
         "note": "Слово перечислено под заголовком «1980-е годы»."
       },
-      "publicSourceIds": []
+      "publicSourceIds": [],
+      "teaser": "Когда собеседник слишком долго уговаривает или морочит голову."
     },
     {
       "id": "nen-zalutat",
@@ -3352,7 +3416,8 @@
         "найти ценный предмет"
       ],
       "publicSourceIds": [],
-      "exampleKind": "illustrative"
+      "exampleKind": "illustrative",
+      "teaser": "Как игровое слово стало обозначать удачную покупку или находку."
     },
     {
       "id": "nen-zumer",
@@ -3413,7 +3478,8 @@
         "поколение z",
         "поколение зет",
         "поколение смартфонов"
-      ]
+      ],
+      "teaser": "Кого относят к поколению Z и почему границы поколений условны."
     },
     {
       "id": "nen-igrok",
@@ -3455,7 +3521,8 @@
       ],
       "publicSourceIds": [
         "glossary"
-      ]
+      ],
+      "teaser": "Как игровая логика переносится на представление о собственной жизни."
     },
     {
       "id": "nen-izi",
@@ -3505,7 +3572,8 @@
         "пустяковое дело"
       ],
       "publicSourceIds": [],
-      "exampleKind": "illustrative"
+      "exampleKind": "illustrative",
+      "teaser": "Как сказать, что контрольная далась без особых усилий."
     },
     {
       "id": "nen-iishka",
@@ -3567,7 +3635,8 @@
         "чат бот"
       ],
       "publicSourceIds": [],
-      "exampleKind": "illustrative"
+      "exampleKind": "illustrative",
+      "teaser": "Разговорное прозвище искусственного интеллекта и нейросетей."
     },
     {
       "id": "nen-imba",
@@ -3638,7 +3707,8 @@
       "publicSourceIds": [
         "memes"
       ],
-      "exampleKind": "illustrative"
+      "exampleKind": "illustrative",
+      "teaser": "Почему игровым словом хвалят удачные вещи и поступки."
     },
     {
       "id": "nen-imho",
@@ -3677,7 +3747,8 @@
         "checkedAt": "2026-12-13",
         "note": "Статья прямо относит подборку к интернету нулевых; не утверждает полного исчезновения всех слов."
       },
-      "publicSourceIds": []
+      "publicSourceIds": [],
+      "teaser": "Как в переписке обозначали собственное мнение еще до современных соцсетей."
     },
     {
       "id": "nen-investitsiya-v-lor",
@@ -3722,7 +3793,8 @@
       "publicSourceIds": [
         "glossary"
       ],
-      "exampleKind": "illustrative"
+      "exampleKind": "illustrative",
+      "teaser": "Стоит ли ввязаться в приключение ради истории, которую потом можно рассказать?"
     },
     {
       "id": "nen-italian-brainrot",
@@ -3795,7 +3867,8 @@
       "publicSourceIds": [
         "nen-brain-characters"
       ],
-      "exampleKind": "illustrative"
+      "exampleKind": "illustrative",
+      "teaser": "Откуда взялись абсурдные существа с псевдоитальянскими именами."
     },
     {
       "id": "nen-coverdance",
@@ -3841,7 +3914,8 @@
         "танцевальный кавер"
       ],
       "publicSourceIds": [],
-      "exampleKind": "illustrative"
+      "exampleKind": "illustrative",
+      "teaser": "Как поклонники повторяют танцы любимых артистов."
     },
     {
       "id": "nen-kamchatka",
@@ -3877,7 +3951,8 @@
       ],
       "quizEligible": true,
       "addedAt": "2026-12-12",
-      "publicSourceIds": []
+      "publicSourceIds": [],
+      "teaser": "Почему задние парты получили географическое прозвище."
     },
     {
       "id": "nen-canon",
@@ -3922,7 +3997,8 @@
         "как было в оригинальном произведении"
       ],
       "publicSourceIds": [],
-      "exampleKind": "illustrative"
+      "exampleKind": "illustrative",
+      "teaser": "Как фанаты отличают события оригинального произведения от собственных версий."
     },
     {
       "id": "nen-kapusta",
@@ -3972,7 +4048,8 @@
       "publicSourceIds": [],
       "searchPhrases": [
         "деньги"
-      ]
+      ],
+      "teaser": "Одно из старых шутливых названий денег."
     },
     {
       "id": "nen-kpop-card",
@@ -4014,7 +4091,8 @@
         "фотокарточка айдола",
         "коллекционная карточка певца"
       ],
-      "publicSourceIds": []
+      "publicSourceIds": [],
+      "teaser": "Почему поклонники кей-попа коллекционируют маленькие фотографии артистов."
     },
     {
       "id": "nen-katka",
@@ -4057,7 +4135,8 @@
         "еще одна игра"
       ],
       "publicSourceIds": [],
-      "exampleKind": "illustrative"
+      "exampleKind": "illustrative",
+      "teaser": "Что предлагают друзья, когда зовут сыграть еще одну катку."
     },
     {
       "id": "nen-kpop",
@@ -4104,7 +4183,8 @@
         "корейские музыкальные группы"
       ],
       "publicSourceIds": [],
-      "exampleKind": "illustrative"
+      "exampleKind": "illustrative",
+      "teaser": "Музыка, хореография и особая культура поклонников корейских артистов."
     },
     {
       "id": "nen-kidcore",
@@ -4145,7 +4225,8 @@
         "детская яркая эстетика",
         "одежда с игрушечными рисунками"
       ],
-      "publicSourceIds": []
+      "publicSourceIds": [],
+      "teaser": "Как игрушки и мультфильмы вдохновляют взрослые образы."
     },
     {
       "id": "nen-kinn-list",
@@ -4185,7 +4266,8 @@
       ],
       "publicSourceIds": [
         "words"
-      ]
+      ],
+      "teaser": "Зачем фанаты составляют списки персонажей, похожих на них самих."
     },
     {
       "id": "nen-kinnit",
@@ -4233,7 +4315,8 @@
       "publicSourceIds": [
         "words"
       ],
-      "exampleKind": "illustrative"
+      "exampleKind": "illustrative",
+      "teaser": "Что значит узнать собственный характер в любимом герое."
     },
     {
       "id": "nen-keyboard-smash",
@@ -4278,7 +4361,8 @@
       "publicSourceIds": [
         "nen-generation-culture"
       ],
-      "exampleKind": "illustrative"
+      "exampleKind": "illustrative",
+      "teaser": "Почему вместо смайлика в чате иногда появляется россыпь случайных букв."
     },
     {
       "id": "nen-clanker",
@@ -4364,7 +4448,8 @@
         "насмешка над нейросетью"
       ],
       "publicSourceIds": [],
-      "exampleKind": "illustrative"
+      "exampleKind": "illustrative",
+      "teaser": "Как прозвище дроидов из «Звездных войн» перекочевало в разговоры об ИИ."
     },
     {
       "id": "nen-klassuha",
@@ -4400,7 +4485,8 @@
       ],
       "quizEligible": true,
       "addedAt": "2026-12-12",
-      "publicSourceIds": []
+      "publicSourceIds": [],
+      "teaser": "Фамильярное школьное прозвище классной руководительницы."
     },
     {
       "id": "nen-clean-girl",
@@ -4452,7 +4538,8 @@
         "минималистичный ухоженный образ",
         "аккуратная прическа и неброская одежда"
       ],
-      "publicSourceIds": []
+      "publicSourceIds": [],
+      "teaser": "Гладкая прическа, неброский макияж и эстетика подчеркнутой ухоженности."
     },
     {
       "id": "nen-cleantok",
@@ -4500,7 +4587,8 @@
       "publicSourceIds": [
         "nen-cleantok"
       ],
-      "exampleKind": "illustrative"
+      "exampleKind": "illustrative",
+      "teaser": "Почему ролики об уборке собирают зрителей в TikTok."
     },
     {
       "id": "nen-komfortik",
@@ -4548,7 +4636,8 @@
         "человек рядом с которым хорошо"
       ],
       "publicSourceIds": [],
-      "exampleKind": "illustrative"
+      "exampleKind": "illustrative",
+      "teaser": "Как называют человека или героя, рядом с которым становится спокойнее."
     },
     {
       "id": "nen-cottagecore",
@@ -4590,7 +4679,8 @@
       ],
       "publicSourceIds": [
         "granny"
-      ]
+      ],
+      "teaser": "Цветочные платья, садоводство и мечты о сельской жизни."
     },
     {
       "id": "nen-crush",
@@ -4645,7 +4735,8 @@
         "любимый актер"
       ],
       "publicSourceIds": [],
-      "exampleKind": "illustrative"
+      "exampleKind": "illustrative",
+      "teaser": "Как подростки называют человека, который им очень нравится."
     },
     {
       "id": "nen-cringe",
@@ -4693,7 +4784,8 @@
         "стыдоба"
       ],
       "publicSourceIds": [],
-      "exampleKind": "illustrative"
+      "exampleKind": "illustrative",
+      "teaser": "Что говорят, когда за чужой поступок становится неловко."
     },
     {
       "id": "nen-creepy",
@@ -4742,7 +4834,8 @@
         "страшноватый"
       ],
       "publicSourceIds": [],
-      "exampleKind": "illustrative"
+      "exampleKind": "illustrative",
+      "teaser": "Как описать картинку или историю, от которой становится жутко."
     },
     {
       "id": "nen-crossover",
@@ -4787,7 +4880,8 @@
         "объединение двух вымышленных миров"
       ],
       "publicSourceIds": [],
-      "exampleKind": "illustrative"
+      "exampleKind": "illustrative",
+      "teaser": "Что будет, если герои разных произведений встретятся в одной истории?"
     },
     {
       "id": "nen-kun",
@@ -4827,7 +4921,8 @@
         "description": "Интервью 12.09.2025: филолог прямо называет употребление редеющим."
       },
       "addedAt": "2026-12-12",
-      "publicSourceIds": []
+      "publicSourceIds": [],
+      "teaser": "Как японское обращение стало частью русскоязычного аниме-сленга."
     },
     {
       "id": "nen-catfishing",
@@ -4874,7 +4969,8 @@
         "обман при онлайн знакомстве"
       ],
       "publicSourceIds": [],
-      "exampleKind": "illustrative"
+      "exampleKind": "illustrative",
+      "teaser": "Что скрывается за чужими фотографиями в анкете онлайн-знакомств."
     },
     {
       "id": "nen-lightstick",
@@ -4920,7 +5016,8 @@
         "фонарик фаната группы"
       ],
       "publicSourceIds": [],
-      "exampleKind": "illustrative"
+      "exampleKind": "illustrative",
+      "teaser": "Зачем поклонники музыкальных групп берут на концерты особые фонарики."
     },
     {
       "id": "nen-larpit",
@@ -4978,7 +5075,8 @@
       "publicSourceIds": [
         "words"
       ],
-      "exampleKind": "illustrative"
+      "exampleKind": "illustrative",
+      "teaser": "Как в интернет-спорах высмеивают человека, который примеряет чужой образ."
     },
     {
       "id": "nen-flip-phone-summer",
@@ -5033,7 +5131,8 @@
       "publicSourceIds": [
         "nen-analog-tech"
       ],
-      "exampleKind": "illustrative"
+      "exampleKind": "illustrative",
+      "teaser": "Почему на лето предлагают отказаться от смартфона в пользу раскладушки."
     },
     {
       "id": "nen-letsplay",
@@ -5079,7 +5178,8 @@
         "игра с комментариями"
       ],
       "publicSourceIds": [],
-      "exampleKind": "illustrative"
+      "exampleKind": "illustrative",
+      "teaser": "Зачем зрители смотрят, как другие люди проходят видеоигры."
     },
     {
       "id": "nen-limb",
@@ -5138,7 +5238,8 @@
         "ничего не решается"
       ],
       "publicSourceIds": [],
-      "exampleKind": "illustrative"
+      "exampleKind": "illustrative",
+      "teaser": "Как называют ситуацию, в которой все зависло и ничего не решается."
     },
     {
       "id": "nen-lirili-larila",
@@ -5190,7 +5291,8 @@
       "searchPhrases": [
         "слон кактус",
         "слон в шлепанцах"
-      ]
+      ],
+      "teaser": "Слон, кактус и шлепанцы в одном персонаже брейнрота."
     },
     {
       "id": "nen-lol",
@@ -5235,7 +5337,8 @@
         "вот это прикол"
       ],
       "publicSourceIds": [],
-      "exampleKind": "illustrative"
+      "exampleKind": "illustrative",
+      "teaser": "Как старое английское сокращение стало реакцией на смешное и нелепое."
     },
     {
       "id": "nen-lor",
@@ -5307,7 +5410,8 @@
       "publicSourceIds": [
         "glossary"
       ],
-      "exampleKind": "illustrative"
+      "exampleKind": "illustrative",
+      "teaser": "Что нужно знать о прошлом героя или знакомого, чтобы понять его поступки."
     },
     {
       "id": "nen-looksmaxxing",
@@ -5402,7 +5506,8 @@
       ],
       "publicSourceIds": [
         "glossary"
-      ]
+      ],
+      "teaser": "Что подростки обсуждают в сообществах, посвященных улучшению внешности."
     },
     {
       "id": "nen-lytdybr",
@@ -5439,7 +5544,8 @@
         "checkedAt": "2026-12-13",
         "note": "Статья прямо относит подборку к интернету нулевых; не утверждает полного исчезновения всех слов."
       },
-      "publicSourceIds": []
+      "publicSourceIds": [],
+      "teaser": "Как ошибка раскладки подарила старому Рунету название дневниковой записи."
     },
     {
       "id": "nen-mb",
@@ -5486,7 +5592,8 @@
         "не исключено"
       ],
       "publicSourceIds": [],
-      "exampleKind": "illustrative"
+      "exampleKind": "illustrative",
+      "teaser": "Как сократить «может быть» до двух букв."
     },
     {
       "id": "nen-maknae",
@@ -5528,7 +5635,8 @@
         "младший участник группы",
         "самый молодой в кей поп группе"
       ],
-      "publicSourceIds": []
+      "publicSourceIds": [],
+      "teaser": "Как называют самого младшего участника корейской музыкальной группы."
     },
     {
       "id": "nen-maxxing",
@@ -5597,7 +5705,8 @@
       "publicSourceIds": [
         "maxxing"
       ],
-      "exampleKind": "illustrative"
+      "exampleKind": "illustrative",
+      "teaser": "Почему к привычным занятиям в интернете добавляют окончание «максинг»."
     },
     {
       "id": "nen-sidequest-maxxing",
@@ -5649,7 +5758,8 @@
       ],
       "publicSourceIds": [
         "nen-sidequests"
-      ]
+      ],
+      "teaser": "Как превратить свободный день в череду маленьких приключений."
     },
     {
       "id": "nen-manifest",
@@ -5712,7 +5822,8 @@
         "представлять желаемое будущее"
       ],
       "publicSourceIds": [],
-      "exampleKind": "illustrative"
+      "exampleKind": "illustrative",
+      "teaser": "Что имеют в виду, когда предлагают мысленно притянуть желаемое будущее."
     },
     {
       "id": "nen-mahach",
@@ -5749,7 +5860,8 @@
         "checkedAt": "2026-12-13",
         "note": "Слово перечислено под заголовком «1980-е годы»."
       },
-      "publicSourceIds": []
+      "publicSourceIds": [],
+      "teaser": "Разговорное название драки или шумной перепалки."
     },
     {
       "id": "nen-merch",
@@ -5797,7 +5909,8 @@
         "сувениры с логотипом артиста"
       ],
       "publicSourceIds": [],
-      "exampleKind": "illustrative"
+      "exampleKind": "illustrative",
+      "teaser": "Что покупают поклонники, когда хотят носить символику любимого артиста."
     },
     {
       "id": "nen-mid",
@@ -5839,7 +5952,8 @@
         "на троечку"
       ],
       "publicSourceIds": [],
-      "exampleKind": "illustrative"
+      "exampleKind": "illustrative",
+      "teaser": "Как отзываются о фильме или песне, которые ничем не впечатлили."
     },
     {
       "id": "nen-micro-retirement",
@@ -5883,7 +5997,8 @@
       ],
       "publicSourceIds": [
         "nen-generation-culture"
-      ]
+      ],
+      "teaser": "Зачем молодые люди откладывают деньги на длительные перерывы в работе."
     },
     {
       "id": "nen-millennial-pause",
@@ -5938,7 +6053,8 @@
       ],
       "publicSourceIds": [
         "nen-generation-culture"
-      ]
+      ],
+      "teaser": "Над какой привычкой взрослых в начале видеороликов шутят подростки."
     },
     {
       "id": "nen-minus-vibe",
@@ -5985,7 +6101,8 @@
       "publicSourceIds": [
         "memes"
       ],
-      "exampleKind": "illustrative"
+      "exampleKind": "illustrative",
+      "teaser": "Что говорят, когда кто-то испортил всю атмосферу."
     },
     {
       "id": "nen-mogging",
@@ -6082,7 +6199,8 @@
       "publicSourceIds": [
         "words"
       ],
-      "exampleKind": "illustrative"
+      "exampleKind": "illustrative",
+      "teaser": "Как в мемах называют ситуацию, когда один человек или даже кот затмевает остальных."
     },
     {
       "id": "nen-mood",
@@ -6122,7 +6240,8 @@
         "настроение дня"
       ],
       "publicSourceIds": [],
-      "exampleKind": "illustrative"
+      "exampleKind": "illustrative",
+      "teaser": "Как одной картинкой передать свое сегодняшнее настроение."
     },
     {
       "id": "nen-mewing",
@@ -6186,7 +6305,8 @@
       ],
       "publicSourceIds": [
         "aura"
-      ]
+      ],
+      "teaser": "Почему подростки показывают на челюсть и демонстративно молчат."
     },
     {
       "id": "nen-nisheviy",
@@ -6254,7 +6374,8 @@
       "publicSourceIds": [
         "words"
       ],
-      "exampleKind": "illustrative"
+      "exampleKind": "illustrative",
+      "teaser": "Как редкое увлечение становится поводом подчеркнуть свою особенность."
     },
     {
       "id": "nen-nonna-maxxing",
@@ -6328,7 +6449,8 @@
       "publicSourceIds": [
         "nonna"
       ],
-      "exampleKind": "illustrative"
+      "exampleKind": "illustrative",
+      "teaser": "Почему молодежь вдохновляется неспешной жизнью итальянских бабушек."
     },
     {
       "id": "nen-normis",
@@ -6386,7 +6508,8 @@
       "publicSourceIds": [
         "glossary"
       ],
-      "exampleKind": "illustrative"
+      "exampleKind": "illustrative",
+      "teaser": "Как в субкультурах называют людей с вполне обычными вкусами."
     },
     {
       "id": "nen-no-cap",
@@ -6427,7 +6550,8 @@
         "не обманываю"
       ],
       "publicSourceIds": [],
-      "exampleKind": "illustrative"
+      "exampleKind": "illustrative",
+      "teaser": "Как заверить собеседника, что говоришь совершенно серьезно."
     },
     {
       "id": "nen-noob",
@@ -6473,7 +6597,8 @@
         "неопытный новичок"
       ],
       "publicSourceIds": [],
-      "exampleKind": "illustrative"
+      "exampleKind": "illustrative",
+      "teaser": "Что могут услышать новички в игровом чате."
     },
     {
       "id": "nen-oversharing",
@@ -6521,7 +6646,8 @@
         "излишняя откровенность"
       ],
       "publicSourceIds": [],
-      "exampleKind": "illustrative"
+      "exampleKind": "illustrative",
+      "teaser": "Когда откровенность в разговоре становится чрезмерной."
     },
     {
       "id": "nen-okak",
@@ -6565,7 +6691,8 @@
       "publicSourceIds": [
         "memes"
       ],
-      "exampleKind": "illustrative"
+      "exampleKind": "illustrative",
+      "teaser": "Кот в капюшоне и короткая реакция на неожиданность."
     },
     {
       "id": "nen-olbanskiy",
@@ -6605,7 +6732,8 @@
         "checkedAt": "2026-12-13",
         "note": "Статья прямо относит подборку к интернету нулевых; не утверждает полного исчезновения всех слов."
       },
-      "publicSourceIds": []
+      "publicSourceIds": [],
+      "teaser": "Как пользователи старого Рунета намеренно коверкали слова."
     },
     {
       "id": "nen-orbiting",
@@ -6650,7 +6778,8 @@
         "следит за мной в соцсетях после расставания"
       ],
       "publicSourceIds": [],
-      "exampleKind": "illustrative"
+      "exampleKind": "illustrative",
+      "teaser": "Почему бывший собеседник исчезает из чата, но продолжает смотреть сторис."
     },
     {
       "id": "nen-original",
@@ -6695,7 +6824,8 @@
         "собственные герои и мир"
       ],
       "publicSourceIds": [],
-      "exampleKind": "illustrative"
+      "exampleKind": "illustrative",
+      "teaser": "Как на фанатских площадках называют истории с полностью авторскими героями."
     },
     {
       "id": "nen-oru",
@@ -6741,7 +6871,8 @@
         "очень смешно"
       ],
       "publicSourceIds": [],
-      "exampleKind": "illustrative"
+      "exampleKind": "illustrative",
+      "teaser": "Почему в комментариях пишут «ору», даже когда никто не кричит."
     },
     {
       "id": "nen-ohaeshechki",
@@ -6782,7 +6913,8 @@
       "publicSourceIds": [
         "words"
       ],
-      "exampleKind": "illustrative"
+      "exampleKind": "illustrative",
+      "teaser": "Шутливое приветствие с отсылкой к аниме «Наруто»."
     },
     {
       "id": "nen-pal",
@@ -6829,7 +6961,8 @@
         "контрафактная одежда"
       ],
       "publicSourceIds": [],
-      "exampleKind": "illustrative"
+      "exampleKind": "illustrative",
+      "teaser": "Как называют вещи, которые только притворяются продукцией известного бренда."
     },
     {
       "id": "nen-parasocial",
@@ -6897,7 +7030,8 @@
         "отношения с кумиром без знакомства"
       ],
       "publicSourceIds": [],
-      "exampleKind": "illustrative"
+      "exampleKind": "illustrative",
+      "teaser": "Почему зрителю может казаться, что он близко знаком с любимым блогером."
     },
     {
       "id": "nen-pickme",
@@ -6945,7 +7079,8 @@
         "ищет мужского одобрения унижая девушек",
         "выделяется на фоне других девушек ради парней"
       ],
-      "publicSourceIds": []
+      "publicSourceIds": [],
+      "teaser": "Как в соцсетях высмеивают демонстративное стремление понравиться парням."
     },
     {
       "id": "nen-plus-vibe",
@@ -6992,7 +7127,8 @@
       "publicSourceIds": [
         "memes"
       ],
-      "exampleKind": "illustrative"
+      "exampleKind": "illustrative",
+      "teaser": "Что говорят о человеке или событии, которое улучшило атмосферу."
     },
     {
       "id": "nen-side-quest",
@@ -7052,7 +7188,8 @@
       "publicSourceIds": [
         "nen-sidequests"
       ],
-      "exampleKind": "illustrative"
+      "exampleKind": "illustrative",
+      "teaser": "Как игровое задание стало названием маленького приключения в обычной жизни."
     },
     {
       "id": "nen-pov",
@@ -7112,7 +7249,8 @@
         "мем от первого лица"
       ],
       "publicSourceIds": [],
-      "exampleKind": "illustrative"
+      "exampleKind": "illustrative",
+      "teaser": "Что означает подпись POV в начале короткого ролика."
     },
     {
       "id": "nen-pon",
@@ -7156,7 +7294,8 @@
         "понятно"
       ],
       "publicSourceIds": [],
-      "exampleKind": "illustrative"
+      "exampleKind": "illustrative",
+      "teaser": "Как в переписке сокращают подтверждение того, что все понятно."
     },
     {
       "id": "nen-postironiya",
@@ -7205,7 +7344,8 @@
       "publicSourceIds": [
         "nen-brain-characters"
       ],
-      "exampleKind": "illustrative"
+      "exampleKind": "illustrative",
+      "teaser": "Почему иногда невозможно понять, шутит человек или говорит всерьез."
     },
     {
       "id": "nen-touch-grass",
@@ -7256,7 +7396,8 @@
         "хватит сидеть в интернете"
       ],
       "publicSourceIds": [],
-      "exampleKind": "illustrative"
+      "exampleKind": "illustrative",
+      "teaser": "Что предлагают человеку, который слишком увлекся интернет-спором."
     },
     {
       "id": "nen-poetcore",
@@ -7308,7 +7449,8 @@
       ],
       "publicSourceIds": [
         "nen-poetcore"
-      ]
+      ],
+      "teaser": "Книги, блокноты и романтический образ поэта как модная эстетика."
     },
     {
       "id": "nen-prime",
@@ -7378,7 +7520,8 @@
       "publicSourceIds": [
         "glossary"
       ],
-      "exampleKind": "illustrative"
+      "exampleKind": "illustrative",
+      "teaser": "Как называют период, когда человек чувствует себя на пике возможностей."
     },
     {
       "id": "nen-prank",
@@ -7424,7 +7567,8 @@
         "разыграть друга"
       ],
       "publicSourceIds": [],
-      "exampleKind": "illustrative"
+      "exampleKind": "illustrative",
+      "teaser": "Почему в роликах с розыгрышами так важна реакция участников."
     },
     {
       "id": "nen-prompt",
@@ -7508,7 +7652,8 @@
         "текст запроса нейросети"
       ],
       "publicSourceIds": [],
-      "exampleKind": "illustrative"
+      "exampleKind": "illustrative",
+      "teaser": "Как объяснить нейросети, какой результат от нее нужен."
     },
     {
       "id": "nen-proof",
@@ -7557,7 +7702,8 @@
         "чем докажешь"
       ],
       "publicSourceIds": [],
-      "exampleKind": "illustrative"
+      "exampleKind": "illustrative",
+      "teaser": "Что просят предъявить, когда сомневаются в чужих словах."
     },
     {
       "id": "nen-pupupu",
@@ -7621,7 +7767,8 @@
         "замешательство после новости"
       ],
       "publicSourceIds": [],
-      "exampleKind": "illustrative"
+      "exampleKind": "illustrative",
+      "teaser": "Как передать замешательство, когда подходящих слов пока нет."
     },
     {
       "id": "nen-redflag",
@@ -7693,7 +7840,8 @@
         "неприятный звоночек"
       ],
       "publicSourceIds": [],
-      "exampleKind": "illustrative"
+      "exampleKind": "illustrative",
+      "teaser": "Какие признаки в поведении человека могут насторожить."
     },
     {
       "id": "nen-ragebait",
@@ -7773,7 +7921,8 @@
         "провокация ради возмущения"
       ],
       "publicSourceIds": [],
-      "exampleKind": "illustrative"
+      "exampleKind": "illustrative",
+      "teaser": "Почему авторы некоторых роликов намеренно злят зрителей."
     },
     {
       "id": "nen-rizz",
@@ -7856,7 +8005,8 @@
         "романтическое обаяние"
       ],
       "publicSourceIds": [],
-      "exampleKind": "illustrative"
+      "exampleKind": "illustrative",
+      "teaser": "Как подростки называют способность обаять человека при знакомстве."
     },
     {
       "id": "nen-roman-empire",
@@ -7922,7 +8072,8 @@
         "любимая тема размышлений"
       ],
       "publicSourceIds": [],
-      "exampleKind": "illustrative"
+      "exampleKind": "illustrative",
+      "teaser": "Как историческая тема стала мемом о мыслях, к которым постоянно возвращаются."
     },
     {
       "id": "nen-romantasy",
@@ -7994,7 +8145,8 @@
         "романтическое фэнтези"
       ],
       "publicSourceIds": [],
-      "exampleKind": "illustrative"
+      "exampleKind": "illustrative",
+      "teaser": "Что объединяет любовные истории и волшебные миры в популярном книжном жанре."
     },
     {
       "id": "nen-rawdogging",
@@ -8074,7 +8226,8 @@
       "publicSourceIds": [
         "nen-brick"
       ],
-      "exampleKind": "illustrative"
+      "exampleKind": "illustrative",
+      "teaser": "Зачем некоторые путешественники отказываются от развлечений в дороге."
     },
     {
       "id": "nen-rofl",
@@ -8122,7 +8275,8 @@
         "очень смешная шутка"
       ],
       "publicSourceIds": [],
-      "exampleKind": "illustrative"
+      "exampleKind": "illustrative",
+      "teaser": "Как английское сокращение превратилось в русское название шутки."
     },
     {
       "id": "nen-sabzh",
@@ -8161,7 +8315,8 @@
         "checkedAt": "2026-12-13",
         "note": "Статья прямо относит подборку к интернету нулевых; не утверждает полного исчезновения всех слов."
       },
-      "publicSourceIds": []
+      "publicSourceIds": [],
+      "teaser": "Как на старых форумах называли предмет обсуждения."
     },
     {
       "id": "nen-seyshn",
@@ -8201,7 +8356,8 @@
         "checkedAt": "2026-12-13",
         "note": "Слово перечислено под заголовком «1980-е годы»."
       },
-      "publicSourceIds": []
+      "publicSourceIds": [],
+      "teaser": "Как в молодежных компаниях прошлого называли музыкальные встречи."
     },
     {
       "id": "nen-semga",
@@ -8241,7 +8397,8 @@
       ],
       "searchPhrases": [
         "кролик с тигриной головой"
-      ]
+      ],
+      "teaser": "Кролик с тигриной головой из мемной вселенной Черемши."
     },
     {
       "id": "nen-sigma",
@@ -8316,7 +8473,8 @@
       ],
       "publicSourceIds": [
         "aura"
-      ]
+      ],
+      "teaser": "Почему образ невозмутимого одиночки стал поводом для множества мемов."
     },
     {
       "id": "nen-sigma-face",
@@ -8361,7 +8519,8 @@
       ],
       "publicSourceIds": [
         "nen-yazyk"
-      ]
+      ],
+      "teaser": "Откуда взялась узнаваемая гримаса, которую повторяют подростки."
     },
     {
       "id": "nen-six-seven",
@@ -8464,7 +8623,8 @@
         "6 7",
         "мем с ладонями",
         "сикс севен"
-      ]
+      ],
+      "teaser": "Почему дети повторяют «шесть-семь» и сопровождают фразу движениями рук."
     },
     {
       "id": "nen-situationship",
@@ -8536,7 +8696,8 @@
         "непонятно пара ли мы"
       ],
       "publicSourceIds": [],
-      "exampleKind": "illustrative"
+      "exampleKind": "illustrative",
+      "teaser": "Как называют романтическую связь, статус которой никто пока не определил."
     },
     {
       "id": "nen-skill",
@@ -8584,7 +8745,8 @@
         "навык игры"
       ],
       "publicSourceIds": [],
-      "exampleKind": "illustrative"
+      "exampleKind": "illustrative",
+      "teaser": "Как игровым словом оценивают чье-либо мастерство."
     },
     {
       "id": "nen-skuf",
@@ -8639,7 +8801,8 @@
       ],
       "publicSourceIds": [
         "nen-yazyk"
-      ]
+      ],
+      "teaser": "Откуда берется насмешливое прозвище для мужчины, которого считают неухоженным."
     },
     {
       "id": "nen-slop",
@@ -8753,7 +8916,8 @@
         "низкокачественный нейросетевой контент"
       ],
       "publicSourceIds": [],
-      "exampleKind": "illustrative"
+      "exampleKind": "illustrative",
+      "teaser": "Как называют низкокачественные картинки и ролики, массово созданные ИИ."
     },
     {
       "id": "nen-slay",
@@ -8802,7 +8966,8 @@
         "красотка"
       ],
       "publicSourceIds": [],
-      "exampleKind": "illustrative"
+      "exampleKind": "illustrative",
+      "teaser": "Как одним словом восторженно похвалить чужой образ или поступок."
     },
     {
       "id": "nen-smellmaxxing",
@@ -8845,7 +9010,8 @@
       ],
       "publicSourceIds": [
         "maxxing"
-      ]
+      ],
+      "teaser": "Почему уход за собой и выбор парфюма тоже стали разновидностью максинга."
     },
     {
       "id": "nen-solo-maxxing",
@@ -8897,7 +9063,8 @@
       "publicSourceIds": [
         "solo"
       ],
-      "exampleKind": "illustrative"
+      "exampleKind": "illustrative",
+      "teaser": "Как в соцсетях называют осознанное увлечение самостоятельной жизнью без пары."
     },
     {
       "id": "nen-soft-grunge",
@@ -8938,7 +9105,8 @@
         "мягкий гранж",
         "клетчатые рубашки и темный макияж"
       ],
-      "publicSourceIds": []
+      "publicSourceIds": [],
+      "teaser": "Темный макияж, клетчатые рубашки и романтическая версия гранжа."
     },
     {
       "id": "nen-softmaxxing",
@@ -8982,7 +9150,8 @@
       ],
       "publicSourceIds": [
         "maxxing"
-      ]
+      ],
+      "teaser": "Какие повседневные способы улучшения внешности обсуждают сторонники софтмаксинга."
     },
     {
       "id": "nen-steklo",
@@ -9028,7 +9197,8 @@
         "плачу над судьбой персонажей"
       ],
       "publicSourceIds": [],
-      "exampleKind": "illustrative"
+      "exampleKind": "illustrative",
+      "teaser": "Почему фанаты называют особенно печальные истории стеклом."
     },
     {
       "id": "nen-tashcher",
@@ -9075,7 +9245,8 @@
         "сильный игрок спас команду"
       ],
       "publicSourceIds": [],
-      "exampleKind": "illustrative"
+      "exampleKind": "illustrative",
+      "teaser": "Как называют игрока, который помогает всей команде победить."
     },
     {
       "id": "nen-brick",
@@ -9117,7 +9288,8 @@
       ],
       "publicSourceIds": [
         "nen-brick"
-      ]
+      ],
+      "teaser": "Как отдельное устройство помогает ограничить доступ к приложениям смартфона."
     },
     {
       "id": "nen-dark-academia",
@@ -9158,7 +9330,8 @@
         "эстетика старого университета",
         "готические библиотеки и классическая литература"
       ],
-      "publicSourceIds": []
+      "publicSourceIds": [],
+      "teaser": "Старые университеты, книги и готические здания как модная эстетика."
     },
     {
       "id": "nen-tilt",
@@ -9212,7 +9385,8 @@
       "publicSourceIds": [
         "nen-yazyk"
       ],
-      "exampleKind": "illustrative"
+      "exampleKind": "illustrative",
+      "teaser": "Что происходит, когда раздражение после неудачи мешает спокойно играть."
     },
     {
       "id": "nen-topikstarter",
@@ -9252,7 +9426,8 @@
         "checkedAt": "2026-12-13",
         "note": "Статья прямо относит подборку к интернету нулевых; не утверждает полного исчезновения всех слов."
       },
-      "publicSourceIds": []
+      "publicSourceIds": [],
+      "teaser": "Как называли автора новой темы на интернет-форуме."
     },
     {
       "id": "nen-tralalero",
@@ -9303,7 +9478,8 @@
       "searchPhrases": [
         "акула в кроссовках",
         "трехногая акула"
-      ]
+      ],
+      "teaser": "Трехногая акула в кроссовках: один из самых узнаваемых героев брейнрота."
     },
     {
       "id": "nen-trevozhnik",
@@ -9366,7 +9542,8 @@
         "беспокоюсь по любому поводу"
       ],
       "publicSourceIds": [],
-      "exampleKind": "illustrative"
+      "exampleKind": "illustrative",
+      "teaser": "Как в разговоре называют человека, который часто беспокоится заранее."
     },
     {
       "id": "nen-trainee",
@@ -9412,7 +9589,8 @@
         "стажер музыкального агентства"
       ],
       "publicSourceIds": [],
-      "exampleKind": "illustrative"
+      "exampleKind": "illustrative",
+      "teaser": "Как называют будущих звезд кей-попа во время обучения в агентстве."
     },
     {
       "id": "nen-bathroom-camping",
@@ -9480,7 +9658,8 @@
       "publicSourceIds": [
         "nen-camping"
       ],
-      "exampleKind": "illustrative"
+      "exampleKind": "illustrative",
+      "teaser": "Почему короткое уединение в ванной стало темой интернет-тренда."
     },
     {
       "id": "nen-tung-sahur",
@@ -9532,7 +9711,8 @@
       "searchPhrases": [
         "деревянный человечек с дубинкой",
         "тунг сахур"
-      ]
+      ],
+      "teaser": "Деревянное существо с дубинкой из мира абсурдных мемов."
     },
     {
       "id": "nen-tyan",
@@ -9572,7 +9752,8 @@
         "description": "Интервью 12.09.2025: филолог прямо называет употребление редеющим."
       },
       "addedAt": "2026-12-12",
-      "publicSourceIds": []
+      "publicSourceIds": [],
+      "teaser": "Как японское обращение стало прозвищем девушки в Рунете."
     },
     {
       "id": "nen-upyachka",
@@ -9609,7 +9790,8 @@
         "checkedAt": "2026-12-13",
         "note": "Статья прямо относит подборку к интернету нулевых; не утверждает полного исчезновения всех слов."
       },
-      "publicSourceIds": []
+      "publicSourceIds": [],
+      "teaser": "Один из самых абсурдных уголков интернет-культуры прошлых лет."
     },
     {
       "id": "nen-fandom",
@@ -9655,7 +9837,8 @@
         "фанатское сообщество"
       ],
       "publicSourceIds": [],
-      "exampleKind": "illustrative"
+      "exampleKind": "illustrative",
+      "teaser": "Как устроены сообщества поклонников книг, игр, сериалов и артистов."
     },
     {
       "id": "nen-fancam",
@@ -9701,7 +9884,8 @@
         "камера следит за участником группы"
       ],
       "publicSourceIds": [],
-      "exampleKind": "illustrative"
+      "exampleKind": "illustrative",
+      "teaser": "Зачем на концерте снимают выступление только одного участника группы."
     },
     {
       "id": "nen-fanfic",
@@ -9748,7 +9932,8 @@
         "фанатское произведение"
       ],
       "publicSourceIds": [],
-      "exampleKind": "illustrative"
+      "exampleKind": "illustrative",
+      "teaser": "Как поклонники придумывают новые приключения знакомым героям."
     },
     {
       "id": "nen-fanchant",
@@ -9794,7 +9979,8 @@
         "кричалки на концерте"
       ],
       "publicSourceIds": [],
-      "exampleKind": "illustrative"
+      "exampleKind": "illustrative",
+      "teaser": "Почему зрители кей-поп-концертов заранее разучивают особые выкрики."
     },
     {
       "id": "nen-fairycore",
@@ -9835,7 +10021,8 @@
         "эстетика фей",
         "сказочный лес и крылья"
       ],
-      "publicSourceIds": []
+      "publicSourceIds": [],
+      "teaser": "Крылья, цветы и волшебный лес как источник вдохновения для одежды."
     },
     {
       "id": "nen-facepalm",
@@ -9883,7 +10070,8 @@
         "реакция на глупость"
       ],
       "publicSourceIds": [],
-      "exampleKind": "illustrative"
+      "exampleKind": "illustrative",
+      "teaser": "Что выражает знакомый жест с ладонью на лице."
     },
     {
       "id": "nen-friendfluence",
@@ -9938,7 +10126,8 @@
       ],
       "publicSourceIds": [
         "nen-friendfluence"
-      ]
+      ],
+      "teaser": "Как друзья становятся участниками чужих романтических знакомств."
     },
     {
       "id": "nen-friendflation",
@@ -9986,7 +10175,8 @@
       ],
       "publicSourceIds": [
         "friends"
-      ]
+      ],
+      "teaser": "Почему поддерживать дружбу становится дороже."
     },
     {
       "id": "nen-hardmaxxing",
@@ -10030,7 +10220,8 @@
       ],
       "publicSourceIds": [
         "maxxing"
-      ]
+      ],
+      "teaser": "Какие радикальные способы изменения внешности обсуждают в сообществах луксмаксеров."
     },
     {
       "id": "nen-hare",
@@ -10067,7 +10258,8 @@
         "checkedAt": "2026-12-13",
         "note": "Слово перечислено под заголовком «1980-е годы»."
       },
-      "publicSourceIds": []
+      "publicSourceIds": [],
+      "teaser": "Как фамильярно попросить собеседника прекратить что-либо делать."
     },
     {
       "id": "nen-digital-detox",
@@ -10120,7 +10312,8 @@
       "publicSourceIds": [
         "nen-brick"
       ],
-      "exampleKind": "illustrative"
+      "exampleKind": "illustrative",
+      "teaser": "Как называют временный отказ от привычных цифровых развлечений."
     },
     {
       "id": "nen-check",
@@ -10162,7 +10355,8 @@
         "глянь"
       ],
       "publicSourceIds": [],
-      "exampleKind": "illustrative"
+      "exampleKind": "illustrative",
+      "teaser": "Что значит просьба чекнуть сообщение или ссылку."
     },
     {
       "id": "nen-cheremsha",
@@ -10208,7 +10402,8 @@
       "searchPhrases": [
         "лев кролик",
         "мем с советской эстетикой"
-      ]
+      ],
+      "teaser": "Лев с кроличьими чертами из абсурдной мемной вселенной."
     },
     {
       "id": "nen-cherepa",
@@ -10248,7 +10443,8 @@
         "checkedAt": "2026-12-13",
         "note": "Слово перечислено под заголовком «1980-е годы»."
       },
-      "publicSourceIds": []
+      "publicSourceIds": [],
+      "teaser": "Как в молодежном жаргоне прошлого называли родителей."
     },
     {
       "id": "nen-chill",
@@ -10298,7 +10494,8 @@
         "расслабон"
       ],
       "publicSourceIds": [],
-      "exampleKind": "illustrative"
+      "exampleKind": "illustrative",
+      "teaser": "Как подростки называют отдых без спешки и особых планов."
     },
     {
       "id": "nen-chinazes",
@@ -10340,7 +10537,8 @@
       "publicSourceIds": [
         "nen-yazyk"
       ],
-      "exampleKind": "illustrative"
+      "exampleKind": "illustrative",
+      "teaser": "Как мемным возгласом выражают довольство происходящим."
     },
     {
       "id": "nen-cheater",
@@ -10387,7 +10585,8 @@
         "нечестно выигрывает"
       ],
       "publicSourceIds": [],
-      "exampleKind": "illustrative"
+      "exampleKind": "illustrative",
+      "teaser": "Как называют игрока, который получает преимущество нечестным способом."
     },
     {
       "id": "nen-choppelganger",
@@ -10442,7 +10641,8 @@
       ],
       "publicSourceIds": [
         "nen-choppel"
-      ]
+      ],
+      "teaser": "Почему сравнение с чужим двойником может звучать оскорбительно."
     },
     {
       "id": "nen-shestiznak",
@@ -10478,7 +10678,8 @@
         "checkedAt": "2026-12-13",
         "note": "Статья прямо относит подборку к интернету нулевых; не утверждает полного исчезновения всех слов."
       },
-      "publicSourceIds": []
+      "publicSourceIds": [],
+      "teaser": "Почему короткий номер ICQ когда-то был предметом гордости."
     },
     {
       "id": "nen-shipperit",
@@ -10524,7 +10725,8 @@
       "publicSourceIds": [
         "words"
       ],
-      "exampleKind": "illustrative"
+      "exampleKind": "illustrative",
+      "teaser": "Как поклонники придумывают романтические пары из любимых героев."
     },
     {
       "id": "nen-shneyne",
@@ -10563,7 +10765,8 @@
       "searchPhrases": [
         "ганвест мем",
         "шнейне ватафа"
-      ]
+      ],
+      "teaser": "Что выражает необычная мемная присказка рэпера Ганвеста."
     },
     {
       "id": "nen-shuher",
@@ -10602,7 +10805,8 @@
         "checkedAt": "2026-12-13",
         "note": "Слово перечислено под заголовком «1980-е годы»."
       },
-      "publicSourceIds": []
+      "publicSourceIds": [],
+      "teaser": "Как предупреждали друзей о приближении постороннего."
     },
     {
       "id": "nen-era",
@@ -10665,7 +10869,8 @@
       "publicSourceIds": [
         "glossary"
       ],
-      "exampleKind": "illustrative"
+      "exampleKind": "illustrative",
+      "teaser": "Почему новое увлечение или привычку в соцсетях называют собственной эрой."
     },
     {
       "id": "nen-emoji-moon",
@@ -10710,7 +10915,8 @@
         "саркастический намек"
       ],
       "publicSourceIds": [],
-      "exampleKind": "illustrative"
+      "exampleKind": "illustrative",
+      "teaser": "Какие намеки может передавать темная луна в переписке."
     },
     {
       "id": "nen-emoji-eyes",
@@ -10754,7 +10960,8 @@
         "что тут происходит"
       ],
       "publicSourceIds": [],
-      "exampleKind": "illustrative"
+      "exampleKind": "illustrative",
+      "teaser": "Что собеседник хочет сказать, отправляя пару глаз вместо ответа."
     },
     {
       "id": "nen-emoji-surprise",
@@ -10798,7 +11005,8 @@
         "молча смотрю в недоумении"
       ],
       "publicSourceIds": [],
-      "exampleKind": "illustrative"
+      "exampleKind": "illustrative",
+      "teaser": "Как три эмодзи изображают удивление без единого слова."
     },
     {
       "id": "nen-emoji-skull",
@@ -10846,7 +11054,8 @@
         "ржу до смерти"
       ],
       "publicSourceIds": [],
-      "exampleKind": "illustrative"
+      "exampleKind": "illustrative",
+      "teaser": "Почему череп в молодежной переписке часто сопровождает смешные сообщения."
     },
     {
       "id": "nen-emoji-nails",
@@ -10891,7 +11100,8 @@
         "уверенная поддержка"
       ],
       "publicSourceIds": [],
-      "exampleKind": "illustrative"
+      "exampleKind": "illustrative",
+      "teaser": "Как эмодзи маникюра стал способом выразить уверенность и дерзость."
     },
     {
       "id": "nen-emoji-moai",
@@ -10936,7 +11146,8 @@
         "безэмоциональная реакция на неловкость"
       ],
       "publicSourceIds": [],
-      "exampleKind": "illustrative"
+      "exampleKind": "illustrative",
+      "teaser": "Что означает каменное лицо в ответ на странную шутку."
     },
     {
       "id": "nen-emoji-cry",
@@ -10982,7 +11193,8 @@
         "очень трогательно"
       ],
       "publicSourceIds": [],
-      "exampleKind": "illustrative"
+      "exampleKind": "illustrative",
+      "teaser": "Почему поток слез в чате может означать восторг или смех."
     },
     {
       "id": "nen-emoji-upside",
@@ -11026,7 +11238,8 @@
         "ироничная улыбка в неприятной ситуации"
       ],
       "publicSourceIds": [],
-      "exampleKind": "illustrative"
+      "exampleKind": "illustrative",
+      "teaser": "Какие чувства скрываются за перевернутой улыбкой."
     },
     {
       "id": "nen-emoji-clown",
@@ -11071,7 +11284,8 @@
         "нелепый поступок"
       ],
       "publicSourceIds": [],
-      "exampleKind": "illustrative"
+      "exampleKind": "illustrative",
+      "teaser": "Когда эмодзи клоуна становится насмешкой над собой или собеседником."
     },
     {
       "id": "nen-emoji-shy",
@@ -11117,7 +11331,8 @@
         "смущенно прошу"
       ],
       "publicSourceIds": [],
-      "exampleKind": "illustrative"
+      "exampleKind": "illustrative",
+      "teaser": "Как сочетанием эмодзи изображают застенчивую просьбу."
     },
     {
       "id": "nen-emoji-melting",
@@ -11157,7 +11372,8 @@
         "неловко",
         "хочется провалиться сквозь землю"
       ],
-      "publicSourceIds": []
+      "publicSourceIds": [],
+      "teaser": "Почему тающий смайлик отправляют после неловких ситуаций."
     },
     {
       "id": "nen-emoji-cap",
@@ -11195,7 +11411,8 @@
         "вранье",
         "не верю"
       ],
-      "publicSourceIds": []
+      "publicSourceIds": [],
+      "teaser": "Как обычная синяя кепка стала обозначать вранье в англоязычном сленге."
     },
     {
       "id": "nen-emoji-thumb",
@@ -11233,7 +11450,8 @@
         "сухое согласие",
         "пассивная агрессия"
       ],
-      "publicSourceIds": []
+      "publicSourceIds": [],
+      "teaser": "Почему привычный жест одобрения иногда воспринимают как сухой ответ."
     },
     {
       "id": "nen-emoji-sparkles",
@@ -11271,7 +11489,8 @@
         "звездочки",
         "ироническое выделение"
       ],
-      "publicSourceIds": []
+      "publicSourceIds": [],
+      "teaser": "Как блестки меняют интонацию обычной фразы в переписке."
     },
     {
       "id": "nen-emoji-standing",
@@ -11309,7 +11528,8 @@
         "не знаю что сказать",
         "неловкость"
       ],
-      "publicSourceIds": []
+      "publicSourceIds": [],
+      "teaser": "Что выражает одиноко стоящий человечек в чате."
     },
     {
       "id": "nen-emoji-rose",
@@ -11347,7 +11567,8 @@
         "разбитое сердце",
         "разочарование"
       ],
-      "publicSourceIds": []
+      "publicSourceIds": [],
+      "teaser": "Как увядшей розой передают разочарование или нарочитую драму."
     },
     {
       "id": "nen-emoji-chair",
@@ -11384,7 +11605,8 @@
         "стул",
         "мем со стулом"
       ],
-      "publicSourceIds": []
+      "publicSourceIds": [],
+      "teaser": "Почему в TikTok вместо смеющегося смайлика когда-то отправляли стул."
     },
     {
       "id": "nen-emoji-flag",
@@ -11424,7 +11646,8 @@
         "тревожный сигнал",
         "подозрительное поведение"
       ],
-      "publicSourceIds": []
+      "publicSourceIds": [],
+      "teaser": "Как красным флагом отмечают подозрительные привычки и поступки."
     },
     {
       "id": "nen-emoji-pleading",
@@ -11464,7 +11687,8 @@
         "умиление",
         "ну пожалуйста"
       ],
-      "publicSourceIds": []
+      "publicSourceIds": [],
+      "teaser": "Что пытается передать собеседник смайликом с жалобными глазами."
     },
     {
       "id": "nen-emoji-heart",
@@ -11502,7 +11726,8 @@
         "мягкий отказ",
         "ирония"
       ],
-      "publicSourceIds": []
+      "publicSourceIds": [],
+      "teaser": "Почему сердечко иногда сопровождает колкость или отказ."
     },
     {
       "id": "nen-book-retreat",
@@ -11545,7 +11770,8 @@
       ],
       "publicSourceIds": [
         "nen-phone-free"
-      ]
+      ],
+      "teaser": "Зачем читатели отправляются на выходные, посвященные книгам."
     },
     {
       "id": "nen-anxiety-bag",
@@ -11585,7 +11811,8 @@
       ],
       "publicSourceIds": [
         "nen-anxiety-bag"
-      ]
+      ],
+      "teaser": "Какие вещи носят с собой, чтобы легче переносить напряженные моменты."
     },
     {
       "id": "nen-healing-fiction",
@@ -11627,7 +11854,8 @@
       ],
       "publicSourceIds": [
         "nen-anxiety-bag"
-      ]
+      ],
+      "teaser": "Почему истории о кафе, книжных магазинах и маленьких радостях выделяют в особый жанр."
     },
     {
       "id": "nen-new-2016",
@@ -11668,7 +11896,8 @@
       ],
       "publicSourceIds": [
         "nen-2016"
-      ]
+      ],
+      "teaser": "Почему пользователи соцсетей снова вспоминают моду и мемы десятилетней давности."
     },
     {
       "id": "nen-swag",
@@ -11712,7 +11941,8 @@
       ],
       "publicSourceIds": [
         "nen-swag"
-      ]
+      ],
+      "teaser": "Как хип-хоп-сленг описывает уверенность и впечатление от человека."
     },
     {
       "id": "nen-young-forty",
@@ -11753,7 +11983,8 @@
       ],
       "publicSourceIds": [
         "nen-young-forty"
-      ]
+      ],
+      "teaser": "Почему в Южной Корее молодежь подшучивает над модными сорокалетними."
     },
     {
       "id": "nen-core",
@@ -11795,7 +12026,8 @@
         "стили из тиктока",
         "что такое кор"
       ],
-      "publicSourceIds": []
+      "publicSourceIds": [],
+      "teaser": "Откуда берется общее окончание в названиях многочисленных интернет-эстетик."
     },
     {
       "id": "nen-balletcore",
@@ -11834,7 +12066,8 @@
         "балетная эстетика",
         "одежда в стиле балета"
       ],
-      "publicSourceIds": []
+      "publicSourceIds": [],
+      "teaser": "Как балетные детали перекочевали в повседневный гардероб."
     },
     {
       "id": "nen-bikercore",
@@ -11873,7 +12106,8 @@
         "байкерский стиль",
         "мотоциклетная эстетика"
       ],
-      "publicSourceIds": []
+      "publicSourceIds": [],
+      "teaser": "Кожаные куртки, грубые ботинки и мотоциклетная эстетика в моде."
     },
     {
       "id": "nen-barbiecore",
@@ -11911,7 +12145,8 @@
         "розовая эстетика",
         "стиль барби"
       ],
-      "publicSourceIds": []
+      "publicSourceIds": [],
+      "teaser": "Как образ Барби вдохновил моду на ярко-розовые наряды."
     }
   ],
   "sources": [
@@ -12914,7 +13149,7 @@
     {
       "now": "mogging",
       "then": "Затмить всех; Перещеголять; Сделать всех",
-      "note": "Только при сравнении внешности."
+      "note": "В мемах также сравнивают животных и предметы; значение может расширяться до общего превосходства."
     },
     {
       "now": "nisheviy",

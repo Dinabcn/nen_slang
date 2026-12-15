@@ -279,7 +279,7 @@
     "lirili-larila": "images/concepts/lirili-larila.svg",
     "lol": "images/concepts/lol.svg",
     "lor": "images/concepts/lor.svg",
-    "looksmaxxing": "images/concepts/looksmaxxing.webp",
+    "looksmaxxing": "images/concepts/looksmaxxing.svg",
     "lytdybr": "images/concepts/lytdybr.svg",
     "mb": "images/concepts/mb.svg",
     "maknae": "images/concepts/maknae.svg",
@@ -1714,12 +1714,14 @@
     },
     {
       "slug": "looksmaxxing",
-      "path": "images/concepts/looksmaxxing.webp",
-      "origin": "supplied-drawing",
+      "path": "images/concepts/looksmaxxing.svg",
+      "origin": "original-vector-composition",
       "motifs": [
-        "clothes"
+        "mirror",
+        "face-care",
+        "comb"
       ],
-      "sha256": "9066e7ee30f9017c9a58fdc7adb08cf9bdafc84c551333a68664b768334b836e"
+      "sha256": "5fa2d7809ee9f257e5fd7c6e9013d86bff60ff2d0cca46d26c1f5dbea3246df4"
     },
     {
       "slug": "lytdybr",
@@ -3148,83 +3150,205 @@
   ],
   "collectionCovers": {
     "maxxing": {
-      "path": "images/editorial/glossary-0.jpg",
-      "credit": "Коллаж с фото: Roman Samborskyi | Shutterstock | Fotodom",
-      "articleUrl": "https://n-e-n.ru/luksmaksing-praym-i-investicii-v-lor-novyy-urok-podrostkovogo-yazyka/",
-      "originalUrl": "https://n-e-n.ru/images/2026-12-01/6b0e54e60506c_1460x1095.jpg"
+      "path": "images/covers-v13/maxxing.webp",
+      "title": "Что они там максят?",
+      "width": 346,
+      "height": 166,
+      "generated": true,
+      "credit": null
     },
     "offline": {
-      "path": "images/editorial/nen-phone-free-0.jpg",
-      "credit": "Иллюстрация Насти Железняк",
-      "articleUrl": "https://n-e-n.ru/leto-bez-telefona-noviy-trend/",
-      "originalUrl": "https://n-e-n.ru/images/2025-06-25/685b99ab0811a_1460x1095.jpg"
+      "path": "images/covers-v13/offline.webp",
+      "title": "Выйди из интернета",
+      "width": 351,
+      "height": 166,
+      "generated": true,
+      "credit": null
     },
     "relationships": {
-      "path": "images/editorial/friends-0.jpg",
-      "credit": "Коллаж с фото: VH-studio | Shutterstock | Fotodom",
-      "articleUrl": "https://n-e-n.ru/friendflation-pochemu-zumeram-trudno-druzhit/",
-      "originalUrl": "https://n-e-n.ru/images/2025-10-08/68e62be1c7396_1460x1095.jpg"
+      "path": "images/covers-v13/relationships.webp",
+      "title": "Любовь и дружба",
+      "width": 352,
+      "height": 165,
+      "generated": true,
+      "credit": null
     },
     "aura": {
-      "path": "images/flame.webp",
+      "path": "images/covers-v13/aura.webp",
+      "title": "Фармим ауру",
+      "width": 346,
+      "height": 165,
+      "generated": true,
       "credit": null
     },
     "gaming": {
-      "path": "images/editorial/nen-sidequests-0.jpg",
-      "credit": "Коллаж с фото: myteamart | mooremedia | Shutterstock | Fotodom",
-      "articleUrl": "https://n-e-n.ru/glavnyy-kvest-vyzhit-pobochnye-pozhit-novyy-trend-zumerov/",
-      "originalUrl": "https://n-e-n.ru/images/2026-12-02/6b1043714eba7_1460x1095.jpg"
+      "path": "images/covers-v13/gaming.webp",
+      "title": "Язык геймеров",
+      "width": 345,
+      "height": 165,
+      "generated": true,
+      "credit": null
     },
     "school": {
-      "path": "images/editorial/nen-yazyk-0.jpg",
-      "credit": "Иллюстрация Насти Железняк",
-      "articleUrl": "https://n-e-n.ru/yazyk-podrostkov/",
-      "originalUrl": "https://n-e-n.ru/images/2024-07-22/669e0bc05f714_1460x1095.jpg"
+      "path": "images/covers-v13/school.webp",
+      "title": "Что там в школе?",
+      "width": 346,
+      "height": 165,
+      "generated": true,
+      "credit": null
     },
     "money": {
-      "path": "images/flask.webp",
+      "path": "images/covers-v13/money.webp",
+      "title": "Кем ты будешь, когда вырастешь?",
+      "width": 351,
+      "height": 165,
+      "generated": true,
       "credit": null
     },
     "style": {
-      "path": "images/cap.webp",
+      "path": "images/covers-v13/style.webp",
+      "title": "Мода и эстетики",
+      "width": 352,
+      "height": 165,
+      "generated": true,
       "credit": null
     },
     "fandom": {
-      "path": "images/pixel-heart.webp",
+      "path": "images/covers-v13/fandom.webp",
+      "title": "Фанаты и фандомы",
+      "width": 346,
+      "height": 165,
+      "generated": true,
       "credit": null
     },
     "emoji": {
-      "path": "images/heart-hands.webp",
+      "path": "images/covers-v13/emoji.webp",
+      "title": "Что означают эмодзи",
+      "width": 345,
+      "height": 165,
+      "generated": true,
       "credit": null
     },
     "viral-memes": {
-      "path": "images/cool-cat.webp",
+      "path": "images/covers-v13/viral-memes.webp",
+      "title": "Вирусные мемы и шутки",
+      "width": 346,
+      "height": 165,
+      "generated": true,
       "credit": null
     },
     "brainrot-world": {
-      "path": "images/planet.webp",
+      "path": "images/covers-v13/brainrot-world.webp",
+      "title": "Вселенная брейнрота",
+      "width": 351,
+      "height": 165,
+      "generated": true,
       "credit": null
     },
     "viral-gestures": {
-      "path": "images/peace-hand.webp",
+      "path": "images/covers-v13/viral-gestures.webp",
+      "title": "Жесты из мемов",
+      "width": 352,
+      "height": 164,
+      "generated": true,
       "credit": null
     },
     "social-types": {
-      "path": "images/editorial/nen-generation-culture-0.jpg",
-      "credit": "Иллюстрация Марии Кондратьевой",
-      "articleUrl": "https://n-e-n.ru/millenialy-protiv-zumerov-borba-memov-i-cennostey/",
-      "originalUrl": "https://n-e-n.ru/images/2025-06-04/683ff4529bfca_1460x1095.jpg"
+      "path": "images/covers-v13/social-types.webp",
+      "title": "Как подростки оценивают друг друга",
+      "width": 346,
+      "height": 164,
+      "generated": true,
+      "credit": null
     },
     "kpop": {
-      "path": "images/headphones.webp",
+      "path": "images/covers-v13/kpop.webp",
+      "title": "Мир кей-попа",
+      "width": 345,
+      "height": 164,
+      "generated": true,
       "credit": null
     },
     "start-here": {
-      "path": "images/books.webp",
+      "path": "images/covers-v13/start-here.webp",
+      "title": "С чего начать?",
+      "width": 346,
+      "height": 164,
+      "generated": true,
       "credit": null
     },
     "words-of-year": {
-      "path": "images/world-fire.webp",
+      "path": "images/covers-v13/words-of-year.webp",
+      "title": "Слова года: самое актуальное",
+      "width": 351,
+      "height": 164,
+      "generated": true,
+      "credit": null
+    }
+  },
+  "sectionCovers": {
+    "slang": {
+      "path": "images/covers-v13/slang.webp",
+      "title": "Сленг",
+      "width": 352,
+      "height": 182,
+      "generated": true,
+      "credit": null
+    },
+    "people": {
+      "path": "images/covers-v13/people.webp",
+      "title": "Типажи и субкультуры",
+      "width": 346,
+      "height": 182,
+      "generated": true,
+      "credit": null
+    },
+    "trends": {
+      "path": "images/covers-v13/trends.webp",
+      "title": "Тренды",
+      "width": 345,
+      "height": 182,
+      "generated": true,
+      "credit": null
+    },
+    "memes": {
+      "path": "images/covers-v13/memes.webp",
+      "title": "Мемы",
+      "width": 346,
+      "height": 182,
+      "generated": true,
+      "credit": null
+    },
+    "aesthetics": {
+      "path": "images/covers-v13/aesthetics.webp",
+      "title": "Эстетики и стили",
+      "width": 351,
+      "height": 182,
+      "generated": true,
+      "credit": null
+    },
+    "gestures": {
+      "path": "images/covers-v13/gestures.webp",
+      "title": "Эмодзи и жесты",
+      "width": 352,
+      "height": 166,
+      "generated": true,
+      "credit": null
+    },
+    "past": {
+      "path": "images/covers-v13/past.webp",
+      "title": "В наше время…",
+      "width": 346,
+      "height": 166,
+      "generated": true,
+      "credit": null
+    },
+    "cringe": {
+      "path": "images/covers-v13/cringe.webp",
+      "title": "Уже кринж",
+      "width": 345,
+      "height": 166,
+      "generated": true,
       "credit": null
     }
   }
