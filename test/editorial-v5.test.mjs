@@ -6,8 +6,8 @@ import {phraseMatches} from '../src/phrasebook.mjs';
 const read=p=>fs.readFileSync(new URL('../'+p,import.meta.url),'utf8');
 const d=JSON.parse(read('data/catalog.json')),pub=JSON.parse(read('dist/assets/catalog.json'));
 test('editorial v12 applied without loss of existing fields; all IDs and relations remain valid',()=>{
- const input=JSON.parse(read('NEN_catalog_editorial_v12.json'));for(const c of d.concepts){const n=input.concepts.find(n=>n.id===c.id&&n.slug===c.slug);assert.ok(n);for(const field of ['definition','teaser','examples'])assert.deepEqual(c[field],n[field]);}for(const p of input.generationPairs.map(p=>({...p,...JSON.parse(read('data/patch-v14.json')).generationPairsUpsert.find(x=>x.now===p.now)}))){const actual=d.generationPairs.find(a=>a.now===p.now);for(const [k,v]of Object.entries(p))assert.deepEqual(actual[k],v);}
- assert.equal(d.concepts.length,235);assert.equal(d.phraseHints.length,135);assert.equal(d.generationPairs.length,68);assert.equal(d.taxonomy.collections.length,17);
+ const input=JSON.parse(read('NEN_catalog_editorial_v12.json'));for(const c of d.concepts){const n=input.concepts.find(n=>n.id===c.id&&n.slug===c.slug);assert.ok(n);for(const field of ['definition','teaser','examples'])assert.deepEqual(c[field],n[field]);}assert.deepEqual(d.generationPairs,JSON.parse(read('data/generation-pairs-v15.json')));
+ assert.equal(d.concepts.length,235);assert.equal(d.phraseHints.length,135);assert.equal(d.generationPairs.length,235);assert.equal(d.taxonomy.collections.length,17);
  const ids=new Set(d.concepts.map(c=>c.id)),slugs=new Set(d.concepts.map(c=>c.slug));assert.equal(ids.size,235);assert.equal(slugs.size,235);
  for(const c of d.concepts){for(const id of c.related||[])assert.ok(slugs.has(id),c.slug+' related '+id);for(const id of c.topics)assert.ok(d.taxonomy.collections.some(t=>t.id===id));for(const id of c.sources)assert.ok(d.sources.some(s=>s.id===id));}
  for(const h of d.phraseHints)for(const id of h.slugs)assert.ok(slugs.has(id),id);
